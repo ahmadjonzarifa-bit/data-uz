@@ -1,0 +1,74 @@
+{
+ "id": "reserves",
+ "unit": "млрд $",
+ "frequency": "annual",
+ "source": {
+  "name": "Всемирный банк, World Development Indicators",
+  "url": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=UZ",
+  "code": "FI.RES.TOTL.CD"
+ },
+ "retrieved_at": "2026-12-07T17:34:03.605Z",
+ "status": "ok",
+ "points": [
+  {
+   "period": "2016",
+   "value": 26.28,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2017",
+   "value": 28.07,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2018",
+   "value": 27.08,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2019",
+   "value": 29.29,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2020",
+   "value": 34.9,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2021",
+   "value": 35.38,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2022",
+   "value": 35.77,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2023",
+   "value": 34.56,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2024",
+   "value": 41.24,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2025",
+   "value": 66.04,
+   "status": "final",
+   "published": "2026-11-11"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+.claude/
+scratch_stage0/
+site/node_modules/
+site/build/
+site/.svelte-kit/
+.DS_Store
+Thumbs.db
+Концепция.md

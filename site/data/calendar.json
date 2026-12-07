@@ -1,0 +1,46 @@
+{
+ "retrieved_at": "2026-12-07T17:28:17.833Z",
+ "source": "https://cbu.uz/ru/monetary-policy/refinancing-rate/schedule-of-meetings/",
+ "events": [
+  {
+   "date": "2026-01-28",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-03-18",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-04-29",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-06-17",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-09-16",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "policy_meeting",
+   "who": "cbu"
+  }
+ ]
+}

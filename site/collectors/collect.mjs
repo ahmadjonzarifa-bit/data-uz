@@ -1,0 +1,297 @@
+// Сборщик официальных данных для data.uz. Запуск: node collectors/collect.mjs  (из папки site/)
+// Правила (PLAN.md II.6): один источник — одна функция; сбой одного не ломает остальные;
+// ничего не подставляем — нет значения, значит нет точки; источник не ответил — старый ряд остаётся, помечается stale.
+// Источники и форматы описаны в docs/stage2-sources.md.
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import ExcelJS from 'exceljs';
+
+const DATA = path.resolve(import.meta.dirname, '..', 'data');
+const SERIES = path.join(DATA, 'series');
+const PEERS = path.join(DATA, 'peers');
+const START = '2016-01-01';
+const UA = { 'User-Agent': 'data.uz open-data collector (educational project)' };
+const NOW = new Date();
+const TODAY = NOW.toISOString().slice(0, 10);
+const RETRIEVED = NOW.toISOString();
+
+// ---------- утилиты ----------
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+async function get(url, as = 'json', tries = 3) {
+	for (let i = 1; ; i++) {
+		try {
+			const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(url.includes("worldbank") ? 90000 : 30000) });
+			if (!r.ok) throw new Error(`HTTP ${r.status}`);
+			return as === 'json' ? await r.json() : as === 'text' ? await r.text() : Buffer.from(await r.arrayBuffer());
+		} catch (e) {
+			if (i >= tries) throw new Error(`${url}: ${e.message}`);
+			await sleep(1000 * i);
+		}
+	}
+}
+async function readJson(file, fallback = null) {
+	try {
+		return JSON.parse(await readFile(file, 'utf8'));
+	} catch {
+		return fallback;
+	}
+}
+async function writeJson(file, obj) {
+	await mkdir(path.dirname(file), { recursive: true });
+	await writeFile(file, JSON.stringify(obj, null, 1) + '\n');
+}
+const dmy = (s) => {
+	const [d, m, y] = s.trim().split('.');
+	return `${y}-${m}-${d}`;
+};
+
+/** Слияние: новые точки добавляются, изменившиеся — уходят в vintages (история пересмотров) */
+function merge(old, fresh) {
+	// дата публикации неизвестна у источника → при первой загрузке истории оставляем null,
+	// при последующих запусках новая точка получает дату, когда мы впервые её увидели
+	const seen = old ? TODAY : null;
+	const byP = new Map((old?.points ?? []).map((p) => [p.period, p]));
+	for (const p of fresh) {
+		const prev = byP.get(p.period);
+		if (!prev) {
+			byP.set(p.period, { ...p, published: p.published ?? seen });
+		} else if (prev.value !== p.value && p.value != null) {
+			const vintages = [...(prev.vintages ?? []), { value: prev.value, published: prev.published }];
+			byP.set(p.period, { ...p, published: p.published ?? seen, status: 'revised', vintages });
+		}
+	}
+	return [...byP.values()].sort((a, b) => a.period.localeCompare(b.period));
+}
+
+async function saveSeries(id, meta, fresh, dir = SERIES) {
+	const file = path.join(dir, `${id}.json`);
+	const old = await readJson(file);
+	const points = merge(old, fresh);
+	await writeJson(file, { id, ...meta, retrieved_at: RETRIEVED, status: 'ok', points });
+	return points.length;
+}
+async function markStale(id, dir = SERIES) {
+	const file = path.join(dir, `${id}.json`);
+	const old = await readJson(file);
+	if (old) await writeJson(file, { ...old, status: 'stale' });
+}
+
+const CBU = { name: 'Центральный банк Республики Узбекистан', url: 'https://cbu.uz/ru/arkhiv-kursov-valyut/' };
+
+// ---------- ЦБ РУз: курсы USD и RUB по дням ----------
+async function cbuRates() {
+	const usdOld = await readJson(path.join(SERIES, 'usd_uzs.json'));
+	const have = new Set((usdOld?.points ?? []).map((p) => p.period));
+	const days = [];
+	for (let d = new Date(START + 'T00:00:00Z'); d <= NOW; d.setUTCDate(d.getUTCDate() + 1)) {
+		const wd = d.getUTCDay();
+		const iso = d.toISOString().slice(0, 10);
+		// запрашиваем рабочие дни, которых ещё нет, и всегда последние 10 дней (могли пересчитать)
+		if (wd !== 0 && (!have.has(iso) || (NOW - d) / 864e5 < 10)) days.push(iso);
+	}
+	const usd = new Map();
+	const rub = new Map();
+	let i = 0;
+	const worker = async () => {
+		while (i < days.length) {
+			const day = days[i++];
+			try {
+				const list = await get(`https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/${day}/`);
+				for (const x of list) {
+					const period = dmy(x.Date); // дата установления курса — может отличаться от запрошенной
+					if (period < START) continue;
+					const pt = { period, value: +(+x.Rate / +x.Nominal).toFixed(4), status: 'final', published: period };
+					if (x.Ccy === 'USD') usd.set(period, pt);
+					if (x.Ccy === 'RUB') rub.set(period, pt);
+				}
+			} catch (e) {
+				console.warn('  пропуск', day, e.message);
+			}
+		}
+	};
+	await Promise.all(Array.from({ length: 6 }, worker));
+	const meta = { unit: 'сум', frequency: 'daily', source: CBU };
+	const a = await saveSeries('usd_uzs', meta, [...usd.values()]);
+	const b = await saveSeries('rub_uzs', meta, [...rub.values()]);
+	return `USD ${a}, RUB ${b} точек (запрошено дней: ${days.length})`;
+}
+
+// ---------- ЦБ РУз: основная ставка ----------
+const RATE_XLSX = 'https://cbu.uz/upload/medialibrary/d2a/ky3l6zp626td8govozbvgi32h2yaf0ar/asosiy_stavka.xlsx';
+async function policyRate() {
+	const wb = new ExcelJS.Workbook();
+	await wb.xlsx.load(await get(RATE_XLSX, 'buffer'));
+	const ws = wb.worksheets[0];
+	const decisions = [];
+	ws.eachRow((row, n) => {
+		if (n === 1) return;
+		const [range, value] = [String(row.getCell(1).value ?? ''), Number(row.getCell(2).value)];
+		const from = range.split('—')[0];
+		if (/\d{2}\.\d{2}\.\d{4}/.test(from) && Number.isFinite(value)) decisions.push({ from: dmy(from), value, source: RATE_XLSX });
+	});
+	// текущая ставка с главной страницы ЦБ: «Основная ставка 14% с 04.11.2026»
+	try {
+		const html = await get('https://cbu.uz/ru/', 'text');
+		const m = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').match(/Основная ставка\s+([\d.,]+)\s*%\s*с\s*(\d{2}\.\d{2}\.\d{4})/);
+		if (m) {
+			const value = +m[1].replace(',', '.');
+			const last = decisions.sort((a, b) => a.from.localeCompare(b.from)).at(-1);
+			// новое решение добавляем, только если значение изменилось
+			if (!last || last.value !== value) decisions.push({ from: dmy(m[2]), value, source: 'https://cbu.uz/ru/' });
+		}
+	} catch (e) {
+		console.warn('  главная ЦБ недоступна:', e.message);
+	}
+	decisions.sort((a, b) => a.from.localeCompare(b.from));
+	await writeJson(path.join(DATA, 'policy_rate_decisions.json'), { retrieved_at: RETRIEVED, decisions });
+	// помесячный ряд: ставка, действующая на конец месяца
+	const pts = [];
+	for (let d = new Date(START + 'T00:00:00Z'); d <= NOW; d.setUTCMonth(d.getUTCMonth() + 1)) {
+		const y = d.getUTCFullYear();
+		const mo = d.getUTCMonth();
+		const end = new Date(Date.UTC(y, mo + 1, 0)).toISOString().slice(0, 10);
+		const cut = end < TODAY ? end : TODAY;
+		const dec = decisions.filter((x) => x.from <= cut).at(-1);
+		if (dec) pts.push({ period: `${y}-${String(mo + 1).padStart(2, '0')}`, value: dec.value, status: 'final', published: dec.from });
+	}
+	const n = await saveSeries('policy_rate', { unit: '%', frequency: 'monthly', source: { name: CBU.name, url: 'https://cbu.uz/ru/monetary-policy/refinancing-rate/' } }, pts);
+	return `${n} мес., решений ${decisions.length}, текущая ${decisions.at(-1).value}% с ${decisions.at(-1).from}`;
+}
+
+// ---------- Статагентство (SIAT) ----------
+const STAT = (id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
+async function siatRow(id, pick) {
+	const rows = await get(`https://siat.stat.uz/api/sdmx/${id}/table/`);
+	const row = rows.find(pick) ?? rows[0];
+	return row.data.map((x) => {
+		const [k, v] = Object.entries(x)[0];
+		return { key: k, value: v == null || v === '' ? null : +v };
+	});
+}
+const monthKey = (k) => k.replace('-M', '-'); // 2026-M11 → 2026-11
+
+/** нарастающий итог с начала года → значения за месяц */
+function decumulate(rows, scale) {
+	const out = [];
+	for (let i = 0; i < rows.length; i++) {
+		const { key, value } = rows[i];
+		if (value == null) continue;
+		const prev = rows[i - 1];
+		const sameYear = prev && prev.key.slice(0, 4) === key.slice(0, 4);
+		if (key.endsWith('-M01')) out.push({ period: monthKey(key), value: +(value / scale).toFixed(3) });
+		else if (sameYear && prev.value != null) out.push({ period: monthKey(key), value: +((value - prev.value) / scale).toFixed(3) });
+	}
+	return out.map((p) => ({ ...p, status: 'final', published: null }));
+}
+
+async function siatCpi() {
+	const rows = await siatRow(4689, (r) => r.code === '1' || /Сводный/.test(r.name_ru));
+	const pts = rows.filter((r) => r.value != null).map((r) => ({ period: monthKey(r.key), value: +(r.value - 100).toFixed(1), status: 'final', published: null }));
+	const n = await saveSeries('cpi_yoy', { unit: '%', frequency: 'monthly', source: STAT(4689), note: 'ИПЦ по КИПЦ-2018 к соответствующему месяцу прошлого года, минус 100' }, pts);
+	return `${n} мес., последнее ${pts.at(-1).period} = ${pts.at(-1).value}%`;
+}
+
+async function siatTrade() {
+	const uz = (r) => /Узбекистан/.test(r.name_ru);
+	const ex = decumulate(await siatRow(1141, uz), 1000);
+	const im = decumulate(await siatRow(1166, uz), 1000);
+	const meta = (id, note) => ({ unit: 'млрд $', frequency: 'monthly', source: STAT(id), note });
+	const a = await saveSeries('exports', meta(1141, 'Экспорт товаров в ценах FOB; месячные значения = разность нарастающих итогов'), ex);
+	const b = await saveSeries('imports', meta(1166, 'Импорт товаров в ценах CIF; месячные значения = разность нарастающих итогов'), im);
+	const imBy = new Map(im.map((p) => [p.period, p.value]));
+	const bal = ex.filter((p) => imBy.has(p.period)).map((p) => ({ ...p, value: +(p.value - imBy.get(p.period)).toFixed(3) }));
+	const c = await saveSeries('trade_balance', meta('1141 − 1166', 'Экспорт товаров минус импорт товаров'), bal);
+	return `экспорт ${a}, импорт ${b}, сальдо ${c} мес.`;
+}
+
+async function siatRetail() {
+	const pts = decumulate(await siatRow(2699, (r) => /Республика Узбекистан/.test(r.name_ru)), 1e6);
+	const n = await saveSeries('retail', { unit: 'трлн сум', frequency: 'monthly', source: STAT(2699), note: 'Объём розничной торговли; месячные значения = разность нарастающих итогов' }, pts);
+	return `${n} мес.`;
+}
+
+// ---------- Всемирный банк: годовые ряды ----------
+const COUNTRIES = ['UZB', 'KAZ', 'RUS', 'TJK', 'KGZ', 'TKM'];
+async function wb(code, countries) {
+	const res = await get(`https://api.worldbank.org/v2/country/${countries.join(';')}/indicator/${code}?format=json&date=2016:2030&per_page=1000`);
+	if (!Array.isArray(res) || !res[1]) throw new Error('пустой ответ');
+	const by = {};
+	for (const r of res[1]) if (r.value != null) (by[r.countryiso3code] ??= []).push({ period: r.date, value: r.value });
+	return { by, updated: res[0]?.lastupdated ?? null };
+}
+const WBSRC = (code) => ({ name: 'Всемирный банк, World Development Indicators', url: `https://data.worldbank.org/indicator/${code}?locations=UZ`, code });
+
+async function worldBank() {
+	const out = [];
+	const series = [
+		['reserves', 'FI.RES.TOTL.CD', 'млрд $', 1e9, 2],
+		['external_debt', 'DT.DOD.DECT.CD', 'млрд $', 1e9, 2],
+		['monetization', 'FM.LBL.BMNY.GD.ZS', '% ВВП', 1, 1]
+	];
+	for (const [id, code, unit, scale, dec] of series) {
+		try {
+			const { by, updated } = await wb(code, ['UZB']);
+			const pts = (by.UZB ?? []).map((p) => ({ period: p.period, value: +(p.value / scale).toFixed(dec), status: 'final', published: updated }));
+			if (!pts.length) throw new Error('нет значений');
+			out.push(`${id} ${await saveSeries(id, { unit, frequency: 'annual', source: WBSRC(code) }, pts)} лет`);
+		} catch (e) {
+			out.push(`${id} ОШИБКА ${e.message}`);
+			await markStale(id);
+		}
+	}
+	// сравнение с соседями: инфляция, годовая
+	try {
+		const { by, updated } = await wb('FP.CPI.TOTL.ZG', COUNTRIES);
+		const peers = {};
+		for (const c of COUNTRIES)
+			peers[c] = (by[c] ?? []).map((p) => ({ period: p.period, value: +p.value.toFixed(1), status: 'final', published: updated })).sort((a, b) => a.period.localeCompare(b.period));
+		await writeJson(path.join(PEERS, 'cpi_annual.json'), { id: 'cpi_annual', unit: '%', frequency: 'annual', source: WBSRC('FP.CPI.TOTL.ZG'), retrieved_at: RETRIEVED, countries: peers });
+		out.push(`соседи: ${Object.entries(peers).map(([c, p]) => `${c} ${p.at(-1)?.period ?? '—'}`).join(', ')}`);
+	} catch (e) {
+		out.push('соседи ОШИБКА ' + e.message);
+	}
+	return out.join('; ');
+}
+
+// ---------- календарь: заседания ЦБ по ставке ----------
+async function calendar() {
+	const html = await get('https://cbu.uz/ru/monetary-policy/refinancing-rate/schedule-of-meetings/', 'text');
+	const text = html.replace(/<[^>]+>/g, '\n').replace(/&nbsp;/g, ' ');
+	const m = text.match(/В\s+(\d{4})\s+году заседания[\s\S]*?графику:([\s\S]*?)По итогам/);
+	if (!m) throw new Error('не найден график');
+	const year = m[1];
+	const MONTHS = { января: '01', февраля: '02', марта: '03', апреля: '04', мая: '05', июня: '06', июля: '07', августа: '08', сентября: '09', октября: '10', ноября: '11', декабря: '12' };
+	const dates = [...m[2].matchAll(/(\d{1,2})\s+([а-я]+)/g)].map(([, d, mon]) => `${year}-${MONTHS[mon]}-${d.padStart(2, '0')}`).filter((d) => !d.includes('undefined'));
+	await writeJson(path.join(DATA, 'calendar.json'), {
+		retrieved_at: RETRIEVED,
+		source: 'https://cbu.uz/ru/monetary-policy/refinancing-rate/schedule-of-meetings/',
+		events: dates.map((date) => ({ date, kind: 'policy_meeting', who: 'cbu' }))
+	});
+	return `${dates.length} заседаний в ${year}`;
+}
+
+// ---------- запуск ----------
+const JOBS = { cbuRates, policyRate, siatCpi, siatTrade, siatRetail, worldBank, calendar };
+const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
+const only = process.argv.slice(2);
+const report = { retrieved_at: RETRIEVED, sources: {} };
+const prev = await readJson(path.join(DATA, 'build.json'), { sources: {} });
+for (const [name, fn] of Object.entries(JOBS)) {
+	if (only.length && !only.includes(name)) {
+		report.sources[name] = prev.sources?.[name] ?? null;
+		continue;
+	}
+	const t0 = Date.now();
+	try {
+		const msg = await fn();
+		report.sources[name] = { ok: true, message: msg, at: RETRIEVED };
+		console.log(`✓ ${name} (${((Date.now() - t0) / 1000).toFixed(1)} с): ${msg}`);
+	} catch (e) {
+		report.sources[name] = { ok: false, message: e.message, at: RETRIEVED, last_ok: prev.sources?.[name]?.ok ? prev.sources[name].at : prev.sources?.[name]?.last_ok ?? null };
+		for (const id of STALE_ON_FAIL[name] ?? []) await markStale(id);
+		console.error(`✗ ${name}: ${e.message}`);
+	}
+}
+await writeJson(path.join(DATA, 'build.json'), report);
+if (!existsSync(path.join(SERIES, 'usd_uzs.json'))) process.exitCode = 1;

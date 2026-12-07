@@ -1,0 +1,225 @@
+{
+ "id": "cpi_yoy",
+ "unit": "%",
+ "frequency": "monthly",
+ "source": {
+  "name": "Агентство статистики при Президенте Республики Узбекистан",
+  "url": "https://siat.stat.uz/",
+  "dataset": 4689
+ },
+ "note": "ИПЦ по КИПЦ-2018 к соответствующему месяцу прошлого года, минус 100",
+ "retrieved_at": "2026-12-07T17:28:17.833Z",
+ "status": "ok",
+ "points": [
+  {
+   "period": "2024-01",
+   "value": 8.6,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-02",
+   "value": 8.4,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-03",
+   "value": 8,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-04",
+   "value": 8.1,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-05",
+   "value": 10.6,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-06",
+   "value": 10.6,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-07",
+   "value": 10.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-08",
+   "value": 10.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-09",
+   "value": 10.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-10",
+   "value": 10.2,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-11",
+   "value": 10,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-12",
+   "value": 9.8,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-01",
+   "value": 9.9,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-02",
+   "value": 10.1,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-03",
+   "value": 10.3,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-04",
+   "value": 10.1,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-05",
+   "value": 8.7,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-06",
+   "value": 8.7,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-07",
+   "value": 8.9,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-08",
+   "value": 8.8,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-09",
+   "value": 8,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-10",
+   "value": 7.8,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-11",
+   "value": 7.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-12",
+   "value": 7.3,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-01",
+   "value": 7.2,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-02",
+   "value": 7.3,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-03",
+   "value": 7.1,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-04",
+   "value": 7,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-05",
+   "value": 5.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-06",
+   "value": 6.4,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-07",
+   "value": 6.4,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-08",
+   "value": 6.2,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-09",
+   "value": 6.4,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-10",
+   "value": 6.5,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": 7,
+   "status": "final",
+   "published": null
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "id": "cpi_annual",
+ "unit": "%",
+ "frequency": "annual",
+ "source": {
+  "name": "Всемирный банк, World Development Indicators",
+  "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UZ",
+  "code": "FP.CPI.TOTL.ZG"
+ },
+ "retrieved_at": "2026-12-07T17:34:03.605Z",
+ "countries": {
+  "UZB": [
+   {
+    "period": "2016",
+    "value": 8.1,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2017",
+    "value": 13.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2018",
+    "value": 17.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2019",
+    "value": 14.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2020",
+    "value": 12.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2021",
+    "value": 10.8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2022",
+    "value": 11.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2023",
+    "value": 10,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2024",
+    "value": 9.6,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2025",
+    "value": 8.8,
+    "status": "final",
+    "published": "2026-11-11"
+   }
+  ],
+  "KAZ": [
+   {
+    "period": "2016",
+    "value": 14.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2017",
+    "value": 7.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2018",
+    "value": 6.2,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2019",
+    "value": 5.3,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2020",
+    "value": 6.8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2021",
+    "value": 8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2022",
+    "value": 15,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2023",
+    "value": 14.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2024",
+    "value": 8.7,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2025",
+    "value": 11.4,
+    "status": "final",
+    "published": "2026-11-11"
+   }
+  ],
+  "RUS": [
+   {
+    "period": "2016",
+    "value": 7,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2017",
+    "value": 3.7,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2018",
+    "value": 2.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2019",
+    "value": 4.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2020",
+    "value": 3.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2021",
+    "value": 6.7,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2022",
+    "value": 13.7,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2023",
+    "value": 5.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2024",
+    "value": 8.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2025",
+    "value": 8.7,
+    "status": "final",
+    "published": "2026-11-11"
+   }
+  ],
+  "TJK": [
+   {
+    "period": "2016",
+    "value": 6,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2017",
+    "value": 7.3,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2018",
+    "value": 3.8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2019",
+    "value": 7.8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2020",
+    "value": 8.6,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2021",
+    "value": 9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2022",
+    "value": 6.6,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2023",
+    "value": 3.6,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2024",
+    "value": 3.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2025",
+    "value": 3.4,
+    "status": "final",
+    "published": "2026-11-11"
+   }
+  ],
+  "KGZ": [
+   {
+    "period": "2016",
+    "value": 0.4,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2017",
+    "value": 3.2,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2018",
+    "value": 1.5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2019",
+    "value": 1.1,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2020",
+    "value": 6.3,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2021",
+    "value": 11.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2022",
+    "value": 13.9,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2023",
+    "value": 10.8,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2024",
+    "value": 5,
+    "status": "final",
+    "published": "2026-11-11"
+   },
+   {
+    "period": "2025",
+    "value": 8.2,
+    "status": "final",
+    "published": "2026-11-11"
+   }
+  ],
+  "TKM": []
+ }
+}
