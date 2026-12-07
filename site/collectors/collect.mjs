@@ -82,13 +82,13 @@ const CBU = { name: 'Центральный банк Республики Узб
 // ---------- ЦБ РУз: курсы USD и RUB по дням ----------
 async function cbuRates() {
 	const usdOld = await readJson(path.join(SERIES, 'usd_uzs.json'));
-	const have = new Set((usdOld?.points ?? []).map((p) => p.period));
+	// история уже есть → запрашиваем только дни после последней точки (с запасом 10 дней на пересчёт);
+	// до 2021 года ЦБ устанавливал курс раз в неделю, поэтому «дыры» в будни старых лет — это не пропуски
+	const lastHave = usdOld?.points?.at(-1)?.period;
+	const from = lastHave ? new Date(new Date(lastHave + 'T00:00:00Z').getTime() - 10 * 864e5) : new Date(START + 'T00:00:00Z');
 	const days = [];
-	for (let d = new Date(START + 'T00:00:00Z'); d <= NOW; d.setUTCDate(d.getUTCDate() + 1)) {
-		const wd = d.getUTCDay();
-		const iso = d.toISOString().slice(0, 10);
-		// запрашиваем рабочие дни, которых ещё нет, и всегда последние 10 дней (могли пересчитать)
-		if (wd !== 0 && (!have.has(iso) || (NOW - d) / 864e5 < 10)) days.push(iso);
+	for (let d = from; d <= NOW; d.setUTCDate(d.getUTCDate() + 1)) {
+		if (d.getUTCDay() !== 0) days.push(d.toISOString().slice(0, 10));
 	}
 	const usd = new Map();
 	const rub = new Map();
