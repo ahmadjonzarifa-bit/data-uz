@@ -6,3 +6,8 @@ site/.svelte-kit/
 .DS_Store
 Thumbs.db
 Концепция.md
+.vercel/
+site/.vercel/
+
+.vercel
+.env*

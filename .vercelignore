@@ -1,0 +1,8 @@
+# в Vercel уходит только сайт
+/*
+!/site
+!/vercel.json
+/site/node_modules
+/site/build
+/site/.svelte-kit
+/site/.vercel
