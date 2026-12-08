@@ -31,7 +31,7 @@
 
 	const OVERVIEW = ['usd_uzs', 'cpi_yoy', 'policy_rate', 'exports', 'retail', 'reserves'].filter(has);
 	const kpis = $derived(
-		(filter === 'all' ? OVERVIEW : filter === 'peers' ? ['cpi_yoy', 'policy_rate'] : INDICATORS.filter((i) => i.theme === filter).map((i) => i.id)).map((id) => latest(id))
+		(filter === 'all' ? OVERVIEW : filter === 'peers' ? ['cpi_yoy', 'policy_rate'] : INDICATORS.filter((i) => i.theme === filter && !i.secondary).map((i) => i.id)).map((id) => latest(id))
 	);
 
 	const mShort = (p: string) => (p.endsWith('-01') ? `${monthTiny(0)} ${p.slice(2, 4)}` : monthTiny(+p.slice(5, 7) - 1));
@@ -264,7 +264,7 @@
 			<div class="cell s4 side">
 				{#if show('external') && expS}
 					<Board title={t('b.exportStruct')} href={indHref('exports')} source={t('src.expStruct', { period: expPeriod })} delay={345} class="grow">
-						<Chart make={(k) => treemapOption(k, { items: expItems, unit: t('res.total') })} height={300} label={t('b.exportStruct')} />
+						<Chart make={(k) => treemapOption(k, { items: expItems, unit: t('res.total') })} height={300} fill label={t('b.exportStruct')} />
 						<ul class="shares rows">
 							{#each expItems as it, i (i)}
 								<li><i style:background={K.cats[i]}></i><span>{it.name}</span><em>{num(it.value, 1)} {t('res.total')}</em><b>{num((it.value / expTotal) * 100, 0)}%</b></li>
@@ -341,6 +341,10 @@
 	}
 	.side > :global(.board.grow) {
 		flex: 1 1 auto;
+	}
+	.side > :global(.board.grow .body) {
+		display: flex;
+		flex-direction: column;
 	}
 	.donut {
 		display: grid;

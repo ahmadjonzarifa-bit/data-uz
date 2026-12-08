@@ -13,8 +13,9 @@
 		id = '',
 		title = '',
 		source = '',
-		label = ''
-	}: { make: (k: K) => Record<string, unknown>; height?: number; id?: string; title?: string; source?: string; label?: string } = $props();
+		label = '',
+		fill = false
+	}: { make: (k: K) => Record<string, unknown>; height?: number; id?: string; title?: string; source?: string; label?: string; fill?: boolean } = $props();
 
 	const inverse = getContext<boolean>('inverse') ?? false;
 	const k = $derived(colors((ui.theme === 'dark') !== inverse));
@@ -71,10 +72,14 @@
 	});
 </script>
 
-<div bind:this={el} class="chart" style:height="{height}px" role="img" aria-label={label || title}></div>
+<!-- fill: растягивается по свободной высоте карточки, height — минимум -->
+<div bind:this={el} class="chart" class:fill style:height={fill ? null : `${height}px`} style:min-height={fill ? `${height}px` : null} role="img" aria-label={label || title}></div>
 
 <style>
 	.chart {
 		width: 100%;
+	}
+	.chart.fill {
+		flex: 1 1 auto;
 	}
 </style>

@@ -37,6 +37,7 @@ export interface Indicator {
 	derived?: string; // формула, если показатель расчётный
 	peers?: boolean;
 	yoy?: boolean; // доступно преобразование г/г
+	secondary?: boolean; // не выводится на главной (бегущая строка, плитки): только в таблице, поиске и на своей странице
 }
 
 export const SOURCES: Record<string, Source> = {
@@ -203,6 +204,91 @@ const ALL: Indicator[] = [
 		definition: 'Официальный курс сума к российскому рублю.',
 		howToRead: 'Важен для денежных переводов и торговли с Россией — главным партнёром Узбекистана.',
 		related: ['usd_uzs', 'exports']
+	},
+	{
+		id: 'eur_uzs',
+		name: 'Курс евро',
+		short: 'Курс EUR/UZS, сум',
+		theme: 'fx',
+		unit: 'сум',
+		freq: 'daily',
+		freqLabel: 'ежедневно',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 2,
+		source: SOURCES.cbu,
+		definition: 'Официальный курс сума к евро, устанавливаемый ЦБ РУз.',
+		howToRead: 'Евро — валюта расчётов с Евросоюзом; EUR/UZS во многом повторяет движение EUR/USD на мировом рынке.',
+		related: ['usd_uzs', 'gbp_uzs', 'chf_uzs'],
+		secondary: true
+	},
+	{
+		id: 'gbp_uzs',
+		name: 'Курс фунта стерлингов',
+		short: 'Курс GBP/UZS, сум',
+		theme: 'fx',
+		unit: 'сум',
+		freq: 'daily',
+		freqLabel: 'ежедневно',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 2,
+		source: SOURCES.cbu,
+		definition: 'Официальный курс сума к фунту стерлингов, устанавливаемый ЦБ РУз.',
+		howToRead: 'Определяется в основном курсом GBP/USD на мировом рынке.',
+		related: ['eur_uzs', 'usd_uzs'],
+		secondary: true
+	},
+	{
+		id: 'jpy_uzs',
+		name: 'Курс японской иены',
+		short: 'Курс JPY/UZS, сум',
+		theme: 'fx',
+		unit: 'сум',
+		freq: 'daily',
+		freqLabel: 'ежедневно',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 2,
+		source: SOURCES.cbu,
+		definition: 'Официальный курс сума к японской иене (сумов за 1 иену), устанавливаемый ЦБ РУз.',
+		howToRead: 'Отражает курс USD/JPY на мировом рынке.',
+		related: ['cny_uzs', 'usd_uzs'],
+		secondary: true
+	},
+	{
+		id: 'chf_uzs',
+		name: 'Курс швейцарского франка',
+		short: 'Курс CHF/UZS, сум',
+		theme: 'fx',
+		unit: 'сум',
+		freq: 'daily',
+		freqLabel: 'ежедневно',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 2,
+		source: SOURCES.cbu,
+		definition: 'Официальный курс сума к швейцарскому франку, устанавливаемый ЦБ РУз.',
+		howToRead: 'Франк — традиционная «защитная» валюта: в периоды мировой нестабильности обычно дорожает.',
+		related: ['eur_uzs', 'gold'],
+		secondary: true
+	},
+	{
+		id: 'cny_uzs',
+		name: 'Курс китайского юаня',
+		short: 'Курс CNY/UZS, сум',
+		theme: 'fx',
+		unit: 'сум',
+		freq: 'daily',
+		freqLabel: 'ежедневно',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 2,
+		source: SOURCES.cbu,
+		definition: 'Официальный курс сума к китайскому юаню, устанавливаемый ЦБ РУз.',
+		howToRead: 'Важен для торговли с Китаем — одним из крупнейших торговых партнёров Узбекистана.',
+		related: ['usd_uzs', 'imports'],
+		secondary: true
 	},
 	{
 		id: 'reserves',

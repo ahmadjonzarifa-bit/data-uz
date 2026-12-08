@@ -1,10 +1,10 @@
 {
- "retrieved_at": "2026-12-08T06:16:21.645Z",
+ "retrieved_at": "2026-12-08T07:57:49.603Z",
  "sources": {
   "cbuRates": {
    "ok": true,
-   "message": "USD 1715, RUB 1715 точек (запрошено дней: 9)",
-   "at": "2026-12-08T06:16:21.645Z"
+   "message": "USD 1715, EUR 1715, RUB 1715, GBP 1715, JPY 1715, CHF 1715, CNY 1715 точек (запрошено дней: 3424)",
+   "at": "2026-12-08T07:57:49.603Z"
   },
   "policyRate": {
    "ok": true,

@@ -1,0 +1,10303 @@
+{
+ "id": "cny_uzs",
+ "unit": "сум",
+ "frequency": "daily",
+ "source": {
+  "name": "Центральный банк Республики Узбекистан",
+  "url": "https://cbu.uz/ru/arkhiv-kursov-valyut/"
+ },
+ "retrieved_at": "2026-12-08T07:57:49.603Z",
+ "status": "ok",
+ "points": [
+  {
+   "period": "2016-01-05",
+   "value": 432.76,
+   "status": "final",
+   "published": "2016-01-05"
+  },
+  {
+   "period": "2016-01-12",
+   "value": 428.67,
+   "status": "final",
+   "published": "2016-01-12"
+  },
+  {
+   "period": "2016-01-19",
+   "value": 429.69,
+   "status": "final",
+   "published": "2016-01-19"
+  },
+  {
+   "period": "2016-01-26",
+   "value": 430.44,
+   "status": "final",
+   "published": "2016-01-26"
+  },
+  {
+   "period": "2016-02-02",
+   "value": 431.22,
+   "status": "final",
+   "published": "2016-02-02"
+  },
+  {
+   "period": "2016-02-09",
+   "value": 432.45,
+   "status": "final",
+   "published": "2016-02-09"
+  },
+  {
+   "period": "2016-02-16",
+   "value": 437.86,
+   "status": "final",
+   "published": "2016-02-16"
+  },
+  {
+   "period": "2016-02-23",
+   "value": 437.44,
+   "status": "final",
+   "published": "2016-02-23"
+  },
+  {
+   "period": "2016-03-01",
+   "value": 436.27,
+   "status": "final",
+   "published": "2016-03-01"
+  },
+  {
+   "period": "2016-03-10",
+   "value": 439.81,
+   "status": "final",
+   "published": "2016-03-10"
+  },
+  {
+   "period": "2016-03-15",
+   "value": 441.5,
+   "status": "final",
+   "published": "2016-03-15"
+  },
+  {
+   "period": "2016-03-23",
+   "value": 442.4,
+   "status": "final",
+   "published": "2016-03-23"
+  },
+  {
+   "period": "2016-03-29",
+   "value": 441.67,
+   "status": "final",
+   "published": "2016-03-29"
+  },
+  {
+   "period": "2016-04-05",
+   "value": 445.02,
+   "status": "final",
+   "published": "2016-04-05"
+  },
+  {
+   "period": "2016-04-12",
+   "value": 446.81,
+   "status": "final",
+   "published": "2016-04-12"
+  },
+  {
+   "period": "2016-04-19",
+   "value": 446.65,
+   "status": "final",
+   "published": "2016-04-19"
+  },
+  {
+   "period": "2016-04-26",
+   "value": 445.68,
+   "status": "final",
+   "published": "2016-04-26"
+  },
+  {
+   "period": "2016-05-03",
+   "value": 448.68,
+   "status": "final",
+   "published": "2016-05-03"
+  },
+  {
+   "period": "2016-05-11",
+   "value": 446.43,
+   "status": "final",
+   "published": "2016-05-11"
+  },
+  {
+   "period": "2016-05-17",
+   "value": 446.54,
+   "status": "final",
+   "published": "2016-05-17"
+  },
+  {
+   "period": "2016-05-24",
+   "value": 446.01,
+   "status": "final",
+   "published": "2016-05-24"
+  },
+  {
+   "period": "2016-05-31",
+   "value": 444.47,
+   "status": "final",
+   "published": "2016-05-31"
+  },
+  {
+   "period": "2016-06-07",
+   "value": 446.24,
+   "status": "final",
+   "published": "2016-06-07"
+  },
+  {
+   "period": "2016-06-14",
+   "value": 445.68,
+   "status": "final",
+   "published": "2016-06-14"
+  },
+  {
+   "period": "2016-06-21",
+   "value": 446.73,
+   "status": "final",
+   "published": "2016-06-21"
+  },
+  {
+   "period": "2016-06-28",
+   "value": 443.46,
+   "status": "final",
+   "published": "2016-06-28"
+  },
+  {
+   "period": "2016-07-05",
+   "value": 442.6,
+   "status": "final",
+   "published": "2016-07-05"
+  },
+  {
+   "period": "2016-07-12",
+   "value": 441.79,
+   "status": "final",
+   "published": "2016-07-12"
+  },
+  {
+   "period": "2016-07-19",
+   "value": 441.74,
+   "status": "final",
+   "published": "2016-07-19"
+  },
+  {
+   "period": "2016-07-26",
+   "value": 443.87,
+   "status": "final",
+   "published": "2016-07-26"
+  },
+  {
+   "period": "2016-08-02",
+   "value": 447.68,
+   "status": "final",
+   "published": "2016-08-02"
+  },
+  {
+   "period": "2016-08-09",
+   "value": 446.77,
+   "status": "final",
+   "published": "2016-08-09"
+  },
+  {
+   "period": "2016-08-16",
+   "value": 448.2,
+   "status": "final",
+   "published": "2016-08-16"
+  },
+  {
+   "period": "2016-08-23",
+   "value": 448.12,
+   "status": "final",
+   "published": "2016-08-23"
+  },
+  {
+   "period": "2016-08-30",
+   "value": 448.22,
+   "status": "final",
+   "published": "2016-08-30"
+  },
+  {
+   "period": "2016-09-06",
+   "value": 448.44,
+   "status": "final",
+   "published": "2016-09-06"
+  },
+  {
+   "period": "2016-09-14",
+   "value": 449.19,
+   "status": "final",
+   "published": "2016-09-14"
+  },
+  {
+   "period": "2016-09-20",
+   "value": 450.61,
+   "status": "final",
+   "published": "2016-09-20"
+  },
+  {
+   "period": "2016-09-27",
+   "value": 451.32,
+   "status": "final",
+   "published": "2016-09-27"
+  },
+  {
+   "period": "2016-10-04",
+   "value": 454.15,
+   "status": "final",
+   "published": "2016-10-04"
+  },
+  {
+   "period": "2016-10-11",
+   "value": 454.81,
+   "status": "final",
+   "published": "2016-10-11"
+  },
+  {
+   "period": "2016-10-18",
+   "value": 455.31,
+   "status": "final",
+   "published": "2016-10-18"
+  },
+  {
+   "period": "2016-10-25",
+   "value": 455.3,
+   "status": "final",
+   "published": "2016-10-25"
+  },
+  {
+   "period": "2016-11-01",
+   "value": 458.27,
+   "status": "final",
+   "published": "2016-11-01"
+  },
+  {
+   "period": "2016-11-08",
+   "value": 460.65,
+   "status": "final",
+   "published": "2016-11-08"
+  },
+  {
+   "period": "2016-11-15",
+   "value": 459.91,
+   "status": "final",
+   "published": "2016-11-15"
+  },
+  {
+   "period": "2016-11-22",
+   "value": 457.87,
+   "status": "final",
+   "published": "2016-11-22"
+  },
+  {
+   "period": "2016-11-29",
+   "value": 460.19,
+   "status": "final",
+   "published": "2016-11-29"
+  },
+  {
+   "period": "2016-12-06",
+   "value": 463.01,
+   "status": "final",
+   "published": "2016-12-06"
+  },
+  {
+   "period": "2016-12-13",
+   "value": 463.34,
+   "status": "final",
+   "published": "2016-12-13"
+  },
+  {
+   "period": "2016-12-20",
+   "value": 463.36,
+   "status": "final",
+   "published": "2016-12-20"
+  },
+  {
+   "period": "2016-12-27",
+   "value": 465.06,
+   "status": "final",
+   "published": "2016-12-27"
+  },
+  {
+   "period": "2017-01-04",
+   "value": 465.83,
+   "status": "final",
+   "published": "2017-01-04"
+  },
+  {
+   "period": "2017-01-10",
+   "value": 467.93,
+   "status": "final",
+   "published": "2017-01-10"
+  },
+  {
+   "period": "2017-01-17",
+   "value": 471.63,
+   "status": "final",
+   "published": "2017-01-17"
+  },
+  {
+   "period": "2017-01-24",
+   "value": 476.94,
+   "status": "final",
+   "published": "2017-01-24"
+  },
+  {
+   "period": "2017-01-31",
+   "value": 477,
+   "status": "final",
+   "published": "2017-01-31"
+  },
+  {
+   "period": "2017-02-07",
+   "value": 480.56,
+   "status": "final",
+   "published": "2017-02-07"
+  },
+  {
+   "period": "2017-02-14",
+   "value": 480.8,
+   "status": "final",
+   "published": "2017-02-14"
+  },
+  {
+   "period": "2017-02-21",
+   "value": 488.86,
+   "status": "final",
+   "published": "2017-02-21"
+  },
+  {
+   "period": "2017-02-28",
+   "value": 495.16,
+   "status": "final",
+   "published": "2017-02-28"
+  },
+  {
+   "period": "2017-03-07",
+   "value": 500.75,
+   "status": "final",
+   "published": "2017-03-07"
+  },
+  {
+   "period": "2017-03-14",
+   "value": 506.73,
+   "status": "final",
+   "published": "2017-03-14"
+  },
+  {
+   "period": "2017-03-23",
+   "value": 515.62,
+   "status": "final",
+   "published": "2017-03-23"
+  },
+  {
+   "period": "2017-03-28",
+   "value": 523.22,
+   "status": "final",
+   "published": "2017-03-28"
+  },
+  {
+   "period": "2017-04-04",
+   "value": 526.36,
+   "status": "final",
+   "published": "2017-04-04"
+  },
+  {
+   "period": "2017-04-11",
+   "value": 528.63,
+   "status": "final",
+   "published": "2017-04-11"
+  },
+  {
+   "period": "2017-04-18",
+   "value": 534.14,
+   "status": "final",
+   "published": "2017-04-18"
+  },
+  {
+   "period": "2017-04-25",
+   "value": 538.32,
+   "status": "final",
+   "published": "2017-04-25"
+  },
+  {
+   "period": "2017-05-02",
+   "value": 542.08,
+   "status": "final",
+   "published": "2017-05-02"
+  },
+  {
+   "period": "2017-05-11",
+   "value": 545.37,
+   "status": "final",
+   "published": "2017-05-11"
+  },
+  {
+   "period": "2017-05-16",
+   "value": 549.36,
+   "status": "final",
+   "published": "2017-05-16"
+  },
+  {
+   "period": "2017-05-23",
+   "value": 554.74,
+   "status": "final",
+   "published": "2017-05-23"
+  },
+  {
+   "period": "2017-05-30",
+   "value": 561.3,
+   "status": "final",
+   "published": "2017-05-30"
+  },
+  {
+   "period": "2017-06-06",
+   "value": 569.57,
+   "status": "final",
+   "published": "2017-06-06"
+  },
+  {
+   "period": "2017-06-13",
+   "value": 574.26,
+   "status": "final",
+   "published": "2017-06-13"
+  },
+  {
+   "period": "2017-06-20",
+   "value": 577.14,
+   "status": "final",
+   "published": "2017-06-20"
+  },
+  {
+   "period": "2017-06-28",
+   "value": 578.69,
+   "status": "final",
+   "published": "2017-06-28"
+  },
+  {
+   "period": "2017-07-04",
+   "value": 587.49,
+   "status": "final",
+   "published": "2017-07-04"
+  },
+  {
+   "period": "2017-07-11",
+   "value": 590.26,
+   "status": "final",
+   "published": "2017-07-11"
+  },
+  {
+   "period": "2017-07-18",
+   "value": 597.2,
+   "status": "final",
+   "published": "2017-07-18"
+  },
+  {
+   "period": "2017-07-25",
+   "value": 602.17,
+   "status": "final",
+   "published": "2017-07-25"
+  },
+  {
+   "period": "2017-08-01",
+   "value": 609.75,
+   "status": "final",
+   "published": "2017-08-01"
+  },
+  {
+   "period": "2017-08-08",
+   "value": 613.83,
+   "status": "final",
+   "published": "2017-08-08"
+  },
+  {
+   "period": "2017-08-15",
+   "value": 623.54,
+   "status": "final",
+   "published": "2017-08-15"
+  },
+  {
+   "period": "2017-08-22",
+   "value": 626.77,
+   "status": "final",
+   "published": "2017-08-22"
+  },
+  {
+   "period": "2017-08-29",
+   "value": 634.33,
+   "status": "final",
+   "published": "2017-08-29"
+  },
+  {
+   "period": "2017-09-05",
+   "value": 1241.19,
+   "status": "final",
+   "published": "2017-09-05"
+  },
+  {
+   "period": "2017-09-12",
+   "value": 1244.2,
+   "status": "final",
+   "published": "2017-09-12"
+  },
+  {
+   "period": "2017-09-19",
+   "value": 1233.69,
+   "status": "final",
+   "published": "2017-09-19"
+  },
+  {
+   "period": "2017-09-26",
+   "value": 1221.75,
+   "status": "final",
+   "published": "2017-09-26"
+  },
+  {
+   "period": "2017-10-03",
+   "value": 1211.55,
+   "status": "final",
+   "published": "2017-10-03"
+  },
+  {
+   "period": "2017-10-10",
+   "value": 1213.83,
+   "status": "final",
+   "published": "2017-10-10"
+  },
+  {
+   "period": "2017-10-17",
+   "value": 1225.48,
+   "status": "final",
+   "published": "2017-10-17"
+  },
+  {
+   "period": "2017-10-24",
+   "value": 1217.04,
+   "status": "final",
+   "published": "2017-10-24"
+  },
+  {
+   "period": "2017-10-31",
+   "value": 1215.94,
+   "status": "final",
+   "published": "2017-10-31"
+  },
+  {
+   "period": "2017-11-07",
+   "value": 1216.84,
+   "status": "final",
+   "published": "2017-11-07"
+  },
+  {
+   "period": "2017-11-14",
+   "value": 1214.23,
+   "status": "final",
+   "published": "2017-11-14"
+  },
+  {
+   "period": "2017-11-21",
+   "value": 1218.68,
+   "status": "final",
+   "published": "2017-11-21"
+  },
+  {
+   "period": "2017-11-28",
+   "value": 1226.8,
+   "status": "final",
+   "published": "2017-11-28"
+  },
+  {
+   "period": "2017-12-05",
+   "value": 1224.25,
+   "status": "final",
+   "published": "2017-12-05"
+  },
+  {
+   "period": "2017-12-12",
+   "value": 1223.32,
+   "status": "final",
+   "published": "2017-12-12"
+  },
+  {
+   "period": "2017-12-19",
+   "value": 1225.48,
+   "status": "final",
+   "published": "2017-12-19"
+  },
+  {
+   "period": "2017-12-26",
+   "value": 1237.63,
+   "status": "final",
+   "published": "2017-12-26"
+  },
+  {
+   "period": "2018-01-05",
+   "value": 1250.54,
+   "status": "final",
+   "published": "2018-01-05"
+  },
+  {
+   "period": "2018-01-09",
+   "value": 1254.57,
+   "status": "final",
+   "published": "2018-01-09"
+  },
+  {
+   "period": "2018-01-16",
+   "value": 1268.91,
+   "status": "final",
+   "published": "2018-01-16"
+  },
+  {
+   "period": "2018-01-23",
+   "value": 1274.52,
+   "status": "final",
+   "published": "2018-01-23"
+  },
+  {
+   "period": "2018-01-30",
+   "value": 1292.61,
+   "status": "final",
+   "published": "2018-01-30"
+  },
+  {
+   "period": "2018-02-06",
+   "value": 1299.97,
+   "status": "final",
+   "published": "2018-02-06"
+  },
+  {
+   "period": "2018-02-13",
+   "value": 1299.22,
+   "status": "final",
+   "published": "2018-02-13"
+  },
+  {
+   "period": "2018-02-20",
+   "value": 1289.88,
+   "status": "final",
+   "published": "2018-02-20"
+  },
+  {
+   "period": "2018-02-27",
+   "value": 1294,
+   "status": "final",
+   "published": "2018-02-27"
+  },
+  {
+   "period": "2018-03-06",
+   "value": 1289.44,
+   "status": "final",
+   "published": "2018-03-06"
+  },
+  {
+   "period": "2018-03-13",
+   "value": 1285.91,
+   "status": "final",
+   "published": "2018-03-13"
+  },
+  {
+   "period": "2018-03-23",
+   "value": 1284.71,
+   "status": "final",
+   "published": "2018-03-23"
+  },
+  {
+   "period": "2018-03-27",
+   "value": 1285.69,
+   "status": "final",
+   "published": "2018-03-27"
+  },
+  {
+   "period": "2018-04-03",
+   "value": 1290.12,
+   "status": "final",
+   "published": "2018-04-03"
+  },
+  {
+   "period": "2018-04-10",
+   "value": 1285.41,
+   "status": "final",
+   "published": "2018-04-10"
+  },
+  {
+   "period": "2018-04-17",
+   "value": 1285.61,
+   "status": "final",
+   "published": "2018-04-17"
+  },
+  {
+   "period": "2018-04-24",
+   "value": 1282.13,
+   "status": "final",
+   "published": "2018-04-24"
+  },
+  {
+   "period": "2018-05-01",
+   "value": 1274.11,
+   "status": "final",
+   "published": "2018-05-01"
+  },
+  {
+   "period": "2018-05-08",
+   "value": 1267.97,
+   "status": "final",
+   "published": "2018-05-08"
+  },
+  {
+   "period": "2018-05-15",
+   "value": 1266.2,
+   "status": "final",
+   "published": "2018-05-15"
+  },
+  {
+   "period": "2018-05-22",
+   "value": 1253.52,
+   "status": "final",
+   "published": "2018-05-22"
+  },
+  {
+   "period": "2018-05-29",
+   "value": 1249.12,
+   "status": "final",
+   "published": "2018-05-29"
+  },
+  {
+   "period": "2018-06-05",
+   "value": 1237.78,
+   "status": "final",
+   "published": "2018-06-05"
+  },
+  {
+   "period": "2018-06-12",
+   "value": 1235.24,
+   "status": "final",
+   "published": "2018-06-12"
+  },
+  {
+   "period": "2018-06-19",
+   "value": 1224.62,
+   "status": "final",
+   "published": "2018-06-19"
+  },
+  {
+   "period": "2018-06-26",
+   "value": 1210.52,
+   "status": "final",
+   "published": "2018-06-26"
+  },
+  {
+   "period": "2018-07-03",
+   "value": 1185.76,
+   "status": "final",
+   "published": "2018-07-03"
+  },
+  {
+   "period": "2018-07-10",
+   "value": 1176.79,
+   "status": "final",
+   "published": "2018-07-10"
+  },
+  {
+   "period": "2018-07-17",
+   "value": 1164.1,
+   "status": "final",
+   "published": "2018-07-17"
+  },
+  {
+   "period": "2018-07-24",
+   "value": 1151.27,
+   "status": "final",
+   "published": "2018-07-24"
+  },
+  {
+   "period": "2018-07-31",
+   "value": 1144.23,
+   "status": "final",
+   "published": "2018-07-31"
+  },
+  {
+   "period": "2018-08-07",
+   "value": 1139.39,
+   "status": "final",
+   "published": "2018-08-07"
+  },
+  {
+   "period": "2018-08-14",
+   "value": 1137.95,
+   "status": "final",
+   "published": "2018-08-14"
+  },
+  {
+   "period": "2018-08-21",
+   "value": 1135.26,
+   "status": "final",
+   "published": "2018-08-21"
+  },
+  {
+   "period": "2018-08-28",
+   "value": 1150.56,
+   "status": "final",
+   "published": "2018-08-28"
+  },
+  {
+   "period": "2018-09-06",
+   "value": 1148.31,
+   "status": "final",
+   "published": "2018-09-06"
+  },
+  {
+   "period": "2018-09-11",
+   "value": 1149.12,
+   "status": "final",
+   "published": "2018-09-11"
+  },
+  {
+   "period": "2018-09-18",
+   "value": 1170.62,
+   "status": "final",
+   "published": "2018-09-18"
+  },
+  {
+   "period": "2018-09-25",
+   "value": 1178.44,
+   "status": "final",
+   "published": "2018-09-25"
+  },
+  {
+   "period": "2018-10-03",
+   "value": 1190.98,
+   "status": "final",
+   "published": "2018-10-03"
+  },
+  {
+   "period": "2018-10-09",
+   "value": 1191.19,
+   "status": "final",
+   "published": "2018-10-09"
+  },
+  {
+   "period": "2018-10-16",
+   "value": 1186.44,
+   "status": "final",
+   "published": "2018-10-16"
+  },
+  {
+   "period": "2018-10-23",
+   "value": 1187.18,
+   "status": "final",
+   "published": "2018-10-23"
+  },
+  {
+   "period": "2018-10-30",
+   "value": 1186.44,
+   "status": "final",
+   "published": "2018-10-30"
+  },
+  {
+   "period": "2018-11-06",
+   "value": 1197.49,
+   "status": "final",
+   "published": "2018-11-06"
+  },
+  {
+   "period": "2018-11-13",
+   "value": 1189.2,
+   "status": "final",
+   "published": "2018-11-13"
+  },
+  {
+   "period": "2018-11-20",
+   "value": 1193.3,
+   "status": "final",
+   "published": "2018-11-20"
+  },
+  {
+   "period": "2018-11-27",
+   "value": 1194.52,
+   "status": "final",
+   "published": "2018-11-27"
+  },
+  {
+   "period": "2018-12-04",
+   "value": 1195.38,
+   "status": "final",
+   "published": "2018-12-04"
+  },
+  {
+   "period": "2018-12-11",
+   "value": 1209.41,
+   "status": "final",
+   "published": "2018-12-11"
+  },
+  {
+   "period": "2018-12-18",
+   "value": 1205.73,
+   "status": "final",
+   "published": "2018-12-18"
+  },
+  {
+   "period": "2018-12-25",
+   "value": 1207.79,
+   "status": "final",
+   "published": "2018-12-25"
+  },
+  {
+   "period": "2019-01-01",
+   "value": 1212.46,
+   "status": "final",
+   "published": "2019-01-01"
+  },
+  {
+   "period": "2019-01-08",
+   "value": 1214.2,
+   "status": "final",
+   "published": "2019-01-08"
+  },
+  {
+   "period": "2019-01-15",
+   "value": 1236.19,
+   "status": "final",
+   "published": "2019-01-15"
+  },
+  {
+   "period": "2019-01-22",
+   "value": 1236.36,
+   "status": "final",
+   "published": "2019-01-22"
+  },
+  {
+   "period": "2019-01-29",
+   "value": 1243.17,
+   "status": "final",
+   "published": "2019-01-29"
+  },
+  {
+   "period": "2019-02-05",
+   "value": 1246.04,
+   "status": "final",
+   "published": "2019-02-05"
+  },
+  {
+   "period": "2019-02-12",
+   "value": 1245.09,
+   "status": "final",
+   "published": "2019-02-12"
+  },
+  {
+   "period": "2019-02-19",
+   "value": 1239.98,
+   "status": "final",
+   "published": "2019-02-19"
+  },
+  {
+   "period": "2019-02-26",
+   "value": 1252.11,
+   "status": "final",
+   "published": "2019-02-26"
+  },
+  {
+   "period": "2019-03-05",
+   "value": 1251.78,
+   "status": "final",
+   "published": "2019-03-05"
+  },
+  {
+   "period": "2019-03-12",
+   "value": 1246.13,
+   "status": "final",
+   "published": "2019-03-12"
+  },
+  {
+   "period": "2019-03-19",
+   "value": 1248.05,
+   "status": "final",
+   "published": "2019-03-19"
+  },
+  {
+   "period": "2019-03-26",
+   "value": 1249.21,
+   "status": "final",
+   "published": "2019-03-26"
+  },
+  {
+   "period": "2019-04-02",
+   "value": 1254.56,
+   "status": "final",
+   "published": "2019-04-02"
+  },
+  {
+   "period": "2019-04-09",
+   "value": 1257.98,
+   "status": "final",
+   "published": "2019-04-09"
+  },
+  {
+   "period": "2019-04-16",
+   "value": 1261.26,
+   "status": "final",
+   "published": "2019-04-16"
+  },
+  {
+   "period": "2019-04-23",
+   "value": 1259.3,
+   "status": "final",
+   "published": "2019-04-23"
+  },
+  {
+   "period": "2019-04-30",
+   "value": 1255.24,
+   "status": "final",
+   "published": "2019-04-30"
+  },
+  {
+   "period": "2019-05-07",
+   "value": 1254.72,
+   "status": "final",
+   "published": "2019-05-07"
+  },
+  {
+   "period": "2019-05-14",
+   "value": 1239.89,
+   "status": "final",
+   "published": "2019-05-14"
+  },
+  {
+   "period": "2019-05-21",
+   "value": 1222.99,
+   "status": "final",
+   "published": "2019-05-21"
+  },
+  {
+   "period": "2019-05-28",
+   "value": 1229.9,
+   "status": "final",
+   "published": "2019-05-28"
+  },
+  {
+   "period": "2019-06-04",
+   "value": 1233.37,
+   "status": "final",
+   "published": "2019-06-04"
+  },
+  {
+   "period": "2019-06-11",
+   "value": 1233.57,
+   "status": "final",
+   "published": "2019-06-11"
+  },
+  {
+   "period": "2019-06-18",
+   "value": 1232.65,
+   "status": "final",
+   "published": "2019-06-18"
+  },
+  {
+   "period": "2019-06-25",
+   "value": 1246.59,
+   "status": "final",
+   "published": "2019-06-25"
+  },
+  {
+   "period": "2019-07-02",
+   "value": 1249.05,
+   "status": "final",
+   "published": "2019-07-02"
+  },
+  {
+   "period": "2019-07-09",
+   "value": 1244.59,
+   "status": "final",
+   "published": "2019-07-09"
+  },
+  {
+   "period": "2019-07-16",
+   "value": 1247.82,
+   "status": "final",
+   "published": "2019-07-16"
+  },
+  {
+   "period": "2019-07-23",
+   "value": 1253.34,
+   "status": "final",
+   "published": "2019-07-23"
+  },
+  {
+   "period": "2019-07-30",
+   "value": 1259.97,
+   "status": "final",
+   "published": "2019-07-30"
+  },
+  {
+   "period": "2019-08-06",
+   "value": 1254.54,
+   "status": "final",
+   "published": "2019-08-06"
+  },
+  {
+   "period": "2019-08-10",
+   "value": 1260.93,
+   "status": "final",
+   "published": "2019-08-10"
+  },
+  {
+   "period": "2019-08-16",
+   "value": 1290.3,
+   "status": "final",
+   "published": "2019-08-16"
+  },
+  {
+   "period": "2019-08-21",
+   "value": 1331.08,
+   "status": "final",
+   "published": "2019-08-21"
+  },
+  {
+   "period": "2019-08-27",
+   "value": 1321.61,
+   "status": "final",
+   "published": "2019-08-27"
+  },
+  {
+   "period": "2019-09-05",
+   "value": 1307.3,
+   "status": "final",
+   "published": "2019-09-05"
+  },
+  {
+   "period": "2019-09-10",
+   "value": 1320.89,
+   "status": "final",
+   "published": "2019-09-10"
+  },
+  {
+   "period": "2019-09-17",
+   "value": 1330.14,
+   "status": "final",
+   "published": "2019-09-17"
+  },
+  {
+   "period": "2019-09-24",
+   "value": 1329.1,
+   "status": "final",
+   "published": "2019-09-24"
+  },
+  {
+   "period": "2019-10-01",
+   "value": 1326.44,
+   "status": "final",
+   "published": "2019-10-01"
+  },
+  {
+   "period": "2019-10-08",
+   "value": 1319.77,
+   "status": "final",
+   "published": "2019-10-08"
+  },
+  {
+   "period": "2019-10-15",
+   "value": 1334.2,
+   "status": "final",
+   "published": "2019-10-15"
+  },
+  {
+   "period": "2019-10-22",
+   "value": 1334.44,
+   "status": "final",
+   "published": "2019-10-22"
+  },
+  {
+   "period": "2019-10-29",
+   "value": 1339.53,
+   "status": "final",
+   "published": "2019-10-29"
+  },
+  {
+   "period": "2019-11-05",
+   "value": 1345.39,
+   "status": "final",
+   "published": "2019-11-05"
+  },
+  {
+   "period": "2019-11-12",
+   "value": 1356.72,
+   "status": "final",
+   "published": "2019-11-12"
+  },
+  {
+   "period": "2019-11-19",
+   "value": 1355.83,
+   "status": "final",
+   "published": "2019-11-19"
+  },
+  {
+   "period": "2019-11-26",
+   "value": 1348.89,
+   "status": "final",
+   "published": "2019-11-26"
+  },
+  {
+   "period": "2019-12-03",
+   "value": 1352.76,
+   "status": "final",
+   "published": "2019-12-03"
+  },
+  {
+   "period": "2019-12-10",
+   "value": 1355.77,
+   "status": "final",
+   "published": "2019-12-10"
+  },
+  {
+   "period": "2019-12-17",
+   "value": 1364.73,
+   "status": "final",
+   "published": "2019-12-17"
+  },
+  {
+   "period": "2019-12-24",
+   "value": 1358.26,
+   "status": "final",
+   "published": "2019-12-24"
+  },
+  {
+   "period": "2019-12-31",
+   "value": 1359.12,
+   "status": "final",
+   "published": "2019-12-31"
+  },
+  {
+   "period": "2020-01-07",
+   "value": 1365.12,
+   "status": "final",
+   "published": "2020-01-07"
+  },
+  {
+   "period": "2020-01-14",
+   "value": 1380.61,
+   "status": "final",
+   "published": "2020-01-14"
+  },
+  {
+   "period": "2020-01-21",
+   "value": 1391.92,
+   "status": "final",
+   "published": "2020-01-21"
+  },
+  {
+   "period": "2020-01-28",
+   "value": 1378.72,
+   "status": "final",
+   "published": "2020-01-28"
+  },
+  {
+   "period": "2020-02-04",
+   "value": 1375.6,
+   "status": "final",
+   "published": "2020-02-04"
+  },
+  {
+   "period": "2020-02-11",
+   "value": 1362.68,
+   "status": "final",
+   "published": "2020-02-11"
+  },
+  {
+   "period": "2020-02-18",
+   "value": 1363.96,
+   "status": "final",
+   "published": "2020-02-18"
+  },
+  {
+   "period": "2020-02-25",
+   "value": 1355.96,
+   "status": "final",
+   "published": "2020-02-25"
+  },
+  {
+   "period": "2020-03-03",
+   "value": 1360.95,
+   "status": "final",
+   "published": "2020-03-03"
+  },
+  {
+   "period": "2020-03-10",
+   "value": 1370.97,
+   "status": "final",
+   "published": "2020-03-10"
+  },
+  {
+   "period": "2020-03-17",
+   "value": 1359.35,
+   "status": "final",
+   "published": "2020-03-17"
+  },
+  {
+   "period": "2020-03-25",
+   "value": 1344.53,
+   "status": "final",
+   "published": "2020-03-25"
+  },
+  {
+   "period": "2020-03-31",
+   "value": 1346.88,
+   "status": "final",
+   "published": "2020-03-31"
+  },
+  {
+   "period": "2020-04-07",
+   "value": 1352.47,
+   "status": "final",
+   "published": "2020-04-07"
+  },
+  {
+   "period": "2020-04-14",
+   "value": 1378.46,
+   "status": "final",
+   "published": "2020-04-14"
+  },
+  {
+   "period": "2020-04-16",
+   "value": 1436.62,
+   "status": "final",
+   "published": "2020-04-16"
+  },
+  {
+   "period": "2020-04-21",
+   "value": 1433.71,
+   "status": "final",
+   "published": "2020-04-21"
+  },
+  {
+   "period": "2020-04-28",
+   "value": 1430.53,
+   "status": "final",
+   "published": "2020-04-28"
+  },
+  {
+   "period": "2020-05-05",
+   "value": 1434.72,
+   "status": "final",
+   "published": "2020-05-05"
+  },
+  {
+   "period": "2020-05-12",
+   "value": 1433.18,
+   "status": "final",
+   "published": "2020-05-12"
+  },
+  {
+   "period": "2020-05-19",
+   "value": 1426.44,
+   "status": "final",
+   "published": "2020-05-19"
+  },
+  {
+   "period": "2020-05-26",
+   "value": 1422.68,
+   "status": "final",
+   "published": "2020-05-26"
+  },
+  {
+   "period": "2020-06-02",
+   "value": 1422.37,
+   "status": "final",
+   "published": "2020-06-02"
+  },
+  {
+   "period": "2020-06-09",
+   "value": 1433.9,
+   "status": "final",
+   "published": "2020-06-09"
+  },
+  {
+   "period": "2020-06-16",
+   "value": 1433.78,
+   "status": "final",
+   "published": "2020-06-16"
+  },
+  {
+   "period": "2020-06-23",
+   "value": 1438.72,
+   "status": "final",
+   "published": "2020-06-23"
+  },
+  {
+   "period": "2020-06-30",
+   "value": 1437.53,
+   "status": "final",
+   "published": "2020-06-30"
+  },
+  {
+   "period": "2020-07-07",
+   "value": 1441.45,
+   "status": "final",
+   "published": "2020-07-07"
+  },
+  {
+   "period": "2020-07-14",
+   "value": 1456.63,
+   "status": "final",
+   "published": "2020-07-14"
+  },
+  {
+   "period": "2020-07-21",
+   "value": 1460.46,
+   "status": "final",
+   "published": "2020-07-21"
+  },
+  {
+   "period": "2020-07-28",
+   "value": 1455.33,
+   "status": "final",
+   "published": "2020-07-28"
+  },
+  {
+   "period": "2020-08-04",
+   "value": 1463.91,
+   "status": "final",
+   "published": "2020-08-04"
+  },
+  {
+   "period": "2020-08-11",
+   "value": 1468.6,
+   "status": "final",
+   "published": "2020-08-11"
+  },
+  {
+   "period": "2020-08-18",
+   "value": 1474.33,
+   "status": "final",
+   "published": "2020-08-18"
+  },
+  {
+   "period": "2020-08-25",
+   "value": 1483.52,
+   "status": "final",
+   "published": "2020-08-25"
+  },
+  {
+   "period": "2020-09-03",
+   "value": 1504.29,
+   "status": "final",
+   "published": "2020-09-03"
+  },
+  {
+   "period": "2020-09-08",
+   "value": 1501.87,
+   "status": "final",
+   "published": "2020-09-08"
+  },
+  {
+   "period": "2020-09-15",
+   "value": 1506.71,
+   "status": "final",
+   "published": "2020-09-15"
+  },
+  {
+   "period": "2020-09-22",
+   "value": 1524.29,
+   "status": "final",
+   "published": "2020-09-22"
+  },
+  {
+   "period": "2020-09-29",
+   "value": 1512.93,
+   "status": "final",
+   "published": "2020-09-29"
+  },
+  {
+   "period": "2020-10-06",
+   "value": 1522.83,
+   "status": "final",
+   "published": "2020-10-06"
+  },
+  {
+   "period": "2020-10-13",
+   "value": 1548.49,
+   "status": "final",
+   "published": "2020-10-13"
+  },
+  {
+   "period": "2020-10-20",
+   "value": 1548.9,
+   "status": "final",
+   "published": "2020-10-20"
+  },
+  {
+   "period": "2020-10-27",
+   "value": 1549.88,
+   "status": "final",
+   "published": "2020-10-27"
+  },
+  {
+   "period": "2020-11-03",
+   "value": 1549.17,
+   "status": "final",
+   "published": "2020-11-03"
+  },
+  {
+   "period": "2020-11-10",
+   "value": 1570.65,
+   "status": "final",
+   "published": "2020-11-10"
+  },
+  {
+   "period": "2020-11-17",
+   "value": 1573.45,
+   "status": "final",
+   "published": "2020-11-17"
+  },
+  {
+   "period": "2020-11-24",
+   "value": 1587.44,
+   "status": "final",
+   "published": "2020-11-24"
+  },
+  {
+   "period": "2020-12-01",
+   "value": 1586.2,
+   "status": "final",
+   "published": "2020-12-01"
+  },
+  {
+   "period": "2020-12-08",
+   "value": 1599.22,
+   "status": "final",
+   "published": "2020-12-08"
+  },
+  {
+   "period": "2020-12-15",
+   "value": 1598.77,
+   "status": "final",
+   "published": "2020-12-15"
+  },
+  {
+   "period": "2020-12-22",
+   "value": 1602.77,
+   "status": "final",
+   "published": "2020-12-22"
+  },
+  {
+   "period": "2020-12-29",
+   "value": 1601.78,
+   "status": "final",
+   "published": "2020-12-29"
+  },
+  {
+   "period": "2021-01-05",
+   "value": 1601.45,
+   "status": "final",
+   "published": "2021-01-05"
+  },
+  {
+   "period": "2021-01-12",
+   "value": 1617.48,
+   "status": "final",
+   "published": "2021-01-12"
+  },
+  {
+   "period": "2021-01-19",
+   "value": 1620.5,
+   "status": "final",
+   "published": "2021-01-19"
+  },
+  {
+   "period": "2021-01-26",
+   "value": 1623.05,
+   "status": "final",
+   "published": "2021-01-26"
+  },
+  {
+   "period": "2021-02-02",
+   "value": 1640.54,
+   "status": "final",
+   "published": "2021-02-02"
+  },
+  {
+   "period": "2021-02-09",
+   "value": 1628.55,
+   "status": "final",
+   "published": "2021-02-09"
+  },
+  {
+   "period": "2021-02-16",
+   "value": 1632.05,
+   "status": "final",
+   "published": "2021-02-16"
+  },
+  {
+   "period": "2021-02-17",
+   "value": 1630.05,
+   "status": "final",
+   "published": "2021-02-17"
+  },
+  {
+   "period": "2021-02-18",
+   "value": 1629.17,
+   "status": "final",
+   "published": "2021-02-18"
+  },
+  {
+   "period": "2021-02-19",
+   "value": 1625.87,
+   "status": "final",
+   "published": "2021-02-19"
+  },
+  {
+   "period": "2021-02-22",
+   "value": 1632.06,
+   "status": "final",
+   "published": "2021-02-22"
+  },
+  {
+   "period": "2021-02-23",
+   "value": 1631.77,
+   "status": "final",
+   "published": "2021-02-23"
+  },
+  {
+   "period": "2021-02-24",
+   "value": 1631.66,
+   "status": "final",
+   "published": "2021-02-24"
+  },
+  {
+   "period": "2021-02-25",
+   "value": 1637.27,
+   "status": "final",
+   "published": "2021-02-25"
+  },
+  {
+   "period": "2021-02-26",
+   "value": 1634.03,
+   "status": "final",
+   "published": "2021-02-26"
+  },
+  {
+   "period": "2021-03-01",
+   "value": 1628.5,
+   "status": "final",
+   "published": "2021-03-01"
+  },
+  {
+   "period": "2021-03-02",
+   "value": 1627.28,
+   "status": "final",
+   "published": "2021-03-02"
+  },
+  {
+   "period": "2021-03-03",
+   "value": 1622.58,
+   "status": "final",
+   "published": "2021-03-03"
+  },
+  {
+   "period": "2021-03-04",
+   "value": 1622.48,
+   "status": "final",
+   "published": "2021-03-04"
+  },
+  {
+   "period": "2021-03-05",
+   "value": 1619.58,
+   "status": "final",
+   "published": "2021-03-05"
+  },
+  {
+   "period": "2021-03-09",
+   "value": 1617.98,
+   "status": "final",
+   "published": "2021-03-09"
+  },
+  {
+   "period": "2021-03-10",
+   "value": 1611.6,
+   "status": "final",
+   "published": "2021-03-10"
+  },
+  {
+   "period": "2021-03-11",
+   "value": 1613.95,
+   "status": "final",
+   "published": "2021-03-11"
+  },
+  {
+   "period": "2021-03-12",
+   "value": 1620.06,
+   "status": "final",
+   "published": "2021-03-12"
+  },
+  {
+   "period": "2021-03-15",
+   "value": 1616.3,
+   "status": "final",
+   "published": "2021-03-15"
+  },
+  {
+   "period": "2021-03-16",
+   "value": 1619.86,
+   "status": "final",
+   "published": "2021-03-16"
+  },
+  {
+   "period": "2021-03-17",
+   "value": 1620.77,
+   "status": "final",
+   "published": "2021-03-17"
+  },
+  {
+   "period": "2021-03-18",
+   "value": 1618.47,
+   "status": "final",
+   "published": "2021-03-18"
+  },
+  {
+   "period": "2021-03-19",
+   "value": 1616.64,
+   "status": "final",
+   "published": "2021-03-19"
+  },
+  {
+   "period": "2021-03-23",
+   "value": 1614.46,
+   "status": "final",
+   "published": "2021-03-23"
+  },
+  {
+   "period": "2021-03-24",
+   "value": 1611.58,
+   "status": "final",
+   "published": "2021-03-24"
+  },
+  {
+   "period": "2021-03-25",
+   "value": 1611.61,
+   "status": "final",
+   "published": "2021-03-25"
+  },
+  {
+   "period": "2021-03-26",
+   "value": 1604.59,
+   "status": "final",
+   "published": "2021-03-26"
+  },
+  {
+   "period": "2021-03-27",
+   "value": 1607.28,
+   "status": "final",
+   "published": "2021-03-27"
+  },
+  {
+   "period": "2021-03-29",
+   "value": 1605.44,
+   "status": "final",
+   "published": "2021-03-29"
+  },
+  {
+   "period": "2021-03-30",
+   "value": 1598.25,
+   "status": "final",
+   "published": "2021-03-30"
+  },
+  {
+   "period": "2021-03-31",
+   "value": 1595.43,
+   "status": "final",
+   "published": "2021-03-31"
+  },
+  {
+   "period": "2021-04-01",
+   "value": 1600.01,
+   "status": "final",
+   "published": "2021-04-01"
+  },
+  {
+   "period": "2021-04-02",
+   "value": 1592.95,
+   "status": "final",
+   "published": "2021-04-02"
+  },
+  {
+   "period": "2021-04-05",
+   "value": 1595.86,
+   "status": "final",
+   "published": "2021-04-05"
+  },
+  {
+   "period": "2021-04-06",
+   "value": 1596.29,
+   "status": "final",
+   "published": "2021-04-06"
+  },
+  {
+   "period": "2021-04-07",
+   "value": 1597.64,
+   "status": "final",
+   "published": "2021-04-07"
+  },
+  {
+   "period": "2021-04-08",
+   "value": 1601.4,
+   "status": "final",
+   "published": "2021-04-08"
+  },
+  {
+   "period": "2021-04-09",
+   "value": 1598.92,
+   "status": "final",
+   "published": "2021-04-09"
+  },
+  {
+   "period": "2021-04-12",
+   "value": 1597.9,
+   "status": "final",
+   "published": "2021-04-12"
+  },
+  {
+   "period": "2021-04-13",
+   "value": 1600.11,
+   "status": "final",
+   "published": "2021-04-13"
+  },
+  {
+   "period": "2021-04-14",
+   "value": 1602.28,
+   "status": "final",
+   "published": "2021-04-14"
+  },
+  {
+   "period": "2021-04-15",
+   "value": 1607.11,
+   "status": "final",
+   "published": "2021-04-15"
+  },
+  {
+   "period": "2021-04-16",
+   "value": 1610.44,
+   "status": "final",
+   "published": "2021-04-16"
+  },
+  {
+   "period": "2021-04-19",
+   "value": 1611.83,
+   "status": "final",
+   "published": "2021-04-19"
+  },
+  {
+   "period": "2021-04-20",
+   "value": 1617.14,
+   "status": "final",
+   "published": "2021-04-20"
+  },
+  {
+   "period": "2021-04-21",
+   "value": 1621.82,
+   "status": "final",
+   "published": "2021-04-21"
+  },
+  {
+   "period": "2021-04-22",
+   "value": 1623.66,
+   "status": "final",
+   "published": "2021-04-22"
+  },
+  {
+   "period": "2021-04-23",
+   "value": 1623.03,
+   "status": "final",
+   "published": "2021-04-23"
+  },
+  {
+   "period": "2021-04-26",
+   "value": 1623.01,
+   "status": "final",
+   "published": "2021-04-26"
+  },
+  {
+   "period": "2021-04-27",
+   "value": 1626.48,
+   "status": "final",
+   "published": "2021-04-27"
+  },
+  {
+   "period": "2021-04-28",
+   "value": 1623.52,
+   "status": "final",
+   "published": "2021-04-28"
+  },
+  {
+   "period": "2021-04-29",
+   "value": 1621.64,
+   "status": "final",
+   "published": "2021-04-29"
+  },
+  {
+   "period": "2021-04-30",
+   "value": 1624.71,
+   "status": "final",
+   "published": "2021-04-30"
+  },
+  {
+   "period": "2021-05-03",
+   "value": 1627.28,
+   "status": "final",
+   "published": "2021-05-03"
+  },
+  {
+   "period": "2021-05-04",
+   "value": 1625.47,
+   "status": "final",
+   "published": "2021-05-04"
+  },
+  {
+   "period": "2021-05-05",
+   "value": 1624.15,
+   "status": "final",
+   "published": "2021-05-05"
+  },
+  {
+   "period": "2021-05-06",
+   "value": 1622.19,
+   "status": "final",
+   "published": "2021-05-06"
+  },
+  {
+   "period": "2021-05-07",
+   "value": 1620.84,
+   "status": "final",
+   "published": "2021-05-07"
+  },
+  {
+   "period": "2021-05-10",
+   "value": 1628.73,
+   "status": "final",
+   "published": "2021-05-10"
+  },
+  {
+   "period": "2021-05-11",
+   "value": 1641.88,
+   "status": "final",
+   "published": "2021-05-11"
+  },
+  {
+   "period": "2021-05-12",
+   "value": 1641.49,
+   "status": "final",
+   "published": "2021-05-12"
+  },
+  {
+   "period": "2021-05-17",
+   "value": 1638.1,
+   "status": "final",
+   "published": "2021-05-17"
+  },
+  {
+   "period": "2021-05-18",
+   "value": 1640.8,
+   "status": "final",
+   "published": "2021-05-18"
+  },
+  {
+   "period": "2021-05-19",
+   "value": 1646.33,
+   "status": "final",
+   "published": "2021-05-19"
+  },
+  {
+   "period": "2021-05-20",
+   "value": 1644.1,
+   "status": "final",
+   "published": "2021-05-20"
+  },
+  {
+   "period": "2021-05-21",
+   "value": 1646.12,
+   "status": "final",
+   "published": "2021-05-21"
+  },
+  {
+   "period": "2021-05-24",
+   "value": 1644.94,
+   "status": "final",
+   "published": "2021-05-24"
+  },
+  {
+   "period": "2021-05-25",
+   "value": 1648.33,
+   "status": "final",
+   "published": "2021-05-25"
+  },
+  {
+   "period": "2021-05-26",
+   "value": 1655.28,
+   "status": "final",
+   "published": "2021-05-26"
+  },
+  {
+   "period": "2021-05-27",
+   "value": 1659.46,
+   "status": "final",
+   "published": "2021-05-27"
+  },
+  {
+   "period": "2021-05-28",
+   "value": 1660.35,
+   "status": "final",
+   "published": "2021-05-28"
+  },
+  {
+   "period": "2021-05-31",
+   "value": 1661.66,
+   "status": "final",
+   "published": "2021-05-31"
+  },
+  {
+   "period": "2021-06-01",
+   "value": 1658.64,
+   "status": "final",
+   "published": "2021-06-01"
+  },
+  {
+   "period": "2021-06-02",
+   "value": 1655.14,
+   "status": "final",
+   "published": "2021-06-02"
+  },
+  {
+   "period": "2021-06-03",
+   "value": 1652.66,
+   "status": "final",
+   "published": "2021-06-03"
+  },
+  {
+   "period": "2021-06-04",
+   "value": 1649.12,
+   "status": "final",
+   "published": "2021-06-04"
+  },
+  {
+   "period": "2021-06-07",
+   "value": 1645.41,
+   "status": "final",
+   "published": "2021-06-07"
+  },
+  {
+   "period": "2021-06-08",
+   "value": 1646.42,
+   "status": "final",
+   "published": "2021-06-08"
+  },
+  {
+   "period": "2021-06-09",
+   "value": 1649.73,
+   "status": "final",
+   "published": "2021-06-09"
+  },
+  {
+   "period": "2021-06-10",
+   "value": 1655.01,
+   "status": "final",
+   "published": "2021-06-10"
+  },
+  {
+   "period": "2021-06-11",
+   "value": 1656.63,
+   "status": "final",
+   "published": "2021-06-11"
+  },
+  {
+   "period": "2021-06-14",
+   "value": 1658.22,
+   "status": "final",
+   "published": "2021-06-14"
+  },
+  {
+   "period": "2021-06-15",
+   "value": 1657.99,
+   "status": "final",
+   "published": "2021-06-15"
+  },
+  {
+   "period": "2021-06-16",
+   "value": 1658.73,
+   "status": "final",
+   "published": "2021-06-16"
+  },
+  {
+   "period": "2021-06-17",
+   "value": 1655.1,
+   "status": "final",
+   "published": "2021-06-17"
+  },
+  {
+   "period": "2021-06-18",
+   "value": 1644.83,
+   "status": "final",
+   "published": "2021-06-18"
+  },
+  {
+   "period": "2021-06-21",
+   "value": 1641.85,
+   "status": "final",
+   "published": "2021-06-21"
+  },
+  {
+   "period": "2021-06-22",
+   "value": 1636.85,
+   "status": "final",
+   "published": "2021-06-22"
+  },
+  {
+   "period": "2021-06-23",
+   "value": 1633.83,
+   "status": "final",
+   "published": "2021-06-23"
+  },
+  {
+   "period": "2021-06-24",
+   "value": 1632.22,
+   "status": "final",
+   "published": "2021-06-24"
+  },
+  {
+   "period": "2021-06-25",
+   "value": 1633.22,
+   "status": "final",
+   "published": "2021-06-25"
+  },
+  {
+   "period": "2021-06-28",
+   "value": 1639.03,
+   "status": "final",
+   "published": "2021-06-28"
+  },
+  {
+   "period": "2021-06-29",
+   "value": 1639.82,
+   "status": "final",
+   "published": "2021-06-29"
+  },
+  {
+   "period": "2021-06-30",
+   "value": 1642.14,
+   "status": "final",
+   "published": "2021-06-30"
+  },
+  {
+   "period": "2021-07-01",
+   "value": 1639.98,
+   "status": "final",
+   "published": "2021-07-01"
+  },
+  {
+   "period": "2021-07-02",
+   "value": 1637.6,
+   "status": "final",
+   "published": "2021-07-02"
+  },
+  {
+   "period": "2021-07-05",
+   "value": 1637.61,
+   "status": "final",
+   "published": "2021-07-05"
+  },
+  {
+   "period": "2021-07-06",
+   "value": 1639.55,
+   "status": "final",
+   "published": "2021-07-06"
+  },
+  {
+   "period": "2021-07-07",
+   "value": 1639.79,
+   "status": "final",
+   "published": "2021-07-07"
+  },
+  {
+   "period": "2021-07-08",
+   "value": 1643.78,
+   "status": "final",
+   "published": "2021-07-08"
+  },
+  {
+   "period": "2021-07-09",
+   "value": 1640.09,
+   "status": "final",
+   "published": "2021-07-09"
+  },
+  {
+   "period": "2021-07-12",
+   "value": 1637.17,
+   "status": "final",
+   "published": "2021-07-12"
+  },
+  {
+   "period": "2021-07-13",
+   "value": 1642.86,
+   "status": "final",
+   "published": "2021-07-13"
+  },
+  {
+   "period": "2021-07-14",
+   "value": 1646.58,
+   "status": "final",
+   "published": "2021-07-14"
+  },
+  {
+   "period": "2021-07-15",
+   "value": 1647.73,
+   "status": "final",
+   "published": "2021-07-15"
+  },
+  {
+   "period": "2021-07-16",
+   "value": 1649.12,
+   "status": "final",
+   "published": "2021-07-16"
+  },
+  {
+   "period": "2021-07-17",
+   "value": 1643.21,
+   "status": "final",
+   "published": "2021-07-17"
+  },
+  {
+   "period": "2021-07-19",
+   "value": 1637.76,
+   "status": "final",
+   "published": "2021-07-19"
+  },
+  {
+   "period": "2021-07-23",
+   "value": 1633.96,
+   "status": "final",
+   "published": "2021-07-23"
+  },
+  {
+   "period": "2021-07-24",
+   "value": 1639.61,
+   "status": "final",
+   "published": "2021-07-24"
+  },
+  {
+   "period": "2021-07-26",
+   "value": 1640.75,
+   "status": "final",
+   "published": "2021-07-26"
+  },
+  {
+   "period": "2021-07-27",
+   "value": 1644.22,
+   "status": "final",
+   "published": "2021-07-27"
+  },
+  {
+   "period": "2021-07-28",
+   "value": 1641.69,
+   "status": "final",
+   "published": "2021-07-28"
+  },
+  {
+   "period": "2021-07-29",
+   "value": 1638.69,
+   "status": "final",
+   "published": "2021-07-29"
+  },
+  {
+   "period": "2021-07-30",
+   "value": 1644.94,
+   "status": "final",
+   "published": "2021-07-30"
+  },
+  {
+   "period": "2021-08-02",
+   "value": 1647.82,
+   "status": "final",
+   "published": "2021-08-02"
+  },
+  {
+   "period": "2021-08-03",
+   "value": 1649,
+   "status": "final",
+   "published": "2021-08-03"
+  },
+  {
+   "period": "2021-08-04",
+   "value": 1646.94,
+   "status": "final",
+   "published": "2021-08-04"
+  },
+  {
+   "period": "2021-08-05",
+   "value": 1645.8,
+   "status": "final",
+   "published": "2021-08-05"
+  },
+  {
+   "period": "2021-08-06",
+   "value": 1643.12,
+   "status": "final",
+   "published": "2021-08-06"
+  },
+  {
+   "period": "2021-08-09",
+   "value": 1645.04,
+   "status": "final",
+   "published": "2021-08-09"
+  },
+  {
+   "period": "2021-08-10",
+   "value": 1640.73,
+   "status": "final",
+   "published": "2021-08-10"
+  },
+  {
+   "period": "2021-08-11",
+   "value": 1643.09,
+   "status": "final",
+   "published": "2021-08-11"
+  },
+  {
+   "period": "2021-08-12",
+   "value": 1643.44,
+   "status": "final",
+   "published": "2021-08-12"
+  },
+  {
+   "period": "2021-08-13",
+   "value": 1647.98,
+   "status": "final",
+   "published": "2021-08-13"
+  },
+  {
+   "period": "2021-08-16",
+   "value": 1648.2,
+   "status": "final",
+   "published": "2021-08-16"
+  },
+  {
+   "period": "2021-08-17",
+   "value": 1646.36,
+   "status": "final",
+   "published": "2021-08-17"
+  },
+  {
+   "period": "2021-08-18",
+   "value": 1643.77,
+   "status": "final",
+   "published": "2021-08-18"
+  },
+  {
+   "period": "2021-08-19",
+   "value": 1642.31,
+   "status": "final",
+   "published": "2021-08-19"
+  },
+  {
+   "period": "2021-08-20",
+   "value": 1637.91,
+   "status": "final",
+   "published": "2021-08-20"
+  },
+  {
+   "period": "2021-08-23",
+   "value": 1637.24,
+   "status": "final",
+   "published": "2021-08-23"
+  },
+  {
+   "period": "2021-08-24",
+   "value": 1641.01,
+   "status": "final",
+   "published": "2021-08-24"
+  },
+  {
+   "period": "2021-08-25",
+   "value": 1641.28,
+   "status": "final",
+   "published": "2021-08-25"
+  },
+  {
+   "period": "2021-08-26",
+   "value": 1645.25,
+   "status": "final",
+   "published": "2021-08-26"
+  },
+  {
+   "period": "2021-08-27",
+   "value": 1641.28,
+   "status": "final",
+   "published": "2021-08-27"
+  },
+  {
+   "period": "2021-08-30",
+   "value": 1644.29,
+   "status": "final",
+   "published": "2021-08-30"
+  },
+  {
+   "period": "2021-08-31",
+   "value": 1646.96,
+   "status": "final",
+   "published": "2021-08-31"
+  },
+  {
+   "period": "2021-09-06",
+   "value": 1651.35,
+   "status": "final",
+   "published": "2021-09-06"
+  },
+  {
+   "period": "2021-09-07",
+   "value": 1654.78,
+   "status": "final",
+   "published": "2021-09-07"
+  },
+  {
+   "period": "2021-09-08",
+   "value": 1654.71,
+   "status": "final",
+   "published": "2021-09-08"
+  },
+  {
+   "period": "2021-09-09",
+   "value": 1653.9,
+   "status": "final",
+   "published": "2021-09-09"
+  },
+  {
+   "period": "2021-09-10",
+   "value": 1652.56,
+   "status": "final",
+   "published": "2021-09-10"
+  },
+  {
+   "period": "2021-09-13",
+   "value": 1654.9,
+   "status": "final",
+   "published": "2021-09-13"
+  },
+  {
+   "period": "2021-09-14",
+   "value": 1650.2,
+   "status": "final",
+   "published": "2021-09-14"
+  },
+  {
+   "period": "2021-09-15",
+   "value": 1658.13,
+   "status": "final",
+   "published": "2021-09-15"
+  },
+  {
+   "period": "2021-09-16",
+   "value": 1664.21,
+   "status": "final",
+   "published": "2021-09-16"
+  },
+  {
+   "period": "2021-09-17",
+   "value": 1657.01,
+   "status": "final",
+   "published": "2021-09-17"
+  },
+  {
+   "period": "2021-09-20",
+   "value": 1653.38,
+   "status": "final",
+   "published": "2021-09-20"
+  },
+  {
+   "period": "2021-09-21",
+   "value": 1652.68,
+   "status": "final",
+   "published": "2021-09-21"
+  },
+  {
+   "period": "2021-09-22",
+   "value": 1652.89,
+   "status": "final",
+   "published": "2021-09-22"
+  },
+  {
+   "period": "2021-09-23",
+   "value": 1651.39,
+   "status": "final",
+   "published": "2021-09-23"
+  },
+  {
+   "period": "2021-09-24",
+   "value": 1653.11,
+   "status": "final",
+   "published": "2021-09-24"
+  },
+  {
+   "period": "2021-09-27",
+   "value": 1647.67,
+   "status": "final",
+   "published": "2021-09-27"
+  },
+  {
+   "period": "2021-09-28",
+   "value": 1650.35,
+   "status": "final",
+   "published": "2021-09-28"
+  },
+  {
+   "period": "2021-09-29",
+   "value": 1652.96,
+   "status": "final",
+   "published": "2021-09-29"
+  },
+  {
+   "period": "2021-09-30",
+   "value": 1653.43,
+   "status": "final",
+   "published": "2021-09-30"
+  },
+  {
+   "period": "2021-10-04",
+   "value": 1654.75,
+   "status": "final",
+   "published": "2021-10-04"
+  },
+  {
+   "period": "2021-10-05",
+   "value": 1656.3,
+   "status": "final",
+   "published": "2021-10-05"
+  },
+  {
+   "period": "2021-10-06",
+   "value": 1657.91,
+   "status": "final",
+   "published": "2021-10-06"
+  },
+  {
+   "period": "2021-10-07",
+   "value": 1655.27,
+   "status": "final",
+   "published": "2021-10-07"
+  },
+  {
+   "period": "2021-10-08",
+   "value": 1656.33,
+   "status": "final",
+   "published": "2021-10-08"
+  },
+  {
+   "period": "2021-10-11",
+   "value": 1656.67,
+   "status": "final",
+   "published": "2021-10-11"
+  },
+  {
+   "period": "2021-10-12",
+   "value": 1654.46,
+   "status": "final",
+   "published": "2021-10-12"
+  },
+  {
+   "period": "2021-10-13",
+   "value": 1655.9,
+   "status": "final",
+   "published": "2021-10-13"
+  },
+  {
+   "period": "2021-10-14",
+   "value": 1660.59,
+   "status": "final",
+   "published": "2021-10-14"
+  },
+  {
+   "period": "2021-10-15",
+   "value": 1663.74,
+   "status": "final",
+   "published": "2021-10-15"
+  },
+  {
+   "period": "2021-10-18",
+   "value": 1664.15,
+   "status": "final",
+   "published": "2021-10-18"
+  },
+  {
+   "period": "2021-10-19",
+   "value": 1664.02,
+   "status": "final",
+   "published": "2021-10-19"
+  },
+  {
+   "period": "2021-10-20",
+   "value": 1674.75,
+   "status": "final",
+   "published": "2021-10-20"
+  },
+  {
+   "period": "2021-10-21",
+   "value": 1670.24,
+   "status": "final",
+   "published": "2021-10-21"
+  },
+  {
+   "period": "2021-10-22",
+   "value": 1671.51,
+   "status": "final",
+   "published": "2021-10-22"
+  },
+  {
+   "period": "2021-10-25",
+   "value": 1675.3,
+   "status": "final",
+   "published": "2021-10-25"
+  },
+  {
+   "period": "2021-10-26",
+   "value": 1674.31,
+   "status": "final",
+   "published": "2021-10-26"
+  },
+  {
+   "period": "2021-10-27",
+   "value": 1673.93,
+   "status": "final",
+   "published": "2021-10-27"
+  },
+  {
+   "period": "2021-10-28",
+   "value": 1669.53,
+   "status": "final",
+   "published": "2021-10-28"
+  },
+  {
+   "period": "2021-10-29",
+   "value": 1669.74,
+   "status": "final",
+   "published": "2021-10-29"
+  },
+  {
+   "period": "2021-11-01",
+   "value": 1668.73,
+   "status": "final",
+   "published": "2021-11-01"
+  },
+  {
+   "period": "2021-11-02",
+   "value": 1670.87,
+   "status": "final",
+   "published": "2021-11-02"
+  },
+  {
+   "period": "2021-11-03",
+   "value": 1674.82,
+   "status": "final",
+   "published": "2021-11-03"
+  },
+  {
+   "period": "2021-11-04",
+   "value": 1672.36,
+   "status": "final",
+   "published": "2021-11-04"
+  },
+  {
+   "period": "2021-11-05",
+   "value": 1669.23,
+   "status": "final",
+   "published": "2021-11-05"
+  },
+  {
+   "period": "2021-11-08",
+   "value": 1672.49,
+   "status": "final",
+   "published": "2021-11-08"
+  },
+  {
+   "period": "2021-11-09",
+   "value": 1671.98,
+   "status": "final",
+   "published": "2021-11-09"
+  },
+  {
+   "period": "2021-11-10",
+   "value": 1671.35,
+   "status": "final",
+   "published": "2021-11-10"
+  },
+  {
+   "period": "2021-11-11",
+   "value": 1676.89,
+   "status": "final",
+   "published": "2021-11-11"
+  },
+  {
+   "period": "2021-11-12",
+   "value": 1676.46,
+   "status": "final",
+   "published": "2021-11-12"
+  },
+  {
+   "period": "2021-11-15",
+   "value": 1682.53,
+   "status": "final",
+   "published": "2021-11-15"
+  },
+  {
+   "period": "2021-11-16",
+   "value": 1679.73,
+   "status": "final",
+   "published": "2021-11-16"
+  },
+  {
+   "period": "2021-11-17",
+   "value": 1682.4,
+   "status": "final",
+   "published": "2021-11-17"
+  },
+  {
+   "period": "2021-11-18",
+   "value": 1685.46,
+   "status": "final",
+   "published": "2021-11-18"
+  },
+  {
+   "period": "2021-11-19",
+   "value": 1686.79,
+   "status": "final",
+   "published": "2021-11-19"
+  },
+  {
+   "period": "2021-11-22",
+   "value": 1681.38,
+   "status": "final",
+   "published": "2021-11-22"
+  },
+  {
+   "period": "2021-11-23",
+   "value": 1685.45,
+   "status": "final",
+   "published": "2021-11-23"
+  },
+  {
+   "period": "2021-11-24",
+   "value": 1685.29,
+   "status": "final",
+   "published": "2021-11-24"
+  },
+  {
+   "period": "2021-11-25",
+   "value": 1682.25,
+   "status": "final",
+   "published": "2021-11-25"
+  },
+  {
+   "period": "2021-11-26",
+   "value": 1684.61,
+   "status": "final",
+   "published": "2021-11-26"
+  },
+  {
+   "period": "2021-11-29",
+   "value": 1686.6,
+   "status": "final",
+   "published": "2021-11-29"
+  },
+  {
+   "period": "2021-11-30",
+   "value": 1690.33,
+   "status": "final",
+   "published": "2021-11-30"
+  },
+  {
+   "period": "2021-12-01",
+   "value": 1691.96,
+   "status": "final",
+   "published": "2021-12-01"
+  },
+  {
+   "period": "2021-12-02",
+   "value": 1689.76,
+   "status": "final",
+   "published": "2021-12-02"
+  },
+  {
+   "period": "2021-12-03",
+   "value": 1688.18,
+   "status": "final",
+   "published": "2021-12-03"
+  },
+  {
+   "period": "2021-12-06",
+   "value": 1690.97,
+   "status": "final",
+   "published": "2021-12-06"
+  },
+  {
+   "period": "2021-12-07",
+   "value": 1689.03,
+   "status": "final",
+   "published": "2021-12-07"
+  },
+  {
+   "period": "2021-12-09",
+   "value": 1693.8,
+   "status": "final",
+   "published": "2021-12-09"
+  },
+  {
+   "period": "2021-12-10",
+   "value": 1700.81,
+   "status": "final",
+   "published": "2021-12-10"
+  },
+  {
+   "period": "2021-12-13",
+   "value": 1697.23,
+   "status": "final",
+   "published": "2021-12-13"
+  },
+  {
+   "period": "2021-12-14",
+   "value": 1701.15,
+   "status": "final",
+   "published": "2021-12-14"
+  },
+  {
+   "period": "2021-12-15",
+   "value": 1704.41,
+   "status": "final",
+   "published": "2021-12-15"
+  },
+  {
+   "period": "2021-12-16",
+   "value": 1701.22,
+   "status": "final",
+   "published": "2021-12-16"
+  },
+  {
+   "period": "2021-12-17",
+   "value": 1702.19,
+   "status": "final",
+   "published": "2021-12-17"
+  },
+  {
+   "period": "2021-12-20",
+   "value": 1696.8,
+   "status": "final",
+   "published": "2021-12-20"
+  },
+  {
+   "period": "2021-12-21",
+   "value": 1698.06,
+   "status": "final",
+   "published": "2021-12-21"
+  },
+  {
+   "period": "2021-12-22",
+   "value": 1701.14,
+   "status": "final",
+   "published": "2021-12-22"
+  },
+  {
+   "period": "2021-12-23",
+   "value": 1702.83,
+   "status": "final",
+   "published": "2021-12-23"
+  },
+  {
+   "period": "2021-12-24",
+   "value": 1696.45,
+   "status": "final",
+   "published": "2021-12-24"
+  },
+  {
+   "period": "2021-12-27",
+   "value": 1695.65,
+   "status": "final",
+   "published": "2021-12-27"
+  },
+  {
+   "period": "2021-12-28",
+   "value": 1696.51,
+   "status": "final",
+   "published": "2021-12-28"
+  },
+  {
+   "period": "2021-12-29",
+   "value": 1697.13,
+   "status": "final",
+   "published": "2021-12-29"
+  },
+  {
+   "period": "2021-12-30",
+   "value": 1701.55,
+   "status": "final",
+   "published": "2021-12-30"
+  },
+  {
+   "period": "2022-01-05",
+   "value": 1697.52,
+   "status": "final",
+   "published": "2022-01-05"
+  },
+  {
+   "period": "2022-01-06",
+   "value": 1697.73,
+   "status": "final",
+   "published": "2022-01-06"
+  },
+  {
+   "period": "2022-01-07",
+   "value": 1694.25,
+   "status": "final",
+   "published": "2022-01-07"
+  },
+  {
+   "period": "2022-01-08",
+   "value": 1696.87,
+   "status": "final",
+   "published": "2022-01-08"
+  },
+  {
+   "period": "2022-01-10",
+   "value": 1699.05,
+   "status": "final",
+   "published": "2022-01-10"
+  },
+  {
+   "period": "2022-01-11",
+   "value": 1700.77,
+   "status": "final",
+   "published": "2022-01-11"
+  },
+  {
+   "period": "2022-01-12",
+   "value": 1703.26,
+   "status": "final",
+   "published": "2022-01-12"
+  },
+  {
+   "period": "2022-01-13",
+   "value": 1706.26,
+   "status": "final",
+   "published": "2022-01-13"
+  },
+  {
+   "period": "2022-01-14",
+   "value": 1706.24,
+   "status": "final",
+   "published": "2022-01-14"
+  },
+  {
+   "period": "2022-01-17",
+   "value": 1706.89,
+   "status": "final",
+   "published": "2022-01-17"
+  },
+  {
+   "period": "2022-01-18",
+   "value": 1705.44,
+   "status": "final",
+   "published": "2022-01-18"
+  },
+  {
+   "period": "2022-01-19",
+   "value": 1701.7,
+   "status": "final",
+   "published": "2022-01-19"
+  },
+  {
+   "period": "2022-01-20",
+   "value": 1703.85,
+   "status": "final",
+   "published": "2022-01-20"
+  },
+  {
+   "period": "2022-01-21",
+   "value": 1708.19,
+   "status": "final",
+   "published": "2022-01-21"
+  },
+  {
+   "period": "2022-01-24",
+   "value": 1710.41,
+   "status": "final",
+   "published": "2022-01-24"
+  },
+  {
+   "period": "2022-01-25",
+   "value": 1711.25,
+   "status": "final",
+   "published": "2022-01-25"
+  },
+  {
+   "period": "2022-01-26",
+   "value": 1709.36,
+   "status": "final",
+   "published": "2022-01-26"
+  },
+  {
+   "period": "2022-01-27",
+   "value": 1709.06,
+   "status": "final",
+   "published": "2022-01-27"
+  },
+  {
+   "period": "2022-01-28",
+   "value": 1698.07,
+   "status": "final",
+   "published": "2022-01-28"
+  },
+  {
+   "period": "2022-01-31",
+   "value": 1700.55,
+   "status": "final",
+   "published": "2022-01-31"
+  },
+  {
+   "period": "2022-02-01",
+   "value": 1698.61,
+   "status": "final",
+   "published": "2022-02-01"
+  },
+  {
+   "period": "2022-02-02",
+   "value": 1699.89,
+   "status": "final",
+   "published": "2022-02-02"
+  },
+  {
+   "period": "2022-02-03",
+   "value": 1701.79,
+   "status": "final",
+   "published": "2022-02-03"
+  },
+  {
+   "period": "2022-02-04",
+   "value": 1703.38,
+   "status": "final",
+   "published": "2022-02-04"
+  },
+  {
+   "period": "2022-02-07",
+   "value": 1706.18,
+   "status": "final",
+   "published": "2022-02-07"
+  },
+  {
+   "period": "2022-02-08",
+   "value": 1706.75,
+   "status": "final",
+   "published": "2022-02-08"
+  },
+  {
+   "period": "2022-02-09",
+   "value": 1702.73,
+   "status": "final",
+   "published": "2022-02-09"
+  },
+  {
+   "period": "2022-02-10",
+   "value": 1703.03,
+   "status": "final",
+   "published": "2022-02-10"
+  },
+  {
+   "period": "2022-02-11",
+   "value": 1706.76,
+   "status": "final",
+   "published": "2022-02-11"
+  },
+  {
+   "period": "2022-02-14",
+   "value": 1708,
+   "status": "final",
+   "published": "2022-02-14"
+  },
+  {
+   "period": "2022-02-15",
+   "value": 1705.52,
+   "status": "final",
+   "published": "2022-02-15"
+  },
+  {
+   "period": "2022-02-16",
+   "value": 1706.34,
+   "status": "final",
+   "published": "2022-02-16"
+  },
+  {
+   "period": "2022-02-17",
+   "value": 1711.28,
+   "status": "final",
+   "published": "2022-02-17"
+  },
+  {
+   "period": "2022-02-18",
+   "value": 1712.93,
+   "status": "final",
+   "published": "2022-02-18"
+  },
+  {
+   "period": "2022-02-21",
+   "value": 1713.62,
+   "status": "final",
+   "published": "2022-02-21"
+  },
+  {
+   "period": "2022-02-22",
+   "value": 1718.85,
+   "status": "final",
+   "published": "2022-02-22"
+  },
+  {
+   "period": "2022-02-23",
+   "value": 1716.24,
+   "status": "final",
+   "published": "2022-02-23"
+  },
+  {
+   "period": "2022-02-24",
+   "value": 1716.62,
+   "status": "final",
+   "published": "2022-02-24"
+  },
+  {
+   "period": "2022-02-25",
+   "value": 1716.66,
+   "status": "final",
+   "published": "2022-02-25"
+  },
+  {
+   "period": "2022-02-28",
+   "value": 1719.58,
+   "status": "final",
+   "published": "2022-02-28"
+  },
+  {
+   "period": "2022-03-01",
+   "value": 1723.54,
+   "status": "final",
+   "published": "2022-03-01"
+  },
+  {
+   "period": "2022-03-02",
+   "value": 1720.44,
+   "status": "final",
+   "published": "2022-03-02"
+  },
+  {
+   "period": "2022-03-03",
+   "value": 1724.23,
+   "status": "final",
+   "published": "2022-03-03"
+  },
+  {
+   "period": "2022-03-04",
+   "value": 1724.53,
+   "status": "final",
+   "published": "2022-03-04"
+  },
+  {
+   "period": "2022-03-07",
+   "value": 1727.37,
+   "status": "final",
+   "published": "2022-03-07"
+  },
+  {
+   "period": "2022-03-09",
+   "value": 1724.58,
+   "status": "final",
+   "published": "2022-03-09"
+  },
+  {
+   "period": "2022-03-10",
+   "value": 1729.01,
+   "status": "final",
+   "published": "2022-03-10"
+  },
+  {
+   "period": "2022-03-11",
+   "value": 1733.1,
+   "status": "final",
+   "published": "2022-03-11"
+  },
+  {
+   "period": "2022-03-14",
+   "value": 1736.65,
+   "status": "final",
+   "published": "2022-03-14"
+  },
+  {
+   "period": "2022-03-15",
+   "value": 1735.05,
+   "status": "final",
+   "published": "2022-03-15"
+  },
+  {
+   "period": "2022-03-16",
+   "value": 1749.53,
+   "status": "final",
+   "published": "2022-03-16"
+  },
+  {
+   "period": "2022-03-17",
+   "value": 1784.28,
+   "status": "final",
+   "published": "2022-03-17"
+  },
+  {
+   "period": "2022-03-18",
+   "value": 1822.53,
+   "status": "final",
+   "published": "2022-03-18"
+  },
+  {
+   "period": "2022-03-24",
+   "value": 1808.83,
+   "status": "final",
+   "published": "2022-03-24"
+  },
+  {
+   "period": "2022-03-25",
+   "value": 1802.47,
+   "status": "final",
+   "published": "2022-03-25"
+  },
+  {
+   "period": "2022-03-28",
+   "value": 1805.52,
+   "status": "final",
+   "published": "2022-03-28"
+  },
+  {
+   "period": "2022-03-29",
+   "value": 1801.44,
+   "status": "final",
+   "published": "2022-03-29"
+  },
+  {
+   "period": "2022-03-30",
+   "value": 1796.62,
+   "status": "final",
+   "published": "2022-03-30"
+  },
+  {
+   "period": "2022-03-31",
+   "value": 1795,
+   "status": "final",
+   "published": "2022-03-31"
+  },
+  {
+   "period": "2022-04-01",
+   "value": 1796.73,
+   "status": "final",
+   "published": "2022-04-01"
+  },
+  {
+   "period": "2022-04-04",
+   "value": 1792.7,
+   "status": "final",
+   "published": "2022-04-04"
+  },
+  {
+   "period": "2022-04-05",
+   "value": 1792.92,
+   "status": "final",
+   "published": "2022-04-05"
+  },
+  {
+   "period": "2022-04-06",
+   "value": 1789.23,
+   "status": "final",
+   "published": "2022-04-06"
+  },
+  {
+   "period": "2022-04-07",
+   "value": 1787.26,
+   "status": "final",
+   "published": "2022-04-07"
+  },
+  {
+   "period": "2022-04-08",
+   "value": 1785.74,
+   "status": "final",
+   "published": "2022-04-08"
+  },
+  {
+   "period": "2022-04-11",
+   "value": 1782.89,
+   "status": "final",
+   "published": "2022-04-11"
+  },
+  {
+   "period": "2022-04-12",
+   "value": 1779.11,
+   "status": "final",
+   "published": "2022-04-12"
+  },
+  {
+   "period": "2022-04-13",
+   "value": 1776.3,
+   "status": "final",
+   "published": "2022-04-13"
+  },
+  {
+   "period": "2022-04-14",
+   "value": 1780.2,
+   "status": "final",
+   "published": "2022-04-14"
+  },
+  {
+   "period": "2022-04-15",
+   "value": 1776.47,
+   "status": "final",
+   "published": "2022-04-15"
+  },
+  {
+   "period": "2022-04-18",
+   "value": 1773.13,
+   "status": "final",
+   "published": "2022-04-18"
+  },
+  {
+   "period": "2022-04-19",
+   "value": 1771.16,
+   "status": "final",
+   "published": "2022-04-19"
+  },
+  {
+   "period": "2022-04-20",
+   "value": 1764.63,
+   "status": "final",
+   "published": "2022-04-20"
+  },
+  {
+   "period": "2022-04-21",
+   "value": 1760.2,
+   "status": "final",
+   "published": "2022-04-21"
+  },
+  {
+   "period": "2022-04-22",
+   "value": 1753.21,
+   "status": "final",
+   "published": "2022-04-22"
+  },
+  {
+   "period": "2022-04-25",
+   "value": 1733.6,
+   "status": "final",
+   "published": "2022-04-25"
+  },
+  {
+   "period": "2022-04-26",
+   "value": 1713.19,
+   "status": "final",
+   "published": "2022-04-26"
+  },
+  {
+   "period": "2022-04-27",
+   "value": 1714.28,
+   "status": "final",
+   "published": "2022-04-27"
+  },
+  {
+   "period": "2022-04-28",
+   "value": 1708.63,
+   "status": "final",
+   "published": "2022-04-28"
+  },
+  {
+   "period": "2022-04-29",
+   "value": 1690.78,
+   "status": "final",
+   "published": "2022-04-29"
+  },
+  {
+   "period": "2022-05-05",
+   "value": 1693.36,
+   "status": "final",
+   "published": "2022-05-05"
+  },
+  {
+   "period": "2022-05-06",
+   "value": 1682.24,
+   "status": "final",
+   "published": "2022-05-06"
+  },
+  {
+   "period": "2022-05-07",
+   "value": 1665.3,
+   "status": "final",
+   "published": "2022-05-07"
+  },
+  {
+   "period": "2022-05-10",
+   "value": 1671.29,
+   "status": "final",
+   "published": "2022-05-10"
+  },
+  {
+   "period": "2022-05-11",
+   "value": 1660.62,
+   "status": "final",
+   "published": "2022-05-11"
+  },
+  {
+   "period": "2022-05-12",
+   "value": 1663.93,
+   "status": "final",
+   "published": "2022-05-12"
+  },
+  {
+   "period": "2022-05-13",
+   "value": 1645.1,
+   "status": "final",
+   "published": "2022-05-13"
+  },
+  {
+   "period": "2022-05-16",
+   "value": 1641.37,
+   "status": "final",
+   "published": "2022-05-16"
+  },
+  {
+   "period": "2022-05-17",
+   "value": 1643.17,
+   "status": "final",
+   "published": "2022-05-17"
+  },
+  {
+   "period": "2022-05-18",
+   "value": 1650.82,
+   "status": "final",
+   "published": "2022-05-18"
+  },
+  {
+   "period": "2022-05-19",
+   "value": 1650.71,
+   "status": "final",
+   "published": "2022-05-19"
+  },
+  {
+   "period": "2022-05-20",
+   "value": 1639.51,
+   "status": "final",
+   "published": "2022-05-20"
+  },
+  {
+   "period": "2022-05-23",
+   "value": 1663.21,
+   "status": "final",
+   "published": "2022-05-23"
+  },
+  {
+   "period": "2022-05-24",
+   "value": 1666.65,
+   "status": "final",
+   "published": "2022-05-24"
+  },
+  {
+   "period": "2022-05-25",
+   "value": 1660.09,
+   "status": "final",
+   "published": "2022-05-25"
+  },
+  {
+   "period": "2022-05-26",
+   "value": 1657.7,
+   "status": "final",
+   "published": "2022-05-26"
+  },
+  {
+   "period": "2022-05-27",
+   "value": 1641.56,
+   "status": "final",
+   "published": "2022-05-27"
+  },
+  {
+   "period": "2022-05-30",
+   "value": 1643.92,
+   "status": "final",
+   "published": "2022-05-30"
+  },
+  {
+   "period": "2022-05-31",
+   "value": 1652.71,
+   "status": "final",
+   "published": "2022-05-31"
+  },
+  {
+   "period": "2022-06-01",
+   "value": 1649.64,
+   "status": "final",
+   "published": "2022-06-01"
+  },
+  {
+   "period": "2022-06-02",
+   "value": 1642.31,
+   "status": "final",
+   "published": "2022-06-02"
+  },
+  {
+   "period": "2022-06-03",
+   "value": 1647.96,
+   "status": "final",
+   "published": "2022-06-03"
+  },
+  {
+   "period": "2022-06-06",
+   "value": 1653.39,
+   "status": "final",
+   "published": "2022-06-06"
+  },
+  {
+   "period": "2022-06-07",
+   "value": 1659.83,
+   "status": "final",
+   "published": "2022-06-07"
+  },
+  {
+   "period": "2022-06-08",
+   "value": 1656.06,
+   "status": "final",
+   "published": "2022-06-08"
+  },
+  {
+   "period": "2022-06-09",
+   "value": 1650.22,
+   "status": "final",
+   "published": "2022-06-09"
+  },
+  {
+   "period": "2022-06-10",
+   "value": 1652.18,
+   "status": "final",
+   "published": "2022-06-10"
+  },
+  {
+   "period": "2022-06-13",
+   "value": 1644.28,
+   "status": "final",
+   "published": "2022-06-13"
+  },
+  {
+   "period": "2022-06-14",
+   "value": 1632.66,
+   "status": "final",
+   "published": "2022-06-14"
+  },
+  {
+   "period": "2022-06-15",
+   "value": 1630.28,
+   "status": "final",
+   "published": "2022-06-15"
+  },
+  {
+   "period": "2022-06-16",
+   "value": 1631.72,
+   "status": "final",
+   "published": "2022-06-16"
+  },
+  {
+   "period": "2022-06-17",
+   "value": 1633.7,
+   "status": "final",
+   "published": "2022-06-17"
+  },
+  {
+   "period": "2022-06-20",
+   "value": 1633.33,
+   "status": "final",
+   "published": "2022-06-20"
+  },
+  {
+   "period": "2022-06-21",
+   "value": 1634.06,
+   "status": "final",
+   "published": "2022-06-21"
+  },
+  {
+   "period": "2022-06-22",
+   "value": 1627.55,
+   "status": "final",
+   "published": "2022-06-22"
+  },
+  {
+   "period": "2022-06-23",
+   "value": 1615.69,
+   "status": "final",
+   "published": "2022-06-23"
+  },
+  {
+   "period": "2022-06-24",
+   "value": 1614.08,
+   "status": "final",
+   "published": "2022-06-24"
+  },
+  {
+   "period": "2022-06-27",
+   "value": 1618.89,
+   "status": "final",
+   "published": "2022-06-27"
+  },
+  {
+   "period": "2022-06-28",
+   "value": 1617.96,
+   "status": "final",
+   "published": "2022-06-28"
+  },
+  {
+   "period": "2022-06-29",
+   "value": 1615.33,
+   "status": "final",
+   "published": "2022-06-29"
+  },
+  {
+   "period": "2022-06-30",
+   "value": 1620.96,
+   "status": "final",
+   "published": "2022-06-30"
+  },
+  {
+   "period": "2022-07-01",
+   "value": 1622.87,
+   "status": "final",
+   "published": "2022-07-01"
+  },
+  {
+   "period": "2022-07-04",
+   "value": 1620.02,
+   "status": "final",
+   "published": "2022-07-04"
+  },
+  {
+   "period": "2022-07-05",
+   "value": 1619.74,
+   "status": "final",
+   "published": "2022-07-05"
+  },
+  {
+   "period": "2022-07-06",
+   "value": 1619.54,
+   "status": "final",
+   "published": "2022-07-06"
+  },
+  {
+   "period": "2022-07-07",
+   "value": 1623.99,
+   "status": "final",
+   "published": "2022-07-07"
+  },
+  {
+   "period": "2022-07-08",
+   "value": 1628.09,
+   "status": "final",
+   "published": "2022-07-08"
+  },
+  {
+   "period": "2022-07-13",
+   "value": 1628.73,
+   "status": "final",
+   "published": "2022-07-13"
+  },
+  {
+   "period": "2022-07-14",
+   "value": 1626.27,
+   "status": "final",
+   "published": "2022-07-14"
+  },
+  {
+   "period": "2022-07-15",
+   "value": 1624.38,
+   "status": "final",
+   "published": "2022-07-15"
+  },
+  {
+   "period": "2022-07-16",
+   "value": 1625.22,
+   "status": "final",
+   "published": "2022-07-16"
+  },
+  {
+   "period": "2022-07-18",
+   "value": 1623.41,
+   "status": "final",
+   "published": "2022-07-18"
+  },
+  {
+   "period": "2022-07-19",
+   "value": 1626.04,
+   "status": "final",
+   "published": "2022-07-19"
+  },
+  {
+   "period": "2022-07-20",
+   "value": 1620.74,
+   "status": "final",
+   "published": "2022-07-20"
+  },
+  {
+   "period": "2022-07-21",
+   "value": 1615.71,
+   "status": "final",
+   "published": "2022-07-21"
+  },
+  {
+   "period": "2022-07-22",
+   "value": 1610.47,
+   "status": "final",
+   "published": "2022-07-22"
+  },
+  {
+   "period": "2022-07-25",
+   "value": 1614.31,
+   "status": "final",
+   "published": "2022-07-25"
+  },
+  {
+   "period": "2022-07-26",
+   "value": 1625.95,
+   "status": "final",
+   "published": "2022-07-26"
+  },
+  {
+   "period": "2022-07-27",
+   "value": 1621.11,
+   "status": "final",
+   "published": "2022-07-27"
+  },
+  {
+   "period": "2022-07-28",
+   "value": 1620.66,
+   "status": "final",
+   "published": "2022-07-28"
+  },
+  {
+   "period": "2022-07-29",
+   "value": 1616.38,
+   "status": "final",
+   "published": "2022-07-29"
+  },
+  {
+   "period": "2022-08-01",
+   "value": 1619.81,
+   "status": "final",
+   "published": "2022-08-01"
+  },
+  {
+   "period": "2022-08-02",
+   "value": 1620.3,
+   "status": "final",
+   "published": "2022-08-02"
+  },
+  {
+   "period": "2022-08-03",
+   "value": 1621.73,
+   "status": "final",
+   "published": "2022-08-03"
+  },
+  {
+   "period": "2022-08-04",
+   "value": 1620.14,
+   "status": "final",
+   "published": "2022-08-04"
+  },
+  {
+   "period": "2022-08-05",
+   "value": 1615.58,
+   "status": "final",
+   "published": "2022-08-05"
+  },
+  {
+   "period": "2022-08-08",
+   "value": 1612.6,
+   "status": "final",
+   "published": "2022-08-08"
+  },
+  {
+   "period": "2022-08-09",
+   "value": 1608.21,
+   "status": "final",
+   "published": "2022-08-09"
+  },
+  {
+   "period": "2022-08-10",
+   "value": 1611.54,
+   "status": "final",
+   "published": "2022-08-10"
+  },
+  {
+   "period": "2022-08-11",
+   "value": 1614.04,
+   "status": "final",
+   "published": "2022-08-11"
+  },
+  {
+   "period": "2022-08-12",
+   "value": 1620.6,
+   "status": "final",
+   "published": "2022-08-12"
+  },
+  {
+   "period": "2022-08-15",
+   "value": 1618.96,
+   "status": "final",
+   "published": "2022-08-15"
+  },
+  {
+   "period": "2022-08-16",
+   "value": 1615.51,
+   "status": "final",
+   "published": "2022-08-16"
+  },
+  {
+   "period": "2022-08-17",
+   "value": 1616.23,
+   "status": "final",
+   "published": "2022-08-17"
+  },
+  {
+   "period": "2022-08-18",
+   "value": 1614.52,
+   "status": "final",
+   "published": "2022-08-18"
+  },
+  {
+   "period": "2022-08-19",
+   "value": 1610.07,
+   "status": "final",
+   "published": "2022-08-19"
+  },
+  {
+   "period": "2022-08-22",
+   "value": 1603.91,
+   "status": "final",
+   "published": "2022-08-22"
+  },
+  {
+   "period": "2022-08-23",
+   "value": 1594.05,
+   "status": "final",
+   "published": "2022-08-23"
+  },
+  {
+   "period": "2022-08-24",
+   "value": 1589.9,
+   "status": "final",
+   "published": "2022-08-24"
+  },
+  {
+   "period": "2022-08-25",
+   "value": 1588.28,
+   "status": "final",
+   "published": "2022-08-25"
+  },
+  {
+   "period": "2022-08-26",
+   "value": 1593.83,
+   "status": "final",
+   "published": "2022-08-26"
+  },
+  {
+   "period": "2022-08-29",
+   "value": 1592.81,
+   "status": "final",
+   "published": "2022-08-29"
+  },
+  {
+   "period": "2022-08-30",
+   "value": 1575.53,
+   "status": "final",
+   "published": "2022-08-30"
+  },
+  {
+   "period": "2022-08-31",
+   "value": 1583.92,
+   "status": "final",
+   "published": "2022-08-31"
+  },
+  {
+   "period": "2022-09-05",
+   "value": 1588.58,
+   "status": "final",
+   "published": "2022-09-05"
+  },
+  {
+   "period": "2022-09-06",
+   "value": 1584.1,
+   "status": "final",
+   "published": "2022-09-06"
+  },
+  {
+   "period": "2022-09-07",
+   "value": 1576.42,
+   "status": "final",
+   "published": "2022-09-07"
+  },
+  {
+   "period": "2022-09-08",
+   "value": 1576.74,
+   "status": "final",
+   "published": "2022-09-08"
+  },
+  {
+   "period": "2022-09-09",
+   "value": 1577.79,
+   "status": "final",
+   "published": "2022-09-09"
+  },
+  {
+   "period": "2022-09-12",
+   "value": 1582.47,
+   "status": "final",
+   "published": "2022-09-12"
+  },
+  {
+   "period": "2022-09-13",
+   "value": 1580.93,
+   "status": "final",
+   "published": "2022-09-13"
+  },
+  {
+   "period": "2022-09-14",
+   "value": 1578.08,
+   "status": "final",
+   "published": "2022-09-14"
+  },
+  {
+   "period": "2022-09-15",
+   "value": 1569.7,
+   "status": "final",
+   "published": "2022-09-15"
+  },
+  {
+   "period": "2022-09-16",
+   "value": 1568.96,
+   "status": "final",
+   "published": "2022-09-16"
+  },
+  {
+   "period": "2022-09-19",
+   "value": 1562.84,
+   "status": "final",
+   "published": "2022-09-19"
+  },
+  {
+   "period": "2022-09-20",
+   "value": 1564.42,
+   "status": "final",
+   "published": "2022-09-20"
+  },
+  {
+   "period": "2022-09-21",
+   "value": 1561.12,
+   "status": "final",
+   "published": "2022-09-21"
+  },
+  {
+   "period": "2022-09-22",
+   "value": 1559.04,
+   "status": "final",
+   "published": "2022-09-22"
+  },
+  {
+   "period": "2022-09-23",
+   "value": 1555.61,
+   "status": "final",
+   "published": "2022-09-23"
+  },
+  {
+   "period": "2022-09-26",
+   "value": 1549.46,
+   "status": "final",
+   "published": "2022-09-26"
+  },
+  {
+   "period": "2022-09-27",
+   "value": 1542.11,
+   "status": "final",
+   "published": "2022-09-27"
+  },
+  {
+   "period": "2022-09-28",
+   "value": 1537.75,
+   "status": "final",
+   "published": "2022-09-28"
+  },
+  {
+   "period": "2022-09-29",
+   "value": 1518.4,
+   "status": "final",
+   "published": "2022-09-29"
+  },
+  {
+   "period": "2022-09-30",
+   "value": 1538.63,
+   "status": "final",
+   "published": "2022-09-30"
+  },
+  {
+   "period": "2022-10-03",
+   "value": 1548.86,
+   "status": "final",
+   "published": "2022-10-03"
+  },
+  {
+   "period": "2022-10-04",
+   "value": 1544.01,
+   "status": "final",
+   "published": "2022-10-04"
+  },
+  {
+   "period": "2022-10-05",
+   "value": 1547.28,
+   "status": "final",
+   "published": "2022-10-05"
+  },
+  {
+   "period": "2022-10-06",
+   "value": 1549.77,
+   "status": "final",
+   "published": "2022-10-06"
+  },
+  {
+   "period": "2022-10-07",
+   "value": 1554.67,
+   "status": "final",
+   "published": "2022-10-07"
+  },
+  {
+   "period": "2022-10-10",
+   "value": 1553.02,
+   "status": "final",
+   "published": "2022-10-10"
+  },
+  {
+   "period": "2022-10-11",
+   "value": 1549.03,
+   "status": "final",
+   "published": "2022-10-11"
+  },
+  {
+   "period": "2022-10-12",
+   "value": 1544.69,
+   "status": "final",
+   "published": "2022-10-12"
+  },
+  {
+   "period": "2022-10-13",
+   "value": 1547.51,
+   "status": "final",
+   "published": "2022-10-13"
+  },
+  {
+   "period": "2022-10-14",
+   "value": 1545.6,
+   "status": "final",
+   "published": "2022-10-14"
+  },
+  {
+   "period": "2022-10-17",
+   "value": 1545.95,
+   "status": "final",
+   "published": "2022-10-17"
+  },
+  {
+   "period": "2022-10-18",
+   "value": 1547.12,
+   "status": "final",
+   "published": "2022-10-18"
+  },
+  {
+   "period": "2022-10-19",
+   "value": 1549.66,
+   "status": "final",
+   "published": "2022-10-19"
+  },
+  {
+   "period": "2022-10-20",
+   "value": 1543.01,
+   "status": "final",
+   "published": "2022-10-20"
+  },
+  {
+   "period": "2022-10-21",
+   "value": 1540.92,
+   "status": "final",
+   "published": "2022-10-21"
+  },
+  {
+   "period": "2022-10-24",
+   "value": 1535.61,
+   "status": "final",
+   "published": "2022-10-24"
+  },
+  {
+   "period": "2022-10-25",
+   "value": 1530.08,
+   "status": "final",
+   "published": "2022-10-25"
+  },
+  {
+   "period": "2022-10-26",
+   "value": 1522.6,
+   "status": "final",
+   "published": "2022-10-26"
+  },
+  {
+   "period": "2022-10-27",
+   "value": 1554.03,
+   "status": "final",
+   "published": "2022-10-27"
+  },
+  {
+   "period": "2022-10-28",
+   "value": 1543.79,
+   "status": "final",
+   "published": "2022-10-28"
+  },
+  {
+   "period": "2022-10-31",
+   "value": 1540.58,
+   "status": "final",
+   "published": "2022-10-31"
+  },
+  {
+   "period": "2022-11-01",
+   "value": 1530.79,
+   "status": "final",
+   "published": "2022-11-01"
+  },
+  {
+   "period": "2022-11-02",
+   "value": 1529.13,
+   "status": "final",
+   "published": "2022-11-02"
+  },
+  {
+   "period": "2022-11-03",
+   "value": 1526.21,
+   "status": "final",
+   "published": "2022-11-03"
+  },
+  {
+   "period": "2022-11-04",
+   "value": 1519.07,
+   "status": "final",
+   "published": "2022-11-04"
+  },
+  {
+   "period": "2022-11-07",
+   "value": 1533.81,
+   "status": "final",
+   "published": "2022-11-07"
+  },
+  {
+   "period": "2022-11-08",
+   "value": 1545.48,
+   "status": "final",
+   "published": "2022-11-08"
+  },
+  {
+   "period": "2022-11-09",
+   "value": 1536.95,
+   "status": "final",
+   "published": "2022-11-09"
+  },
+  {
+   "period": "2022-11-10",
+   "value": 1542.24,
+   "status": "final",
+   "published": "2022-11-10"
+  },
+  {
+   "period": "2022-11-11",
+   "value": 1544.01,
+   "status": "final",
+   "published": "2022-11-11"
+  },
+  {
+   "period": "2022-11-14",
+   "value": 1571.53,
+   "status": "final",
+   "published": "2022-11-14"
+  },
+  {
+   "period": "2022-11-15",
+   "value": 1586.23,
+   "status": "final",
+   "published": "2022-11-15"
+  },
+  {
+   "period": "2022-11-16",
+   "value": 1586.65,
+   "status": "final",
+   "published": "2022-11-16"
+  },
+  {
+   "period": "2022-11-17",
+   "value": 1579.41,
+   "status": "final",
+   "published": "2022-11-17"
+  },
+  {
+   "period": "2022-11-18",
+   "value": 1569.16,
+   "status": "final",
+   "published": "2022-11-18"
+  },
+  {
+   "period": "2022-11-21",
+   "value": 1575.64,
+   "status": "final",
+   "published": "2022-11-21"
+  },
+  {
+   "period": "2022-11-22",
+   "value": 1562.87,
+   "status": "final",
+   "published": "2022-11-22"
+  },
+  {
+   "period": "2022-11-23",
+   "value": 1571.06,
+   "status": "final",
+   "published": "2022-11-23"
+  },
+  {
+   "period": "2022-11-24",
+   "value": 1568.56,
+   "status": "final",
+   "published": "2022-11-24"
+  },
+  {
+   "period": "2022-11-25",
+   "value": 1573.35,
+   "status": "final",
+   "published": "2022-11-25"
+  },
+  {
+   "period": "2022-11-28",
+   "value": 1569.3,
+   "status": "final",
+   "published": "2022-11-28"
+  },
+  {
+   "period": "2022-11-29",
+   "value": 1560.9,
+   "status": "final",
+   "published": "2022-11-29"
+  },
+  {
+   "period": "2022-11-30",
+   "value": 1563.87,
+   "status": "final",
+   "published": "2022-11-30"
+  },
+  {
+   "period": "2022-12-01",
+   "value": 1578.75,
+   "status": "final",
+   "published": "2022-12-01"
+  },
+  {
+   "period": "2022-12-02",
+   "value": 1583.61,
+   "status": "final",
+   "published": "2022-12-02"
+  },
+  {
+   "period": "2022-12-05",
+   "value": 1602.96,
+   "status": "final",
+   "published": "2022-12-05"
+  },
+  {
+   "period": "2022-12-06",
+   "value": 1621.94,
+   "status": "final",
+   "published": "2022-12-06"
+  },
+  {
+   "period": "2022-12-07",
+   "value": 1614.09,
+   "status": "final",
+   "published": "2022-12-07"
+  },
+  {
+   "period": "2022-12-09",
+   "value": 1612.95,
+   "status": "final",
+   "published": "2022-12-09"
+  },
+  {
+   "period": "2022-12-12",
+   "value": 1618.6,
+   "status": "final",
+   "published": "2022-12-12"
+  },
+  {
+   "period": "2022-12-13",
+   "value": 1616.11,
+   "status": "final",
+   "published": "2022-12-13"
+  },
+  {
+   "period": "2022-12-14",
+   "value": 1616.77,
+   "status": "final",
+   "published": "2022-12-14"
+  },
+  {
+   "period": "2022-12-15",
+   "value": 1620.13,
+   "status": "final",
+   "published": "2022-12-15"
+  },
+  {
+   "period": "2022-12-16",
+   "value": 1610.02,
+   "status": "final",
+   "published": "2022-12-16"
+  },
+  {
+   "period": "2022-12-19",
+   "value": 1615.05,
+   "status": "final",
+   "published": "2022-12-19"
+  },
+  {
+   "period": "2022-12-20",
+   "value": 1619.09,
+   "status": "final",
+   "published": "2022-12-20"
+  },
+  {
+   "period": "2022-12-21",
+   "value": 1619.33,
+   "status": "final",
+   "published": "2022-12-21"
+  },
+  {
+   "period": "2022-12-22",
+   "value": 1613.84,
+   "status": "final",
+   "published": "2022-12-22"
+  },
+  {
+   "period": "2022-12-23",
+   "value": 1608.62,
+   "status": "final",
+   "published": "2022-12-23"
+  },
+  {
+   "period": "2022-12-26",
+   "value": 1604.2,
+   "status": "final",
+   "published": "2022-12-26"
+  },
+  {
+   "period": "2022-12-27",
+   "value": 1608.27,
+   "status": "final",
+   "published": "2022-12-27"
+  },
+  {
+   "period": "2022-12-28",
+   "value": 1604.75,
+   "status": "final",
+   "published": "2022-12-28"
+  },
+  {
+   "period": "2022-12-29",
+   "value": 1605.28,
+   "status": "final",
+   "published": "2022-12-29"
+  },
+  {
+   "period": "2022-12-30",
+   "value": 1612.25,
+   "status": "final",
+   "published": "2022-12-30"
+  },
+  {
+   "period": "2023-01-04",
+   "value": 1621.86,
+   "status": "final",
+   "published": "2023-01-04"
+  },
+  {
+   "period": "2023-01-05",
+   "value": 1637.34,
+   "status": "final",
+   "published": "2023-01-05"
+  },
+  {
+   "period": "2023-01-06",
+   "value": 1642.41,
+   "status": "final",
+   "published": "2023-01-06"
+  },
+  {
+   "period": "2023-01-07",
+   "value": 1649.47,
+   "status": "final",
+   "published": "2023-01-07"
+  },
+  {
+   "period": "2023-01-09",
+   "value": 1652.41,
+   "status": "final",
+   "published": "2023-01-09"
+  },
+  {
+   "period": "2023-01-10",
+   "value": 1663.85,
+   "status": "final",
+   "published": "2023-01-10"
+  },
+  {
+   "period": "2023-01-11",
+   "value": 1668.73,
+   "status": "final",
+   "published": "2023-01-11"
+  },
+  {
+   "period": "2023-01-12",
+   "value": 1672.27,
+   "status": "final",
+   "published": "2023-01-12"
+  },
+  {
+   "period": "2023-01-13",
+   "value": 1675.99,
+   "status": "final",
+   "published": "2023-01-13"
+  },
+  {
+   "period": "2023-01-16",
+   "value": 1684.97,
+   "status": "final",
+   "published": "2023-01-16"
+  },
+  {
+   "period": "2023-01-17",
+   "value": 1685.61,
+   "status": "final",
+   "published": "2023-01-17"
+  },
+  {
+   "period": "2023-01-18",
+   "value": 1670.39,
+   "status": "final",
+   "published": "2023-01-18"
+  },
+  {
+   "period": "2023-01-19",
+   "value": 1672.05,
+   "status": "final",
+   "published": "2023-01-19"
+  },
+  {
+   "period": "2023-01-20",
+   "value": 1663.37,
+   "status": "final",
+   "published": "2023-01-20"
+  },
+  {
+   "period": "2023-01-23",
+   "value": 1667.3,
+   "status": "final",
+   "published": "2023-01-23"
+  },
+  {
+   "period": "2023-01-24",
+   "value": 1664.13,
+   "status": "final",
+   "published": "2023-01-24"
+  },
+  {
+   "period": "2023-01-25",
+   "value": 1661.24,
+   "status": "final",
+   "published": "2023-01-25"
+  },
+  {
+   "period": "2023-01-26",
+   "value": 1664.48,
+   "status": "final",
+   "published": "2023-01-26"
+  },
+  {
+   "period": "2023-01-27",
+   "value": 1668.51,
+   "status": "final",
+   "published": "2023-01-27"
+  },
+  {
+   "period": "2023-01-30",
+   "value": 1670.71,
+   "status": "final",
+   "published": "2023-01-30"
+  },
+  {
+   "period": "2023-01-31",
+   "value": 1673.02,
+   "status": "final",
+   "published": "2023-01-31"
+  },
+  {
+   "period": "2023-02-01",
+   "value": 1668.34,
+   "status": "final",
+   "published": "2023-02-01"
+  },
+  {
+   "period": "2023-02-02",
+   "value": 1673.41,
+   "status": "final",
+   "published": "2023-02-02"
+  },
+  {
+   "period": "2023-02-03",
+   "value": 1679.99,
+   "status": "final",
+   "published": "2023-02-03"
+  },
+  {
+   "period": "2023-02-06",
+   "value": 1678.62,
+   "status": "final",
+   "published": "2023-02-06"
+  },
+  {
+   "period": "2023-02-07",
+   "value": 1673.12,
+   "status": "final",
+   "published": "2023-02-07"
+  },
+  {
+   "period": "2023-02-08",
+   "value": 1672.56,
+   "status": "final",
+   "published": "2023-02-08"
+  },
+  {
+   "period": "2023-02-09",
+   "value": 1676.29,
+   "status": "final",
+   "published": "2023-02-09"
+  },
+  {
+   "period": "2023-02-10",
+   "value": 1674.48,
+   "status": "final",
+   "published": "2023-02-10"
+  },
+  {
+   "period": "2023-02-13",
+   "value": 1666.11,
+   "status": "final",
+   "published": "2023-02-13"
+  },
+  {
+   "period": "2023-02-14",
+   "value": 1659.13,
+   "status": "final",
+   "published": "2023-02-14"
+  },
+  {
+   "period": "2023-02-15",
+   "value": 1667.29,
+   "status": "final",
+   "published": "2023-02-15"
+  },
+  {
+   "period": "2023-02-16",
+   "value": 1661.65,
+   "status": "final",
+   "published": "2023-02-16"
+  },
+  {
+   "period": "2023-02-17",
+   "value": 1656.01,
+   "status": "final",
+   "published": "2023-02-17"
+  },
+  {
+   "period": "2023-02-20",
+   "value": 1647.66,
+   "status": "final",
+   "published": "2023-02-20"
+  },
+  {
+   "period": "2023-02-21",
+   "value": 1650.16,
+   "status": "final",
+   "published": "2023-02-21"
+  },
+  {
+   "period": "2023-02-22",
+   "value": 1644.21,
+   "status": "final",
+   "published": "2023-02-22"
+  },
+  {
+   "period": "2023-02-23",
+   "value": 1641.33,
+   "status": "final",
+   "published": "2023-02-23"
+  },
+  {
+   "period": "2023-02-24",
+   "value": 1643.58,
+   "status": "final",
+   "published": "2023-02-24"
+  },
+  {
+   "period": "2023-02-27",
+   "value": 1635.92,
+   "status": "final",
+   "published": "2023-02-27"
+  },
+  {
+   "period": "2023-02-28",
+   "value": 1626.16,
+   "status": "final",
+   "published": "2023-02-28"
+  },
+  {
+   "period": "2023-03-01",
+   "value": 1634.26,
+   "status": "final",
+   "published": "2023-03-01"
+  },
+  {
+   "period": "2023-03-02",
+   "value": 1650.12,
+   "status": "final",
+   "published": "2023-03-02"
+  },
+  {
+   "period": "2023-03-03",
+   "value": 1647.46,
+   "status": "final",
+   "published": "2023-03-03"
+  },
+  {
+   "period": "2023-03-06",
+   "value": 1647.73,
+   "status": "final",
+   "published": "2023-03-06"
+  },
+  {
+   "period": "2023-03-07",
+   "value": 1637.43,
+   "status": "final",
+   "published": "2023-03-07"
+  },
+  {
+   "period": "2023-03-09",
+   "value": 1641.84,
+   "status": "final",
+   "published": "2023-03-09"
+  },
+  {
+   "period": "2023-03-10",
+   "value": 1638.97,
+   "status": "final",
+   "published": "2023-03-10"
+  },
+  {
+   "period": "2023-03-11",
+   "value": 1636.84,
+   "status": "final",
+   "published": "2023-03-11"
+  },
+  {
+   "period": "2023-03-13",
+   "value": 1650.97,
+   "status": "final",
+   "published": "2023-03-13"
+  },
+  {
+   "period": "2023-03-14",
+   "value": 1656.72,
+   "status": "final",
+   "published": "2023-03-14"
+  },
+  {
+   "period": "2023-03-15",
+   "value": 1663.19,
+   "status": "final",
+   "published": "2023-03-15"
+  },
+  {
+   "period": "2023-03-16",
+   "value": 1658.64,
+   "status": "final",
+   "published": "2023-03-16"
+  },
+  {
+   "period": "2023-03-17",
+   "value": 1654.83,
+   "status": "final",
+   "published": "2023-03-17"
+  },
+  {
+   "period": "2023-03-23",
+   "value": 1651.43,
+   "status": "final",
+   "published": "2023-03-23"
+  },
+  {
+   "period": "2023-03-24",
+   "value": 1668.16,
+   "status": "final",
+   "published": "2023-03-24"
+  },
+  {
+   "period": "2023-03-25",
+   "value": 1658.77,
+   "status": "final",
+   "published": "2023-03-25"
+  },
+  {
+   "period": "2023-03-27",
+   "value": 1664.25,
+   "status": "final",
+   "published": "2023-03-27"
+  },
+  {
+   "period": "2023-03-28",
+   "value": 1657.17,
+   "status": "final",
+   "published": "2023-03-28"
+  },
+  {
+   "period": "2023-03-29",
+   "value": 1655.13,
+   "status": "final",
+   "published": "2023-03-29"
+  },
+  {
+   "period": "2023-03-30",
+   "value": 1658.08,
+   "status": "final",
+   "published": "2023-03-30"
+  },
+  {
+   "period": "2023-03-31",
+   "value": 1661.32,
+   "status": "final",
+   "published": "2023-03-31"
+  },
+  {
+   "period": "2023-04-03",
+   "value": 1658.76,
+   "status": "final",
+   "published": "2023-04-03"
+  },
+  {
+   "period": "2023-04-04",
+   "value": 1654.65,
+   "status": "final",
+   "published": "2023-04-04"
+  },
+  {
+   "period": "2023-04-05",
+   "value": 1654.63,
+   "status": "final",
+   "published": "2023-04-05"
+  },
+  {
+   "period": "2023-04-06",
+   "value": 1651.98,
+   "status": "final",
+   "published": "2023-04-06"
+  },
+  {
+   "period": "2023-04-07",
+   "value": 1653.92,
+   "status": "final",
+   "published": "2023-04-07"
+  },
+  {
+   "period": "2023-04-10",
+   "value": 1659.32,
+   "status": "final",
+   "published": "2023-04-10"
+  },
+  {
+   "period": "2023-04-11",
+   "value": 1659.69,
+   "status": "final",
+   "published": "2023-04-11"
+  },
+  {
+   "period": "2023-04-12",
+   "value": 1658.16,
+   "status": "final",
+   "published": "2023-04-12"
+  },
+  {
+   "period": "2023-04-13",
+   "value": 1660.92,
+   "status": "final",
+   "published": "2023-04-13"
+  },
+  {
+   "period": "2023-04-14",
+   "value": 1660.9,
+   "status": "final",
+   "published": "2023-04-14"
+  },
+  {
+   "period": "2023-04-17",
+   "value": 1669.99,
+   "status": "final",
+   "published": "2023-04-17"
+  },
+  {
+   "period": "2023-04-18",
+   "value": 1667.39,
+   "status": "final",
+   "published": "2023-04-18"
+  },
+  {
+   "period": "2023-04-19",
+   "value": 1662.5,
+   "status": "final",
+   "published": "2023-04-19"
+  },
+  {
+   "period": "2023-04-20",
+   "value": 1655.19,
+   "status": "final",
+   "published": "2023-04-20"
+  },
+  {
+   "period": "2023-04-25",
+   "value": 1660.4,
+   "status": "final",
+   "published": "2023-04-25"
+  },
+  {
+   "period": "2023-04-26",
+   "value": 1647.95,
+   "status": "final",
+   "published": "2023-04-26"
+  },
+  {
+   "period": "2023-04-27",
+   "value": 1642.93,
+   "status": "final",
+   "published": "2023-04-27"
+  },
+  {
+   "period": "2023-04-28",
+   "value": 1645.37,
+   "status": "final",
+   "published": "2023-04-28"
+  },
+  {
+   "period": "2023-05-01",
+   "value": 1647.98,
+   "status": "final",
+   "published": "2023-05-01"
+  },
+  {
+   "period": "2023-05-02",
+   "value": 1652.18,
+   "status": "final",
+   "published": "2023-05-02"
+  },
+  {
+   "period": "2023-05-03",
+   "value": 1654.78,
+   "status": "final",
+   "published": "2023-05-03"
+  },
+  {
+   "period": "2023-05-04",
+   "value": 1657.88,
+   "status": "final",
+   "published": "2023-05-04"
+  },
+  {
+   "period": "2023-05-05",
+   "value": 1654.67,
+   "status": "final",
+   "published": "2023-05-05"
+  },
+  {
+   "period": "2023-05-08",
+   "value": 1653.43,
+   "status": "final",
+   "published": "2023-05-08"
+  },
+  {
+   "period": "2023-05-10",
+   "value": 1652.96,
+   "status": "final",
+   "published": "2023-05-10"
+  },
+  {
+   "period": "2023-05-11",
+   "value": 1653.92,
+   "status": "final",
+   "published": "2023-05-11"
+  },
+  {
+   "period": "2023-05-12",
+   "value": 1652.83,
+   "status": "final",
+   "published": "2023-05-12"
+  },
+  {
+   "period": "2023-05-15",
+   "value": 1644.59,
+   "status": "final",
+   "published": "2023-05-15"
+  },
+  {
+   "period": "2023-05-16",
+   "value": 1641.79,
+   "status": "final",
+   "published": "2023-05-16"
+  },
+  {
+   "period": "2023-05-17",
+   "value": 1639.18,
+   "status": "final",
+   "published": "2023-05-17"
+  },
+  {
+   "period": "2023-05-18",
+   "value": 1638.82,
+   "status": "final",
+   "published": "2023-05-18"
+  },
+  {
+   "period": "2023-05-19",
+   "value": 1634.02,
+   "status": "final",
+   "published": "2023-05-19"
+  },
+  {
+   "period": "2023-05-22",
+   "value": 1638.89,
+   "status": "final",
+   "published": "2023-05-22"
+  },
+  {
+   "period": "2023-05-23",
+   "value": 1628.6,
+   "status": "final",
+   "published": "2023-05-23"
+  },
+  {
+   "period": "2023-05-24",
+   "value": 1619.89,
+   "status": "final",
+   "published": "2023-05-24"
+  },
+  {
+   "period": "2023-05-25",
+   "value": 1620.42,
+   "status": "final",
+   "published": "2023-05-25"
+  },
+  {
+   "period": "2023-05-26",
+   "value": 1616.3,
+   "status": "final",
+   "published": "2023-05-26"
+  },
+  {
+   "period": "2023-05-29",
+   "value": 1616.88,
+   "status": "final",
+   "published": "2023-05-29"
+  },
+  {
+   "period": "2023-05-30",
+   "value": 1613.96,
+   "status": "final",
+   "published": "2023-05-30"
+  },
+  {
+   "period": "2023-05-31",
+   "value": 1611.04,
+   "status": "final",
+   "published": "2023-05-31"
+  },
+  {
+   "period": "2023-06-01",
+   "value": 1603.87,
+   "status": "final",
+   "published": "2023-06-01"
+  },
+  {
+   "period": "2023-06-02",
+   "value": 1604.57,
+   "status": "final",
+   "published": "2023-06-02"
+  },
+  {
+   "period": "2023-06-05",
+   "value": 1619.15,
+   "status": "final",
+   "published": "2023-06-05"
+  },
+  {
+   "period": "2023-06-06",
+   "value": 1608.41,
+   "status": "final",
+   "published": "2023-06-06"
+  },
+  {
+   "period": "2023-06-07",
+   "value": 1610,
+   "status": "final",
+   "published": "2023-06-07"
+  },
+  {
+   "period": "2023-06-08",
+   "value": 1609,
+   "status": "final",
+   "published": "2023-06-08"
+  },
+  {
+   "period": "2023-06-09",
+   "value": 1603.54,
+   "status": "final",
+   "published": "2023-06-09"
+  },
+  {
+   "period": "2023-06-12",
+   "value": 1602,
+   "status": "final",
+   "published": "2023-06-12"
+  },
+  {
+   "period": "2023-06-13",
+   "value": 1602.2,
+   "status": "final",
+   "published": "2023-06-13"
+  },
+  {
+   "period": "2023-06-14",
+   "value": 1602.66,
+   "status": "final",
+   "published": "2023-06-14"
+  },
+  {
+   "period": "2023-06-15",
+   "value": 1603.38,
+   "status": "final",
+   "published": "2023-06-15"
+  },
+  {
+   "period": "2023-06-16",
+   "value": 1601.55,
+   "status": "final",
+   "published": "2023-06-16"
+  },
+  {
+   "period": "2023-06-19",
+   "value": 1611.92,
+   "status": "final",
+   "published": "2023-06-19"
+  },
+  {
+   "period": "2023-06-20",
+   "value": 1602.51,
+   "status": "final",
+   "published": "2023-06-20"
+  },
+  {
+   "period": "2023-06-21",
+   "value": 1601.24,
+   "status": "final",
+   "published": "2023-06-21"
+  },
+  {
+   "period": "2023-06-22",
+   "value": 1599.67,
+   "status": "final",
+   "published": "2023-06-22"
+  },
+  {
+   "period": "2023-06-23",
+   "value": 1599.31,
+   "status": "final",
+   "published": "2023-06-23"
+  },
+  {
+   "period": "2023-06-26",
+   "value": 1597.54,
+   "status": "final",
+   "published": "2023-06-26"
+  },
+  {
+   "period": "2023-06-27",
+   "value": 1587.41,
+   "status": "final",
+   "published": "2023-06-27"
+  },
+  {
+   "period": "2023-07-03",
+   "value": 1596.04,
+   "status": "final",
+   "published": "2023-07-03"
+  },
+  {
+   "period": "2023-07-04",
+   "value": 1591.98,
+   "status": "final",
+   "published": "2023-07-04"
+  },
+  {
+   "period": "2023-07-05",
+   "value": 1598.43,
+   "status": "final",
+   "published": "2023-07-05"
+  },
+  {
+   "period": "2023-07-06",
+   "value": 1591.95,
+   "status": "final",
+   "published": "2023-07-06"
+  },
+  {
+   "period": "2023-07-07",
+   "value": 1595.04,
+   "status": "final",
+   "published": "2023-07-07"
+  },
+  {
+   "period": "2023-07-10",
+   "value": 1599.09,
+   "status": "final",
+   "published": "2023-07-10"
+  },
+  {
+   "period": "2023-07-11",
+   "value": 1597.16,
+   "status": "final",
+   "published": "2023-07-11"
+  },
+  {
+   "period": "2023-07-12",
+   "value": 1607.16,
+   "status": "final",
+   "published": "2023-07-12"
+  },
+  {
+   "period": "2023-07-13",
+   "value": 1612.67,
+   "status": "final",
+   "published": "2023-07-13"
+  },
+  {
+   "period": "2023-07-14",
+   "value": 1617.03,
+   "status": "final",
+   "published": "2023-07-14"
+  },
+  {
+   "period": "2023-07-17",
+   "value": 1621.88,
+   "status": "final",
+   "published": "2023-07-17"
+  },
+  {
+   "period": "2023-07-18",
+   "value": 1616.05,
+   "status": "final",
+   "published": "2023-07-18"
+  },
+  {
+   "period": "2023-07-19",
+   "value": 1618.48,
+   "status": "final",
+   "published": "2023-07-19"
+  },
+  {
+   "period": "2023-07-20",
+   "value": 1607.11,
+   "status": "final",
+   "published": "2023-07-20"
+  },
+  {
+   "period": "2023-07-21",
+   "value": 1615.57,
+   "status": "final",
+   "published": "2023-07-21"
+  },
+  {
+   "period": "2023-07-24",
+   "value": 1616.93,
+   "status": "final",
+   "published": "2023-07-24"
+  },
+  {
+   "period": "2023-07-25",
+   "value": 1611.27,
+   "status": "final",
+   "published": "2023-07-25"
+  },
+  {
+   "period": "2023-07-26",
+   "value": 1626.09,
+   "status": "final",
+   "published": "2023-07-26"
+  },
+  {
+   "period": "2023-07-27",
+   "value": 1625.02,
+   "status": "final",
+   "published": "2023-07-27"
+  },
+  {
+   "period": "2023-07-28",
+   "value": 1623.17,
+   "status": "final",
+   "published": "2023-07-28"
+  },
+  {
+   "period": "2023-07-31",
+   "value": 1621.54,
+   "status": "final",
+   "published": "2023-07-31"
+  },
+  {
+   "period": "2023-08-01",
+   "value": 1624.83,
+   "status": "final",
+   "published": "2023-08-01"
+  },
+  {
+   "period": "2023-08-02",
+   "value": 1623.35,
+   "status": "final",
+   "published": "2023-08-02"
+  },
+  {
+   "period": "2023-08-03",
+   "value": 1623.44,
+   "status": "final",
+   "published": "2023-08-03"
+  },
+  {
+   "period": "2023-08-04",
+   "value": 1623.43,
+   "status": "final",
+   "published": "2023-08-04"
+  },
+  {
+   "period": "2023-08-07",
+   "value": 1623.17,
+   "status": "final",
+   "published": "2023-08-07"
+  },
+  {
+   "period": "2023-08-08",
+   "value": 1624.44,
+   "status": "final",
+   "published": "2023-08-08"
+  },
+  {
+   "period": "2023-08-09",
+   "value": 1617.2,
+   "status": "final",
+   "published": "2023-08-09"
+  },
+  {
+   "period": "2023-08-10",
+   "value": 1619.47,
+   "status": "final",
+   "published": "2023-08-10"
+  },
+  {
+   "period": "2023-08-11",
+   "value": 1674.9,
+   "status": "final",
+   "published": "2023-08-11"
+  },
+  {
+   "period": "2023-08-14",
+   "value": 1663.61,
+   "status": "final",
+   "published": "2023-08-14"
+  },
+  {
+   "period": "2023-08-15",
+   "value": 1661.37,
+   "status": "final",
+   "published": "2023-08-15"
+  },
+  {
+   "period": "2023-08-16",
+   "value": 1657.99,
+   "status": "final",
+   "published": "2023-08-16"
+  },
+  {
+   "period": "2023-08-17",
+   "value": 1656.91,
+   "status": "final",
+   "published": "2023-08-17"
+  },
+  {
+   "period": "2023-08-18",
+   "value": 1651.07,
+   "status": "final",
+   "published": "2023-08-18"
+  },
+  {
+   "period": "2023-08-21",
+   "value": 1655.88,
+   "status": "final",
+   "published": "2023-08-21"
+  },
+  {
+   "period": "2023-08-22",
+   "value": 1658.22,
+   "status": "final",
+   "published": "2023-08-22"
+  },
+  {
+   "period": "2023-08-23",
+   "value": 1657.61,
+   "status": "final",
+   "published": "2023-08-23"
+  },
+  {
+   "period": "2023-08-24",
+   "value": 1655.18,
+   "status": "final",
+   "published": "2023-08-24"
+  },
+  {
+   "period": "2023-08-25",
+   "value": 1655.02,
+   "status": "final",
+   "published": "2023-08-25"
+  },
+  {
+   "period": "2023-08-28",
+   "value": 1655.62,
+   "status": "final",
+   "published": "2023-08-28"
+  },
+  {
+   "period": "2023-08-29",
+   "value": 1655.2,
+   "status": "final",
+   "published": "2023-08-29"
+  },
+  {
+   "period": "2023-08-30",
+   "value": 1657.57,
+   "status": "final",
+   "published": "2023-08-30"
+  },
+  {
+   "period": "2023-08-31",
+   "value": 1658.73,
+   "status": "final",
+   "published": "2023-08-31"
+  },
+  {
+   "period": "2023-09-04",
+   "value": 1660.17,
+   "status": "final",
+   "published": "2023-09-04"
+  },
+  {
+   "period": "2023-09-05",
+   "value": 1666.68,
+   "status": "final",
+   "published": "2023-09-05"
+  },
+  {
+   "period": "2023-09-06",
+   "value": 1660.69,
+   "status": "final",
+   "published": "2023-09-06"
+  },
+  {
+   "period": "2023-09-07",
+   "value": 1661.85,
+   "status": "final",
+   "published": "2023-09-07"
+  },
+  {
+   "period": "2023-09-08",
+   "value": 1656.29,
+   "status": "final",
+   "published": "2023-09-08"
+  },
+  {
+   "period": "2023-09-11",
+   "value": 1655.77,
+   "status": "final",
+   "published": "2023-09-11"
+  },
+  {
+   "period": "2023-09-12",
+   "value": 1667.17,
+   "status": "final",
+   "published": "2023-09-12"
+  },
+  {
+   "period": "2023-09-13",
+   "value": 1670.71,
+   "status": "final",
+   "published": "2023-09-13"
+  },
+  {
+   "period": "2023-09-14",
+   "value": 1670.5,
+   "status": "final",
+   "published": "2023-09-14"
+  },
+  {
+   "period": "2023-09-15",
+   "value": 1670.15,
+   "status": "final",
+   "published": "2023-09-15"
+  },
+  {
+   "period": "2023-09-18",
+   "value": 1672.78,
+   "status": "final",
+   "published": "2023-09-18"
+  },
+  {
+   "period": "2023-09-19",
+   "value": 1666.67,
+   "status": "final",
+   "published": "2023-09-19"
+  },
+  {
+   "period": "2023-09-20",
+   "value": 1668.84,
+   "status": "final",
+   "published": "2023-09-20"
+  },
+  {
+   "period": "2023-09-21",
+   "value": 1669.06,
+   "status": "final",
+   "published": "2023-09-21"
+  },
+  {
+   "period": "2023-09-22",
+   "value": 1668.42,
+   "status": "final",
+   "published": "2023-09-22"
+  },
+  {
+   "period": "2023-09-25",
+   "value": 1672.22,
+   "status": "final",
+   "published": "2023-09-25"
+  },
+  {
+   "period": "2023-09-26",
+   "value": 1669.28,
+   "status": "final",
+   "published": "2023-09-26"
+  },
+  {
+   "period": "2023-09-27",
+   "value": 1668.48,
+   "status": "final",
+   "published": "2023-09-27"
+  },
+  {
+   "period": "2023-09-28",
+   "value": 1665.96,
+   "status": "final",
+   "published": "2023-09-28"
+  },
+  {
+   "period": "2023-09-29",
+   "value": 1666.86,
+   "status": "final",
+   "published": "2023-09-29"
+  },
+  {
+   "period": "2023-10-03",
+   "value": 1670.91,
+   "status": "final",
+   "published": "2023-10-03"
+  },
+  {
+   "period": "2023-10-04",
+   "value": 1673.08,
+   "status": "final",
+   "published": "2023-10-04"
+  },
+  {
+   "period": "2023-10-05",
+   "value": 1671.97,
+   "status": "final",
+   "published": "2023-10-05"
+  },
+  {
+   "period": "2023-10-06",
+   "value": 1670.63,
+   "status": "final",
+   "published": "2023-10-06"
+  },
+  {
+   "period": "2023-10-09",
+   "value": 1669.49,
+   "status": "final",
+   "published": "2023-10-09"
+  },
+  {
+   "period": "2023-10-10",
+   "value": 1671.64,
+   "status": "final",
+   "published": "2023-10-10"
+  },
+  {
+   "period": "2023-10-11",
+   "value": 1672,
+   "status": "final",
+   "published": "2023-10-11"
+  },
+  {
+   "period": "2023-10-12",
+   "value": 1672.77,
+   "status": "final",
+   "published": "2023-10-12"
+  },
+  {
+   "period": "2023-10-13",
+   "value": 1675.34,
+   "status": "final",
+   "published": "2023-10-13"
+  },
+  {
+   "period": "2023-10-16",
+   "value": 1671.98,
+   "status": "final",
+   "published": "2023-10-16"
+  },
+  {
+   "period": "2023-10-17",
+   "value": 1668.43,
+   "status": "final",
+   "published": "2023-10-17"
+  },
+  {
+   "period": "2023-10-18",
+   "value": 1667.43,
+   "status": "final",
+   "published": "2023-10-18"
+  },
+  {
+   "period": "2023-10-19",
+   "value": 1668.89,
+   "status": "final",
+   "published": "2023-10-19"
+  },
+  {
+   "period": "2023-10-20",
+   "value": 1671.43,
+   "status": "final",
+   "published": "2023-10-20"
+  },
+  {
+   "period": "2023-10-23",
+   "value": 1668.74,
+   "status": "final",
+   "published": "2023-10-23"
+  },
+  {
+   "period": "2023-10-24",
+   "value": 1669.7,
+   "status": "final",
+   "published": "2023-10-24"
+  },
+  {
+   "period": "2023-10-25",
+   "value": 1668.59,
+   "status": "final",
+   "published": "2023-10-25"
+  },
+  {
+   "period": "2023-10-26",
+   "value": 1666.71,
+   "status": "final",
+   "published": "2023-10-26"
+  },
+  {
+   "period": "2023-10-27",
+   "value": 1668.18,
+   "status": "final",
+   "published": "2023-10-27"
+  },
+  {
+   "period": "2023-10-30",
+   "value": 1670.82,
+   "status": "final",
+   "published": "2023-10-30"
+  },
+  {
+   "period": "2023-10-31",
+   "value": 1669.91,
+   "status": "final",
+   "published": "2023-10-31"
+  },
+  {
+   "period": "2023-11-01",
+   "value": 1672.28,
+   "status": "final",
+   "published": "2023-11-01"
+  },
+  {
+   "period": "2023-11-02",
+   "value": 1673.47,
+   "status": "final",
+   "published": "2023-11-02"
+  },
+  {
+   "period": "2023-11-03",
+   "value": 1672.52,
+   "status": "final",
+   "published": "2023-11-03"
+  },
+  {
+   "period": "2023-11-06",
+   "value": 1674.78,
+   "status": "final",
+   "published": "2023-11-06"
+  },
+  {
+   "period": "2023-11-07",
+   "value": 1687.78,
+   "status": "final",
+   "published": "2023-11-07"
+  },
+  {
+   "period": "2023-11-08",
+   "value": 1685.78,
+   "status": "final",
+   "published": "2023-11-08"
+  },
+  {
+   "period": "2023-11-09",
+   "value": 1688.94,
+   "status": "final",
+   "published": "2023-11-09"
+  },
+  {
+   "period": "2023-11-10",
+   "value": 1686.62,
+   "status": "final",
+   "published": "2023-11-10"
+  },
+  {
+   "period": "2023-11-13",
+   "value": 1682.73,
+   "status": "final",
+   "published": "2023-11-13"
+  },
+  {
+   "period": "2023-11-14",
+   "value": 1684.73,
+   "status": "final",
+   "published": "2023-11-14"
+  },
+  {
+   "period": "2023-11-15",
+   "value": 1686.17,
+   "status": "final",
+   "published": "2023-11-15"
+  },
+  {
+   "period": "2023-11-16",
+   "value": 1694.51,
+   "status": "final",
+   "published": "2023-11-16"
+  },
+  {
+   "period": "2023-11-17",
+   "value": 1692.73,
+   "status": "final",
+   "published": "2023-11-17"
+  },
+  {
+   "period": "2023-11-20",
+   "value": 1697.23,
+   "status": "final",
+   "published": "2023-11-20"
+  },
+  {
+   "period": "2023-11-21",
+   "value": 1713.67,
+   "status": "final",
+   "published": "2023-11-21"
+  },
+  {
+   "period": "2023-11-22",
+   "value": 1719.34,
+   "status": "final",
+   "published": "2023-11-22"
+  },
+  {
+   "period": "2023-11-23",
+   "value": 1718.55,
+   "status": "final",
+   "published": "2023-11-23"
+  },
+  {
+   "period": "2023-11-24",
+   "value": 1723.29,
+   "status": "final",
+   "published": "2023-11-24"
+  },
+  {
+   "period": "2023-11-27",
+   "value": 1718.56,
+   "status": "final",
+   "published": "2023-11-27"
+  },
+  {
+   "period": "2023-11-28",
+   "value": 1720.31,
+   "status": "final",
+   "published": "2023-11-28"
+  },
+  {
+   "period": "2023-11-29",
+   "value": 1721.7,
+   "status": "final",
+   "published": "2023-11-29"
+  },
+  {
+   "period": "2023-11-30",
+   "value": 1725.51,
+   "status": "final",
+   "published": "2023-11-30"
+  },
+  {
+   "period": "2023-12-01",
+   "value": 1721.53,
+   "status": "final",
+   "published": "2023-12-01"
+  },
+  {
+   "period": "2023-12-04",
+   "value": 1723.23,
+   "status": "final",
+   "published": "2023-12-04"
+  },
+  {
+   "period": "2023-12-05",
+   "value": 1719.54,
+   "status": "final",
+   "published": "2023-12-05"
+  },
+  {
+   "period": "2023-12-06",
+   "value": 1720.55,
+   "status": "final",
+   "published": "2023-12-06"
+  },
+  {
+   "period": "2023-12-07",
+   "value": 1718.96,
+   "status": "final",
+   "published": "2023-12-07"
+  },
+  {
+   "period": "2023-12-11",
+   "value": 1722.24,
+   "status": "final",
+   "published": "2023-12-11"
+  },
+  {
+   "period": "2023-12-12",
+   "value": 1716.76,
+   "status": "final",
+   "published": "2023-12-12"
+  },
+  {
+   "period": "2023-12-13",
+   "value": 1720.78,
+   "status": "final",
+   "published": "2023-12-13"
+  },
+  {
+   "period": "2023-12-14",
+   "value": 1721.97,
+   "status": "final",
+   "published": "2023-12-14"
+  },
+  {
+   "period": "2023-12-15",
+   "value": 1732.18,
+   "status": "final",
+   "published": "2023-12-15"
+  },
+  {
+   "period": "2023-12-18",
+   "value": 1741.84,
+   "status": "final",
+   "published": "2023-12-18"
+  },
+  {
+   "period": "2023-12-19",
+   "value": 1736.75,
+   "status": "final",
+   "published": "2023-12-19"
+  },
+  {
+   "period": "2023-12-20",
+   "value": 1732.17,
+   "status": "final",
+   "published": "2023-12-20"
+  },
+  {
+   "period": "2023-12-21",
+   "value": 1736.02,
+   "status": "final",
+   "published": "2023-12-21"
+  },
+  {
+   "period": "2023-12-22",
+   "value": 1730.99,
+   "status": "final",
+   "published": "2023-12-22"
+  },
+  {
+   "period": "2023-12-25",
+   "value": 1734.19,
+   "status": "final",
+   "published": "2023-12-25"
+  },
+  {
+   "period": "2023-12-26",
+   "value": 1730.4,
+   "status": "final",
+   "published": "2023-12-26"
+  },
+  {
+   "period": "2023-12-27",
+   "value": 1728.94,
+   "status": "final",
+   "published": "2023-12-27"
+  },
+  {
+   "period": "2023-12-28",
+   "value": 1727.78,
+   "status": "final",
+   "published": "2023-12-28"
+  },
+  {
+   "period": "2023-12-29",
+   "value": 1736,
+   "status": "final",
+   "published": "2023-12-29"
+  },
+  {
+   "period": "2024-01-03",
+   "value": 1737.27,
+   "status": "final",
+   "published": "2024-01-03"
+  },
+  {
+   "period": "2024-01-04",
+   "value": 1727.73,
+   "status": "final",
+   "published": "2024-01-04"
+  },
+  {
+   "period": "2024-01-05",
+   "value": 1726.72,
+   "status": "final",
+   "published": "2024-01-05"
+  },
+  {
+   "period": "2024-01-06",
+   "value": 1726.81,
+   "status": "final",
+   "published": "2024-01-06"
+  },
+  {
+   "period": "2024-01-08",
+   "value": 1734.16,
+   "status": "final",
+   "published": "2024-01-08"
+  },
+  {
+   "period": "2024-01-09",
+   "value": 1730.17,
+   "status": "final",
+   "published": "2024-01-09"
+  },
+  {
+   "period": "2024-01-10",
+   "value": 1731.62,
+   "status": "final",
+   "published": "2024-01-10"
+  },
+  {
+   "period": "2024-01-11",
+   "value": 1731.6,
+   "status": "final",
+   "published": "2024-01-11"
+  },
+  {
+   "period": "2024-01-12",
+   "value": 1733.47,
+   "status": "final",
+   "published": "2024-01-12"
+  },
+  {
+   "period": "2024-01-15",
+   "value": 1730.58,
+   "status": "final",
+   "published": "2024-01-15"
+  },
+  {
+   "period": "2024-01-16",
+   "value": 1729.43,
+   "status": "final",
+   "published": "2024-01-16"
+  },
+  {
+   "period": "2024-01-17",
+   "value": 1725.85,
+   "status": "final",
+   "published": "2024-01-17"
+  },
+  {
+   "period": "2024-01-18",
+   "value": 1727.58,
+   "status": "final",
+   "published": "2024-01-18"
+  },
+  {
+   "period": "2024-01-19",
+   "value": 1726.94,
+   "status": "final",
+   "published": "2024-01-19"
+  },
+  {
+   "period": "2024-01-22",
+   "value": 1725.47,
+   "status": "final",
+   "published": "2024-01-22"
+  },
+  {
+   "period": "2024-01-23",
+   "value": 1725.75,
+   "status": "final",
+   "published": "2024-01-23"
+  },
+  {
+   "period": "2024-01-24",
+   "value": 1734.45,
+   "status": "final",
+   "published": "2024-01-24"
+  },
+  {
+   "period": "2024-01-25",
+   "value": 1734.64,
+   "status": "final",
+   "published": "2024-01-25"
+  },
+  {
+   "period": "2024-01-26",
+   "value": 1730.74,
+   "status": "final",
+   "published": "2024-01-26"
+  },
+  {
+   "period": "2024-01-29",
+   "value": 1728.08,
+   "status": "final",
+   "published": "2024-01-29"
+  },
+  {
+   "period": "2024-01-30",
+   "value": 1729.98,
+   "status": "final",
+   "published": "2024-01-30"
+  },
+  {
+   "period": "2024-01-31",
+   "value": 1731.59,
+   "status": "final",
+   "published": "2024-01-31"
+  },
+  {
+   "period": "2024-02-01",
+   "value": 1730.63,
+   "status": "final",
+   "published": "2024-02-01"
+  },
+  {
+   "period": "2024-02-02",
+   "value": 1730.89,
+   "status": "final",
+   "published": "2024-02-02"
+  },
+  {
+   "period": "2024-02-05",
+   "value": 1734.19,
+   "status": "final",
+   "published": "2024-02-05"
+  },
+  {
+   "period": "2024-02-06",
+   "value": 1732.29,
+   "status": "final",
+   "published": "2024-02-06"
+  },
+  {
+   "period": "2024-02-07",
+   "value": 1736.47,
+   "status": "final",
+   "published": "2024-02-07"
+  },
+  {
+   "period": "2024-02-08",
+   "value": 1731.63,
+   "status": "final",
+   "published": "2024-02-08"
+  },
+  {
+   "period": "2024-02-09",
+   "value": 1732.13,
+   "status": "final",
+   "published": "2024-02-09"
+  },
+  {
+   "period": "2024-02-12",
+   "value": 1732.1,
+   "status": "final",
+   "published": "2024-02-12"
+  },
+  {
+   "period": "2024-02-13",
+   "value": 1733.44,
+   "status": "final",
+   "published": "2024-02-13"
+  },
+  {
+   "period": "2024-02-14",
+   "value": 1734.88,
+   "status": "final",
+   "published": "2024-02-14"
+  },
+  {
+   "period": "2024-02-15",
+   "value": 1735.72,
+   "status": "final",
+   "published": "2024-02-15"
+  },
+  {
+   "period": "2024-02-16",
+   "value": 1737.24,
+   "status": "final",
+   "published": "2024-02-16"
+  },
+  {
+   "period": "2024-02-19",
+   "value": 1736.25,
+   "status": "final",
+   "published": "2024-02-19"
+  },
+  {
+   "period": "2024-02-20",
+   "value": 1733.69,
+   "status": "final",
+   "published": "2024-02-20"
+  },
+  {
+   "period": "2024-02-21",
+   "value": 1733.29,
+   "status": "final",
+   "published": "2024-02-21"
+  },
+  {
+   "period": "2024-02-22",
+   "value": 1738.15,
+   "status": "final",
+   "published": "2024-02-22"
+  },
+  {
+   "period": "2024-02-23",
+   "value": 1739.57,
+   "status": "final",
+   "published": "2024-02-23"
+  },
+  {
+   "period": "2024-02-26",
+   "value": 1735.01,
+   "status": "final",
+   "published": "2024-02-26"
+  },
+  {
+   "period": "2024-02-27",
+   "value": 1733.99,
+   "status": "final",
+   "published": "2024-02-27"
+  },
+  {
+   "period": "2024-02-28",
+   "value": 1736.4,
+   "status": "final",
+   "published": "2024-02-28"
+  },
+  {
+   "period": "2024-02-29",
+   "value": 1734.14,
+   "status": "final",
+   "published": "2024-02-29"
+  },
+  {
+   "period": "2024-03-01",
+   "value": 1736.92,
+   "status": "final",
+   "published": "2024-03-01"
+  },
+  {
+   "period": "2024-03-04",
+   "value": 1738.38,
+   "status": "final",
+   "published": "2024-03-04"
+  },
+  {
+   "period": "2024-03-05",
+   "value": 1739.75,
+   "status": "final",
+   "published": "2024-03-05"
+  },
+  {
+   "period": "2024-03-06",
+   "value": 1739.92,
+   "status": "final",
+   "published": "2024-03-06"
+  },
+  {
+   "period": "2024-03-07",
+   "value": 1737.76,
+   "status": "final",
+   "published": "2024-03-07"
+  },
+  {
+   "period": "2024-03-11",
+   "value": 1736.98,
+   "status": "final",
+   "published": "2024-03-11"
+  },
+  {
+   "period": "2024-03-12",
+   "value": 1741.47,
+   "status": "final",
+   "published": "2024-03-12"
+  },
+  {
+   "period": "2024-03-13",
+   "value": 1747.1,
+   "status": "final",
+   "published": "2024-03-13"
+  },
+  {
+   "period": "2024-03-14",
+   "value": 1743.86,
+   "status": "final",
+   "published": "2024-03-14"
+  },
+  {
+   "period": "2024-03-15",
+   "value": 1748.14,
+   "status": "final",
+   "published": "2024-03-15"
+  },
+  {
+   "period": "2024-03-18",
+   "value": 1746.73,
+   "status": "final",
+   "published": "2024-03-18"
+  },
+  {
+   "period": "2024-03-19",
+   "value": 1744.86,
+   "status": "final",
+   "published": "2024-03-19"
+  },
+  {
+   "period": "2024-03-20",
+   "value": 1744.87,
+   "status": "final",
+   "published": "2024-03-20"
+  },
+  {
+   "period": "2024-03-25",
+   "value": 1746.62,
+   "status": "final",
+   "published": "2024-03-25"
+  },
+  {
+   "period": "2024-03-26",
+   "value": 1746.61,
+   "status": "final",
+   "published": "2024-03-26"
+  },
+  {
+   "period": "2024-03-27",
+   "value": 1744.15,
+   "status": "final",
+   "published": "2024-03-27"
+  },
+  {
+   "period": "2024-03-28",
+   "value": 1743.43,
+   "status": "final",
+   "published": "2024-03-28"
+  },
+  {
+   "period": "2024-03-29",
+   "value": 1745.42,
+   "status": "final",
+   "published": "2024-03-29"
+  },
+  {
+   "period": "2024-04-01",
+   "value": 1748.7,
+   "status": "final",
+   "published": "2024-04-01"
+  },
+  {
+   "period": "2024-04-02",
+   "value": 1748.89,
+   "status": "final",
+   "published": "2024-04-02"
+  },
+  {
+   "period": "2024-04-03",
+   "value": 1745.95,
+   "status": "final",
+   "published": "2024-04-03"
+  },
+  {
+   "period": "2024-04-04",
+   "value": 1750.74,
+   "status": "final",
+   "published": "2024-04-04"
+  },
+  {
+   "period": "2024-04-05",
+   "value": 1752.89,
+   "status": "final",
+   "published": "2024-04-05"
+  },
+  {
+   "period": "2024-04-08",
+   "value": 1753.58,
+   "status": "final",
+   "published": "2024-04-08"
+  },
+  {
+   "period": "2024-04-09",
+   "value": 1752.22,
+   "status": "final",
+   "published": "2024-04-09"
+  },
+  {
+   "period": "2024-04-13",
+   "value": 1751.04,
+   "status": "final",
+   "published": "2024-04-13"
+  },
+  {
+   "period": "2024-04-15",
+   "value": 1750.21,
+   "status": "final",
+   "published": "2024-04-15"
+  },
+  {
+   "period": "2024-04-16",
+   "value": 1748.18,
+   "status": "final",
+   "published": "2024-04-16"
+  },
+  {
+   "period": "2024-04-17",
+   "value": 1750.45,
+   "status": "final",
+   "published": "2024-04-17"
+  },
+  {
+   "period": "2024-04-18",
+   "value": 1754.13,
+   "status": "final",
+   "published": "2024-04-18"
+  },
+  {
+   "period": "2024-04-19",
+   "value": 1753.95,
+   "status": "final",
+   "published": "2024-04-19"
+  },
+  {
+   "period": "2024-04-22",
+   "value": 1752.47,
+   "status": "final",
+   "published": "2024-04-22"
+  },
+  {
+   "period": "2024-04-23",
+   "value": 1754.77,
+   "status": "final",
+   "published": "2024-04-23"
+  },
+  {
+   "period": "2024-04-24",
+   "value": 1753.14,
+   "status": "final",
+   "published": "2024-04-24"
+  },
+  {
+   "period": "2024-04-25",
+   "value": 1751.28,
+   "status": "final",
+   "published": "2024-04-25"
+  },
+  {
+   "period": "2024-04-26",
+   "value": 1744.13,
+   "status": "final",
+   "published": "2024-04-26"
+  },
+  {
+   "period": "2024-04-29",
+   "value": 1747.3,
+   "status": "final",
+   "published": "2024-04-29"
+  },
+  {
+   "period": "2024-04-30",
+   "value": 1742.35,
+   "status": "final",
+   "published": "2024-04-30"
+  },
+  {
+   "period": "2024-05-01",
+   "value": 1741.81,
+   "status": "final",
+   "published": "2024-05-01"
+  },
+  {
+   "period": "2024-05-02",
+   "value": 1744.52,
+   "status": "final",
+   "published": "2024-05-02"
+  },
+  {
+   "period": "2024-05-03",
+   "value": 1749.74,
+   "status": "final",
+   "published": "2024-05-03"
+  },
+  {
+   "period": "2024-05-06",
+   "value": 1750.42,
+   "status": "final",
+   "published": "2024-05-06"
+  },
+  {
+   "period": "2024-05-07",
+   "value": 1754.88,
+   "status": "final",
+   "published": "2024-05-07"
+  },
+  {
+   "period": "2024-05-08",
+   "value": 1757.2,
+   "status": "final",
+   "published": "2024-05-08"
+  },
+  {
+   "period": "2024-05-10",
+   "value": 1757,
+   "status": "final",
+   "published": "2024-05-10"
+  },
+  {
+   "period": "2024-05-13",
+   "value": 1760.39,
+   "status": "final",
+   "published": "2024-05-13"
+  },
+  {
+   "period": "2024-05-14",
+   "value": 1755.43,
+   "status": "final",
+   "published": "2024-05-14"
+  },
+  {
+   "period": "2024-05-15",
+   "value": 1756.55,
+   "status": "final",
+   "published": "2024-05-15"
+  },
+  {
+   "period": "2024-05-16",
+   "value": 1762.53,
+   "status": "final",
+   "published": "2024-05-16"
+  },
+  {
+   "period": "2024-05-17",
+   "value": 1762.16,
+   "status": "final",
+   "published": "2024-05-17"
+  },
+  {
+   "period": "2024-05-20",
+   "value": 1756.69,
+   "status": "final",
+   "published": "2024-05-20"
+  },
+  {
+   "period": "2024-05-21",
+   "value": 1754.31,
+   "status": "final",
+   "published": "2024-05-21"
+  },
+  {
+   "period": "2024-05-22",
+   "value": 1756.24,
+   "status": "final",
+   "published": "2024-05-22"
+  },
+  {
+   "period": "2024-05-23",
+   "value": 1757.63,
+   "status": "final",
+   "published": "2024-05-23"
+  },
+  {
+   "period": "2024-05-24",
+   "value": 1755.58,
+   "status": "final",
+   "published": "2024-05-24"
+  },
+  {
+   "period": "2024-05-27",
+   "value": 1753.92,
+   "status": "final",
+   "published": "2024-05-27"
+  },
+  {
+   "period": "2024-05-28",
+   "value": 1750.41,
+   "status": "final",
+   "published": "2024-05-28"
+  },
+  {
+   "period": "2024-05-29",
+   "value": 1745.66,
+   "status": "final",
+   "published": "2024-05-29"
+  },
+  {
+   "period": "2024-05-30",
+   "value": 1743.74,
+   "status": "final",
+   "published": "2024-05-30"
+  },
+  {
+   "period": "2024-05-31",
+   "value": 1743.6,
+   "status": "final",
+   "published": "2024-05-31"
+  },
+  {
+   "period": "2024-06-03",
+   "value": 1739.9,
+   "status": "final",
+   "published": "2024-06-03"
+  },
+  {
+   "period": "2024-06-04",
+   "value": 1740.93,
+   "status": "final",
+   "published": "2024-06-04"
+  },
+  {
+   "period": "2024-06-05",
+   "value": 1748.73,
+   "status": "final",
+   "published": "2024-06-05"
+  },
+  {
+   "period": "2024-06-06",
+   "value": 1749.17,
+   "status": "final",
+   "published": "2024-06-06"
+  },
+  {
+   "period": "2024-06-07",
+   "value": 1747.67,
+   "status": "final",
+   "published": "2024-06-07"
+  },
+  {
+   "period": "2024-06-10",
+   "value": 1746.15,
+   "status": "final",
+   "published": "2024-06-10"
+  },
+  {
+   "period": "2024-06-11",
+   "value": 1743.28,
+   "status": "final",
+   "published": "2024-06-11"
+  },
+  {
+   "period": "2024-06-12",
+   "value": 1736.73,
+   "status": "final",
+   "published": "2024-06-12"
+  },
+  {
+   "period": "2024-06-13",
+   "value": 1739.94,
+   "status": "final",
+   "published": "2024-06-13"
+  },
+  {
+   "period": "2024-06-14",
+   "value": 1739.37,
+   "status": "final",
+   "published": "2024-06-14"
+  },
+  {
+   "period": "2024-06-19",
+   "value": 1740.24,
+   "status": "final",
+   "published": "2024-06-19"
+  },
+  {
+   "period": "2024-06-20",
+   "value": 1742.28,
+   "status": "final",
+   "published": "2024-06-20"
+  },
+  {
+   "period": "2024-06-21",
+   "value": 1740.9,
+   "status": "final",
+   "published": "2024-06-21"
+  },
+  {
+   "period": "2024-06-24",
+   "value": 1738.69,
+   "status": "final",
+   "published": "2024-06-24"
+  },
+  {
+   "period": "2024-06-25",
+   "value": 1735.6,
+   "status": "final",
+   "published": "2024-06-25"
+  },
+  {
+   "period": "2024-06-26",
+   "value": 1733.04,
+   "status": "final",
+   "published": "2024-06-26"
+  },
+  {
+   "period": "2024-06-27",
+   "value": 1731.22,
+   "status": "final",
+   "published": "2024-06-27"
+  },
+  {
+   "period": "2024-06-28",
+   "value": 1727.27,
+   "status": "final",
+   "published": "2024-06-28"
+  },
+  {
+   "period": "2024-07-01",
+   "value": 1729.11,
+   "status": "final",
+   "published": "2024-07-01"
+  },
+  {
+   "period": "2024-07-02",
+   "value": 1731.47,
+   "status": "final",
+   "published": "2024-07-02"
+  },
+  {
+   "period": "2024-07-03",
+   "value": 1728.95,
+   "status": "final",
+   "published": "2024-07-03"
+  },
+  {
+   "period": "2024-07-04",
+   "value": 1730.12,
+   "status": "final",
+   "published": "2024-07-04"
+  },
+  {
+   "period": "2024-07-05",
+   "value": 1733.04,
+   "status": "final",
+   "published": "2024-07-05"
+  },
+  {
+   "period": "2024-07-08",
+   "value": 1734.47,
+   "status": "final",
+   "published": "2024-07-08"
+  },
+  {
+   "period": "2024-07-09",
+   "value": 1735.61,
+   "status": "final",
+   "published": "2024-07-09"
+  },
+  {
+   "period": "2024-07-10",
+   "value": 1736.83,
+   "status": "final",
+   "published": "2024-07-10"
+  },
+  {
+   "period": "2024-07-11",
+   "value": 1736.19,
+   "status": "final",
+   "published": "2024-07-11"
+  },
+  {
+   "period": "2024-07-12",
+   "value": 1741.82,
+   "status": "final",
+   "published": "2024-07-12"
+  },
+  {
+   "period": "2024-07-15",
+   "value": 1741.64,
+   "status": "final",
+   "published": "2024-07-15"
+  },
+  {
+   "period": "2024-07-16",
+   "value": 1735.89,
+   "status": "final",
+   "published": "2024-07-16"
+  },
+  {
+   "period": "2024-07-17",
+   "value": 1732.09,
+   "status": "final",
+   "published": "2024-07-17"
+  },
+  {
+   "period": "2024-07-18",
+   "value": 1735.26,
+   "status": "final",
+   "published": "2024-07-18"
+  },
+  {
+   "period": "2024-07-19",
+   "value": 1735.95,
+   "status": "final",
+   "published": "2024-07-19"
+  },
+  {
+   "period": "2024-07-22",
+   "value": 1734.82,
+   "status": "final",
+   "published": "2024-07-22"
+  },
+  {
+   "period": "2024-07-23",
+   "value": 1731.53,
+   "status": "final",
+   "published": "2024-07-23"
+  },
+  {
+   "period": "2024-07-24",
+   "value": 1729.87,
+   "status": "final",
+   "published": "2024-07-24"
+  },
+  {
+   "period": "2024-07-25",
+   "value": 1734.85,
+   "status": "final",
+   "published": "2024-07-25"
+  },
+  {
+   "period": "2024-07-26",
+   "value": 1749.98,
+   "status": "final",
+   "published": "2024-07-26"
+  },
+  {
+   "period": "2024-07-29",
+   "value": 1737.43,
+   "status": "final",
+   "published": "2024-07-29"
+  },
+  {
+   "period": "2024-07-30",
+   "value": 1732.63,
+   "status": "final",
+   "published": "2024-07-30"
+  },
+  {
+   "period": "2024-07-31",
+   "value": 1729.3,
+   "status": "final",
+   "published": "2024-07-31"
+  },
+  {
+   "period": "2024-08-01",
+   "value": 1736.69,
+   "status": "final",
+   "published": "2024-08-01"
+  },
+  {
+   "period": "2024-08-02",
+   "value": 1735.97,
+   "status": "final",
+   "published": "2024-08-02"
+  },
+  {
+   "period": "2024-08-05",
+   "value": 1745.76,
+   "status": "final",
+   "published": "2024-08-05"
+  },
+  {
+   "period": "2024-08-06",
+   "value": 1766.53,
+   "status": "final",
+   "published": "2024-08-06"
+  },
+  {
+   "period": "2024-08-07",
+   "value": 1764.25,
+   "status": "final",
+   "published": "2024-08-07"
+  },
+  {
+   "period": "2024-08-08",
+   "value": 1759.49,
+   "status": "final",
+   "published": "2024-08-08"
+  },
+  {
+   "period": "2024-08-09",
+   "value": 1764.84,
+   "status": "final",
+   "published": "2024-08-09"
+  },
+  {
+   "period": "2024-08-12",
+   "value": 1762.85,
+   "status": "final",
+   "published": "2024-08-12"
+  },
+  {
+   "period": "2024-08-13",
+   "value": 1759.51,
+   "status": "final",
+   "published": "2024-08-13"
+  },
+  {
+   "period": "2024-08-14",
+   "value": 1760.82,
+   "status": "final",
+   "published": "2024-08-14"
+  },
+  {
+   "period": "2024-08-15",
+   "value": 1766.93,
+   "status": "final",
+   "published": "2024-08-15"
+  },
+  {
+   "period": "2024-08-16",
+   "value": 1767.11,
+   "status": "final",
+   "published": "2024-08-16"
+  },
+  {
+   "period": "2024-08-19",
+   "value": 1766.62,
+   "status": "final",
+   "published": "2024-08-19"
+  },
+  {
+   "period": "2024-08-20",
+   "value": 1769.3,
+   "status": "final",
+   "published": "2024-08-20"
+  },
+  {
+   "period": "2024-08-21",
+   "value": 1767.35,
+   "status": "final",
+   "published": "2024-08-21"
+  },
+  {
+   "period": "2024-08-22",
+   "value": 1772.3,
+   "status": "final",
+   "published": "2024-08-22"
+  },
+  {
+   "period": "2024-08-23",
+   "value": 1776.54,
+   "status": "final",
+   "published": "2024-08-23"
+  },
+  {
+   "period": "2024-08-26",
+   "value": 1777.84,
+   "status": "final",
+   "published": "2024-08-26"
+  },
+  {
+   "period": "2024-08-27",
+   "value": 1780.02,
+   "status": "final",
+   "published": "2024-08-27"
+  },
+  {
+   "period": "2024-08-28",
+   "value": 1775.5,
+   "status": "final",
+   "published": "2024-08-28"
+  },
+  {
+   "period": "2024-08-29",
+   "value": 1778.95,
+   "status": "final",
+   "published": "2024-08-29"
+  },
+  {
+   "period": "2024-08-30",
+   "value": 1779.9,
+   "status": "final",
+   "published": "2024-08-30"
+  },
+  {
+   "period": "2024-09-04",
+   "value": 1782.32,
+   "status": "final",
+   "published": "2024-09-04"
+  },
+  {
+   "period": "2024-09-05",
+   "value": 1777.5,
+   "status": "final",
+   "published": "2024-09-05"
+  },
+  {
+   "period": "2024-09-06",
+   "value": 1790.73,
+   "status": "final",
+   "published": "2024-09-06"
+  },
+  {
+   "period": "2024-09-09",
+   "value": 1792.91,
+   "status": "final",
+   "published": "2024-09-09"
+  },
+  {
+   "period": "2024-09-10",
+   "value": 1782.6,
+   "status": "final",
+   "published": "2024-09-10"
+  },
+  {
+   "period": "2024-09-11",
+   "value": 1782.12,
+   "status": "final",
+   "published": "2024-09-11"
+  },
+  {
+   "period": "2024-09-12",
+   "value": 1787.91,
+   "status": "final",
+   "published": "2024-09-12"
+  },
+  {
+   "period": "2024-09-13",
+   "value": 1789.4,
+   "status": "final",
+   "published": "2024-09-13"
+  },
+  {
+   "period": "2024-09-16",
+   "value": 1798.02,
+   "status": "final",
+   "published": "2024-09-16"
+  },
+  {
+   "period": "2024-09-17",
+   "value": 1794.48,
+   "status": "final",
+   "published": "2024-09-17"
+  },
+  {
+   "period": "2024-09-18",
+   "value": 1794.91,
+   "status": "final",
+   "published": "2024-09-18"
+  },
+  {
+   "period": "2024-09-19",
+   "value": 1798.08,
+   "status": "final",
+   "published": "2024-09-19"
+  },
+  {
+   "period": "2024-09-20",
+   "value": 1802.08,
+   "status": "final",
+   "published": "2024-09-20"
+  },
+  {
+   "period": "2024-09-23",
+   "value": 1804.68,
+   "status": "final",
+   "published": "2024-09-23"
+  },
+  {
+   "period": "2024-09-24",
+   "value": 1805.97,
+   "status": "final",
+   "published": "2024-09-24"
+  },
+  {
+   "period": "2024-09-25",
+   "value": 1813.67,
+   "status": "final",
+   "published": "2024-09-25"
+  },
+  {
+   "period": "2024-09-26",
+   "value": 1816.53,
+   "status": "final",
+   "published": "2024-09-26"
+  },
+  {
+   "period": "2024-09-27",
+   "value": 1814.57,
+   "status": "final",
+   "published": "2024-09-27"
+  },
+  {
+   "period": "2024-09-30",
+   "value": 1813.61,
+   "status": "final",
+   "published": "2024-09-30"
+  },
+  {
+   "period": "2024-10-02",
+   "value": 1817.01,
+   "status": "final",
+   "published": "2024-10-02"
+  },
+  {
+   "period": "2024-10-03",
+   "value": 1817.76,
+   "status": "final",
+   "published": "2024-10-03"
+  },
+  {
+   "period": "2024-10-04",
+   "value": 1815.35,
+   "status": "final",
+   "published": "2024-10-04"
+  },
+  {
+   "period": "2024-10-07",
+   "value": 1820.19,
+   "status": "final",
+   "published": "2024-10-07"
+  },
+  {
+   "period": "2024-10-08",
+   "value": 1823.02,
+   "status": "final",
+   "published": "2024-10-08"
+  },
+  {
+   "period": "2024-10-09",
+   "value": 1812.63,
+   "status": "final",
+   "published": "2024-10-09"
+  },
+  {
+   "period": "2024-10-10",
+   "value": 1807.99,
+   "status": "final",
+   "published": "2024-10-10"
+  },
+  {
+   "period": "2024-10-11",
+   "value": 1804.76,
+   "status": "final",
+   "published": "2024-10-11"
+  },
+  {
+   "period": "2024-10-14",
+   "value": 1808.37,
+   "status": "final",
+   "published": "2024-10-14"
+  },
+  {
+   "period": "2024-10-15",
+   "value": 1808.21,
+   "status": "final",
+   "published": "2024-10-15"
+  },
+  {
+   "period": "2024-10-16",
+   "value": 1798.77,
+   "status": "final",
+   "published": "2024-10-16"
+  },
+  {
+   "period": "2024-10-17",
+   "value": 1796.52,
+   "status": "final",
+   "published": "2024-10-17"
+  },
+  {
+   "period": "2024-10-18",
+   "value": 1797.3,
+   "status": "final",
+   "published": "2024-10-18"
+  },
+  {
+   "period": "2024-10-21",
+   "value": 1803.35,
+   "status": "final",
+   "published": "2024-10-21"
+  },
+  {
+   "period": "2024-10-22",
+   "value": 1800.39,
+   "status": "final",
+   "published": "2024-10-22"
+  },
+  {
+   "period": "2024-10-23",
+   "value": 1800.01,
+   "status": "final",
+   "published": "2024-10-23"
+  },
+  {
+   "period": "2024-10-24",
+   "value": 1799.83,
+   "status": "final",
+   "published": "2024-10-24"
+  },
+  {
+   "period": "2024-10-25",
+   "value": 1801,
+   "status": "final",
+   "published": "2024-10-25"
+  },
+  {
+   "period": "2024-10-28",
+   "value": 1797.95,
+   "status": "final",
+   "published": "2024-10-28"
+  },
+  {
+   "period": "2024-10-29",
+   "value": 1794.72,
+   "status": "final",
+   "published": "2024-10-29"
+  },
+  {
+   "period": "2024-10-30",
+   "value": 1791.29,
+   "status": "final",
+   "published": "2024-10-30"
+  },
+  {
+   "period": "2024-10-31",
+   "value": 1793.22,
+   "status": "final",
+   "published": "2024-10-31"
+  },
+  {
+   "period": "2024-11-01",
+   "value": 1795.54,
+   "status": "final",
+   "published": "2024-11-01"
+  },
+  {
+   "period": "2024-11-04",
+   "value": 1796.02,
+   "status": "final",
+   "published": "2024-11-04"
+  },
+  {
+   "period": "2024-11-05",
+   "value": 1802.09,
+   "status": "final",
+   "published": "2024-11-05"
+  },
+  {
+   "period": "2024-11-06",
+   "value": 1797.7,
+   "status": "final",
+   "published": "2024-11-06"
+  },
+  {
+   "period": "2024-11-07",
+   "value": 1786.12,
+   "status": "final",
+   "published": "2024-11-07"
+  },
+  {
+   "period": "2024-11-08",
+   "value": 1788.75,
+   "status": "final",
+   "published": "2024-11-08"
+  },
+  {
+   "period": "2024-11-11",
+   "value": 1791.74,
+   "status": "final",
+   "published": "2024-11-11"
+  },
+  {
+   "period": "2024-11-12",
+   "value": 1779.2,
+   "status": "final",
+   "published": "2024-11-12"
+  },
+  {
+   "period": "2024-11-13",
+   "value": 1768.29,
+   "status": "final",
+   "published": "2024-11-13"
+  },
+  {
+   "period": "2024-11-14",
+   "value": 1776.65,
+   "status": "final",
+   "published": "2024-11-14"
+  },
+  {
+   "period": "2024-11-15",
+   "value": 1767,
+   "status": "final",
+   "published": "2024-11-15"
+  },
+  {
+   "period": "2024-11-18",
+   "value": 1772.76,
+   "status": "final",
+   "published": "2024-11-18"
+  },
+  {
+   "period": "2024-11-19",
+   "value": 1770.85,
+   "status": "final",
+   "published": "2024-11-19"
+  },
+  {
+   "period": "2024-11-20",
+   "value": 1773.25,
+   "status": "final",
+   "published": "2024-11-20"
+  },
+  {
+   "period": "2024-11-21",
+   "value": 1774.01,
+   "status": "final",
+   "published": "2024-11-21"
+  },
+  {
+   "period": "2024-11-22",
+   "value": 1773.74,
+   "status": "final",
+   "published": "2024-11-22"
+  },
+  {
+   "period": "2024-11-25",
+   "value": 1769.7,
+   "status": "final",
+   "published": "2024-11-25"
+  },
+  {
+   "period": "2024-11-26",
+   "value": 1768.85,
+   "status": "final",
+   "published": "2024-11-26"
+  },
+  {
+   "period": "2024-11-27",
+   "value": 1767.49,
+   "status": "final",
+   "published": "2024-11-27"
+  },
+  {
+   "period": "2024-11-28",
+   "value": 1772.39,
+   "status": "final",
+   "published": "2024-11-28"
+  },
+  {
+   "period": "2024-11-29",
+   "value": 1774.1,
+   "status": "final",
+   "published": "2024-11-29"
+  },
+  {
+   "period": "2024-12-02",
+   "value": 1775.26,
+   "status": "final",
+   "published": "2024-12-02"
+  },
+  {
+   "period": "2024-12-03",
+   "value": 1765.33,
+   "status": "final",
+   "published": "2024-12-03"
+  },
+  {
+   "period": "2024-12-04",
+   "value": 1760.77,
+   "status": "final",
+   "published": "2024-12-04"
+  },
+  {
+   "period": "2024-12-05",
+   "value": 1761.8,
+   "status": "final",
+   "published": "2024-12-05"
+  },
+  {
+   "period": "2024-12-06",
+   "value": 1767.1,
+   "status": "final",
+   "published": "2024-12-06"
+  },
+  {
+   "period": "2024-12-10",
+   "value": 1770.52,
+   "status": "final",
+   "published": "2024-12-10"
+  },
+  {
+   "period": "2024-12-11",
+   "value": 1774.06,
+   "status": "final",
+   "published": "2024-12-11"
+  },
+  {
+   "period": "2024-12-12",
+   "value": 1769.67,
+   "status": "final",
+   "published": "2024-12-12"
+  },
+  {
+   "period": "2024-12-13",
+   "value": 1770.14,
+   "status": "final",
+   "published": "2024-12-13"
+  },
+  {
+   "period": "2024-12-14",
+   "value": 1769.67,
+   "status": "final",
+   "published": "2024-12-14"
+  },
+  {
+   "period": "2024-12-16",
+   "value": 1771.91,
+   "status": "final",
+   "published": "2024-12-16"
+  },
+  {
+   "period": "2024-12-17",
+   "value": 1767.58,
+   "status": "final",
+   "published": "2024-12-17"
+  },
+  {
+   "period": "2024-12-18",
+   "value": 1766.41,
+   "status": "final",
+   "published": "2024-12-18"
+  },
+  {
+   "period": "2024-12-19",
+   "value": 1765.09,
+   "status": "final",
+   "published": "2024-12-19"
+  },
+  {
+   "period": "2024-12-20",
+   "value": 1764.58,
+   "status": "final",
+   "published": "2024-12-20"
+  },
+  {
+   "period": "2024-12-23",
+   "value": 1766.37,
+   "status": "final",
+   "published": "2024-12-23"
+  },
+  {
+   "period": "2024-12-24",
+   "value": 1767.66,
+   "status": "final",
+   "published": "2024-12-24"
+  },
+  {
+   "period": "2024-12-25",
+   "value": 1768.88,
+   "status": "final",
+   "published": "2024-12-25"
+  },
+  {
+   "period": "2024-12-26",
+   "value": 1771.26,
+   "status": "final",
+   "published": "2024-12-26"
+  },
+  {
+   "period": "2024-12-27",
+   "value": 1770.12,
+   "status": "final",
+   "published": "2024-12-27"
+  },
+  {
+   "period": "2025-01-03",
+   "value": 1767.94,
+   "status": "final",
+   "published": "2025-01-03"
+  },
+  {
+   "period": "2025-01-04",
+   "value": 1764.78,
+   "status": "final",
+   "published": "2025-01-04"
+  },
+  {
+   "period": "2025-01-06",
+   "value": 1767.89,
+   "status": "final",
+   "published": "2025-01-06"
+  },
+  {
+   "period": "2025-01-07",
+   "value": 1764.43,
+   "status": "final",
+   "published": "2025-01-07"
+  },
+  {
+   "period": "2025-01-08",
+   "value": 1767.44,
+   "status": "final",
+   "published": "2025-01-08"
+  },
+  {
+   "period": "2025-01-09",
+   "value": 1768.17,
+   "status": "final",
+   "published": "2025-01-09"
+  },
+  {
+   "period": "2025-01-10",
+   "value": 1764.88,
+   "status": "final",
+   "published": "2025-01-10"
+  },
+  {
+   "period": "2025-01-13",
+   "value": 1767.02,
+   "status": "final",
+   "published": "2025-01-13"
+  },
+  {
+   "period": "2025-01-14",
+   "value": 1769.22,
+   "status": "final",
+   "published": "2025-01-14"
+  },
+  {
+   "period": "2025-01-15",
+   "value": 1769.29,
+   "status": "final",
+   "published": "2025-01-15"
+  },
+  {
+   "period": "2025-01-16",
+   "value": 1767.89,
+   "status": "final",
+   "published": "2025-01-16"
+  },
+  {
+   "period": "2025-01-17",
+   "value": 1767.02,
+   "status": "final",
+   "published": "2025-01-17"
+  },
+  {
+   "period": "2025-01-20",
+   "value": 1769.27,
+   "status": "final",
+   "published": "2025-01-20"
+  },
+  {
+   "period": "2025-01-21",
+   "value": 1773.52,
+   "status": "final",
+   "published": "2025-01-21"
+  },
+  {
+   "period": "2025-01-22",
+   "value": 1782.84,
+   "status": "final",
+   "published": "2025-01-22"
+  },
+  {
+   "period": "2025-01-23",
+   "value": 1785.98,
+   "status": "final",
+   "published": "2025-01-23"
+  },
+  {
+   "period": "2025-01-24",
+   "value": 1781.13,
+   "status": "final",
+   "published": "2025-01-24"
+  },
+  {
+   "period": "2025-01-27",
+   "value": 1790.84,
+   "status": "final",
+   "published": "2025-01-27"
+  },
+  {
+   "period": "2025-01-28",
+   "value": 1785.25,
+   "status": "final",
+   "published": "2025-01-28"
+  },
+  {
+   "period": "2025-01-29",
+   "value": 1789.31,
+   "status": "final",
+   "published": "2025-01-29"
+  },
+  {
+   "period": "2025-01-30",
+   "value": 1788.39,
+   "status": "final",
+   "published": "2025-01-30"
+  },
+  {
+   "period": "2025-01-31",
+   "value": 1786.83,
+   "status": "final",
+   "published": "2025-01-31"
+  },
+  {
+   "period": "2025-02-03",
+   "value": 1789.32,
+   "status": "final",
+   "published": "2025-02-03"
+  },
+  {
+   "period": "2025-02-04",
+   "value": 1790.69,
+   "status": "final",
+   "published": "2025-02-04"
+  },
+  {
+   "period": "2025-02-05",
+   "value": 1792.61,
+   "status": "final",
+   "published": "2025-02-05"
+  },
+  {
+   "period": "2025-02-06",
+   "value": 1785.81,
+   "status": "final",
+   "published": "2025-02-06"
+  },
+  {
+   "period": "2025-02-07",
+   "value": 1778.64,
+   "status": "final",
+   "published": "2025-02-07"
+  },
+  {
+   "period": "2025-02-10",
+   "value": 1778.17,
+   "status": "final",
+   "published": "2025-02-10"
+  },
+  {
+   "period": "2025-02-11",
+   "value": 1775.44,
+   "status": "final",
+   "published": "2025-02-11"
+  },
+  {
+   "period": "2025-02-12",
+   "value": 1776.38,
+   "status": "final",
+   "published": "2025-02-12"
+  },
+  {
+   "period": "2025-02-13",
+   "value": 1777.13,
+   "status": "final",
+   "published": "2025-02-13"
+  },
+  {
+   "period": "2025-02-14",
+   "value": 1782.85,
+   "status": "final",
+   "published": "2025-02-14"
+  },
+  {
+   "period": "2025-02-17",
+   "value": 1788.93,
+   "status": "final",
+   "published": "2025-02-17"
+  },
+  {
+   "period": "2025-02-18",
+   "value": 1787.76,
+   "status": "final",
+   "published": "2025-02-18"
+  },
+  {
+   "period": "2025-02-19",
+   "value": 1781.64,
+   "status": "final",
+   "published": "2025-02-19"
+  },
+  {
+   "period": "2025-02-20",
+   "value": 1777.41,
+   "status": "final",
+   "published": "2025-02-20"
+  },
+  {
+   "period": "2025-02-21",
+   "value": 1780.1,
+   "status": "final",
+   "published": "2025-02-21"
+  },
+  {
+   "period": "2025-02-24",
+   "value": 1779.85,
+   "status": "final",
+   "published": "2025-02-24"
+  },
+  {
+   "period": "2025-02-25",
+   "value": 1779.99,
+   "status": "final",
+   "published": "2025-02-25"
+  },
+  {
+   "period": "2025-02-26",
+   "value": 1773.45,
+   "status": "final",
+   "published": "2025-02-26"
+  },
+  {
+   "period": "2025-02-27",
+   "value": 1774.61,
+   "status": "final",
+   "published": "2025-02-27"
+  },
+  {
+   "period": "2025-02-28",
+   "value": 1771.74,
+   "status": "final",
+   "published": "2025-02-28"
+  },
+  {
+   "period": "2025-03-03",
+   "value": 1770.44,
+   "status": "final",
+   "published": "2025-03-03"
+  },
+  {
+   "period": "2025-03-04",
+   "value": 1769.41,
+   "status": "final",
+   "published": "2025-03-04"
+  },
+  {
+   "period": "2025-03-05",
+   "value": 1774.85,
+   "status": "final",
+   "published": "2025-03-05"
+  },
+  {
+   "period": "2025-03-06",
+   "value": 1777.45,
+   "status": "final",
+   "published": "2025-03-06"
+  },
+  {
+   "period": "2025-03-07",
+   "value": 1782.95,
+   "status": "final",
+   "published": "2025-03-07"
+  },
+  {
+   "period": "2025-03-11",
+   "value": 1789.98,
+   "status": "final",
+   "published": "2025-03-11"
+  },
+  {
+   "period": "2025-03-12",
+   "value": 1788.03,
+   "status": "final",
+   "published": "2025-03-12"
+  },
+  {
+   "period": "2025-03-13",
+   "value": 1783.57,
+   "status": "final",
+   "published": "2025-03-13"
+  },
+  {
+   "period": "2025-03-14",
+   "value": 1786.05,
+   "status": "final",
+   "published": "2025-03-14"
+  },
+  {
+   "period": "2025-03-17",
+   "value": 1790.55,
+   "status": "final",
+   "published": "2025-03-17"
+  },
+  {
+   "period": "2025-03-18",
+   "value": 1789.1,
+   "status": "final",
+   "published": "2025-03-18"
+  },
+  {
+   "period": "2025-03-19",
+   "value": 1790.65,
+   "status": "final",
+   "published": "2025-03-19"
+  },
+  {
+   "period": "2025-03-20",
+   "value": 1786.47,
+   "status": "final",
+   "published": "2025-03-20"
+  },
+  {
+   "period": "2025-03-24",
+   "value": 1786.56,
+   "status": "final",
+   "published": "2025-03-24"
+  },
+  {
+   "period": "2025-03-25",
+   "value": 1784.45,
+   "status": "final",
+   "published": "2025-03-25"
+  },
+  {
+   "period": "2025-03-26",
+   "value": 1780.32,
+   "status": "final",
+   "published": "2025-03-26"
+  },
+  {
+   "period": "2025-03-27",
+   "value": 1777,
+   "status": "final",
+   "published": "2025-03-27"
+  },
+  {
+   "period": "2025-03-28",
+   "value": 1777.33,
+   "status": "final",
+   "published": "2025-03-28"
+  },
+  {
+   "period": "2025-04-01",
+   "value": 1781.29,
+   "status": "final",
+   "published": "2025-04-01"
+  },
+  {
+   "period": "2025-04-02",
+   "value": 1778,
+   "status": "final",
+   "published": "2025-04-02"
+  },
+  {
+   "period": "2025-04-03",
+   "value": 1776.58,
+   "status": "final",
+   "published": "2025-04-03"
+  },
+  {
+   "period": "2025-04-04",
+   "value": 1770.29,
+   "status": "final",
+   "published": "2025-04-04"
+  },
+  {
+   "period": "2025-04-07",
+   "value": 1777.95,
+   "status": "final",
+   "published": "2025-04-07"
+  },
+  {
+   "period": "2025-04-08",
+   "value": 1773.3,
+   "status": "final",
+   "published": "2025-04-08"
+  },
+  {
+   "period": "2025-04-09",
+   "value": 1766.1,
+   "status": "final",
+   "published": "2025-04-09"
+  },
+  {
+   "period": "2025-04-10",
+   "value": 1765.15,
+   "status": "final",
+   "published": "2025-04-10"
+  },
+  {
+   "period": "2025-04-11",
+   "value": 1766.98,
+   "status": "final",
+   "published": "2025-04-11"
+  },
+  {
+   "period": "2025-04-14",
+   "value": 1777.15,
+   "status": "final",
+   "published": "2025-04-14"
+  },
+  {
+   "period": "2025-04-15",
+   "value": 1774.34,
+   "status": "final",
+   "published": "2025-04-15"
+  },
+  {
+   "period": "2025-04-16",
+   "value": 1774.15,
+   "status": "final",
+   "published": "2025-04-16"
+  },
+  {
+   "period": "2025-04-17",
+   "value": 1778.47,
+   "status": "final",
+   "published": "2025-04-17"
+  },
+  {
+   "period": "2025-04-18",
+   "value": 1776.63,
+   "status": "final",
+   "published": "2025-04-18"
+  },
+  {
+   "period": "2025-04-21",
+   "value": 1771.43,
+   "status": "final",
+   "published": "2025-04-21"
+  },
+  {
+   "period": "2025-04-22",
+   "value": 1771.57,
+   "status": "final",
+   "published": "2025-04-22"
+  },
+  {
+   "period": "2025-04-23",
+   "value": 1761.1,
+   "status": "final",
+   "published": "2025-04-23"
+  },
+  {
+   "period": "2025-04-24",
+   "value": 1768.48,
+   "status": "final",
+   "published": "2025-04-24"
+  },
+  {
+   "period": "2025-04-25",
+   "value": 1772.76,
+   "status": "final",
+   "published": "2025-04-25"
+  },
+  {
+   "period": "2025-04-28",
+   "value": 1778,
+   "status": "final",
+   "published": "2025-04-28"
+  },
+  {
+   "period": "2025-04-29",
+   "value": 1774.27,
+   "status": "final",
+   "published": "2025-04-29"
+  },
+  {
+   "period": "2025-04-30",
+   "value": 1778.59,
+   "status": "final",
+   "published": "2025-04-30"
+  },
+  {
+   "period": "2025-05-01",
+   "value": 1778.66,
+   "status": "final",
+   "published": "2025-05-01"
+  },
+  {
+   "period": "2025-05-02",
+   "value": 1774.07,
+   "status": "final",
+   "published": "2025-05-02"
+  },
+  {
+   "period": "2025-05-05",
+   "value": 1776.15,
+   "status": "final",
+   "published": "2025-05-05"
+  },
+  {
+   "period": "2025-05-06",
+   "value": 1779.3,
+   "status": "final",
+   "published": "2025-05-06"
+  },
+  {
+   "period": "2025-05-07",
+   "value": 1790.53,
+   "status": "final",
+   "published": "2025-05-07"
+  },
+  {
+   "period": "2025-05-08",
+   "value": 1786.4,
+   "status": "final",
+   "published": "2025-05-08"
+  },
+  {
+   "period": "2025-05-12",
+   "value": 1779.52,
+   "status": "final",
+   "published": "2025-05-12"
+  },
+  {
+   "period": "2025-05-13",
+   "value": 1787.47,
+   "status": "final",
+   "published": "2025-05-13"
+  },
+  {
+   "period": "2025-05-14",
+   "value": 1796.54,
+   "status": "final",
+   "published": "2025-05-14"
+  },
+  {
+   "period": "2025-05-15",
+   "value": 1802.35,
+   "status": "final",
+   "published": "2025-05-15"
+  },
+  {
+   "period": "2025-05-16",
+   "value": 1798.22,
+   "status": "final",
+   "published": "2025-05-16"
+  },
+  {
+   "period": "2025-05-19",
+   "value": 1792.62,
+   "status": "final",
+   "published": "2025-05-19"
+  },
+  {
+   "period": "2025-05-20",
+   "value": 1782.81,
+   "status": "final",
+   "published": "2025-05-20"
+  },
+  {
+   "period": "2025-05-21",
+   "value": 1785.85,
+   "status": "final",
+   "published": "2025-05-21"
+  },
+  {
+   "period": "2025-05-22",
+   "value": 1795.54,
+   "status": "final",
+   "published": "2025-05-22"
+  },
+  {
+   "period": "2025-05-23",
+   "value": 1790.7,
+   "status": "final",
+   "published": "2025-05-23"
+  },
+  {
+   "period": "2025-05-26",
+   "value": 1798.52,
+   "status": "final",
+   "published": "2025-05-26"
+  },
+  {
+   "period": "2025-05-27",
+   "value": 1800.46,
+   "status": "final",
+   "published": "2025-05-27"
+  },
+  {
+   "period": "2025-05-28",
+   "value": 1791.07,
+   "status": "final",
+   "published": "2025-05-28"
+  },
+  {
+   "period": "2025-05-29",
+   "value": 1784.68,
+   "status": "final",
+   "published": "2025-05-29"
+  },
+  {
+   "period": "2025-05-30",
+   "value": 1776.03,
+   "status": "final",
+   "published": "2025-05-30"
+  },
+  {
+   "period": "2025-06-02",
+   "value": 1777.56,
+   "status": "final",
+   "published": "2025-06-02"
+  },
+  {
+   "period": "2025-06-03",
+   "value": 1782.63,
+   "status": "final",
+   "published": "2025-06-03"
+  },
+  {
+   "period": "2025-06-04",
+   "value": 1788.75,
+   "status": "final",
+   "published": "2025-06-04"
+  },
+  {
+   "period": "2025-06-05",
+   "value": 1785.07,
+   "status": "final",
+   "published": "2025-06-05"
+  },
+  {
+   "period": "2025-06-09",
+   "value": 1779.55,
+   "status": "final",
+   "published": "2025-06-09"
+  },
+  {
+   "period": "2025-06-10",
+   "value": 1769.74,
+   "status": "final",
+   "published": "2025-06-10"
+  },
+  {
+   "period": "2025-06-11",
+   "value": 1763.83,
+   "status": "final",
+   "published": "2025-06-11"
+  },
+  {
+   "period": "2025-06-12",
+   "value": 1760.13,
+   "status": "final",
+   "published": "2025-06-12"
+  },
+  {
+   "period": "2025-06-13",
+   "value": 1770.35,
+   "status": "final",
+   "published": "2025-06-13"
+  },
+  {
+   "period": "2025-06-16",
+   "value": 1776.69,
+   "status": "final",
+   "published": "2025-06-16"
+  },
+  {
+   "period": "2025-06-17",
+   "value": 1770.96,
+   "status": "final",
+   "published": "2025-06-17"
+  },
+  {
+   "period": "2025-06-18",
+   "value": 1763.55,
+   "status": "final",
+   "published": "2025-06-18"
+  },
+  {
+   "period": "2025-06-19",
+   "value": 1755.76,
+   "status": "final",
+   "published": "2025-06-19"
+  },
+  {
+   "period": "2025-06-20",
+   "value": 1747.5,
+   "status": "final",
+   "published": "2025-06-20"
+  },
+  {
+   "period": "2025-06-23",
+   "value": 1740.25,
+   "status": "final",
+   "published": "2025-06-23"
+  },
+  {
+   "period": "2025-06-24",
+   "value": 1726.72,
+   "status": "final",
+   "published": "2025-06-24"
+  },
+  {
+   "period": "2025-06-25",
+   "value": 1736.69,
+   "status": "final",
+   "published": "2025-06-25"
+  },
+  {
+   "period": "2025-06-26",
+   "value": 1747.13,
+   "status": "final",
+   "published": "2025-06-26"
+  },
+  {
+   "period": "2025-06-27",
+   "value": 1755.43,
+   "status": "final",
+   "published": "2025-06-27"
+  },
+  {
+   "period": "2025-06-30",
+   "value": 1765.02,
+   "status": "final",
+   "published": "2025-06-30"
+  },
+  {
+   "period": "2025-07-01",
+   "value": 1772,
+   "status": "final",
+   "published": "2025-07-01"
+  },
+  {
+   "period": "2025-07-02",
+   "value": 1769.91,
+   "status": "final",
+   "published": "2025-07-02"
+  },
+  {
+   "period": "2025-07-03",
+   "value": 1756.44,
+   "status": "final",
+   "published": "2025-07-03"
+  },
+  {
+   "period": "2025-07-04",
+   "value": 1753.68,
+   "status": "final",
+   "published": "2025-07-04"
+  },
+  {
+   "period": "2025-07-07",
+   "value": 1759.88,
+   "status": "final",
+   "published": "2025-07-07"
+  },
+  {
+   "period": "2025-07-08",
+   "value": 1767.21,
+   "status": "final",
+   "published": "2025-07-08"
+  },
+  {
+   "period": "2025-07-09",
+   "value": 1771.94,
+   "status": "final",
+   "published": "2025-07-09"
+  },
+  {
+   "period": "2025-07-10",
+   "value": 1762.25,
+   "status": "final",
+   "published": "2025-07-10"
+  },
+  {
+   "period": "2025-07-11",
+   "value": 1760.91,
+   "status": "final",
+   "published": "2025-07-11"
+  },
+  {
+   "period": "2025-07-14",
+   "value": 1759.55,
+   "status": "final",
+   "published": "2025-07-14"
+  },
+  {
+   "period": "2025-07-15",
+   "value": 1771.84,
+   "status": "final",
+   "published": "2025-07-15"
+  },
+  {
+   "period": "2025-07-16",
+   "value": 1781.42,
+   "status": "final",
+   "published": "2025-07-16"
+  },
+  {
+   "period": "2025-07-17",
+   "value": 1777.15,
+   "status": "final",
+   "published": "2025-07-17"
+  },
+  {
+   "period": "2025-07-18",
+   "value": 1763.15,
+   "status": "final",
+   "published": "2025-07-18"
+  },
+  {
+   "period": "2025-07-21",
+   "value": 1752.28,
+   "status": "final",
+   "published": "2025-07-21"
+  },
+  {
+   "period": "2025-07-22",
+   "value": 1756.22,
+   "status": "final",
+   "published": "2025-07-22"
+  },
+  {
+   "period": "2025-07-23",
+   "value": 1770.47,
+   "status": "final",
+   "published": "2025-07-23"
+  },
+  {
+   "period": "2025-07-24",
+   "value": 1781.95,
+   "status": "final",
+   "published": "2025-07-24"
+  },
+  {
+   "period": "2025-07-25",
+   "value": 1767.86,
+   "status": "final",
+   "published": "2025-07-25"
+  },
+  {
+   "period": "2025-07-28",
+   "value": 1755.39,
+   "status": "final",
+   "published": "2025-07-28"
+  },
+  {
+   "period": "2025-07-29",
+   "value": 1744.47,
+   "status": "final",
+   "published": "2025-07-29"
+  },
+  {
+   "period": "2025-07-30",
+   "value": 1741.94,
+   "status": "final",
+   "published": "2025-07-30"
+  },
+  {
+   "period": "2025-07-31",
+   "value": 1753.55,
+   "status": "final",
+   "published": "2025-07-31"
+  },
+  {
+   "period": "2025-08-01",
+   "value": 1763.96,
+   "status": "final",
+   "published": "2025-08-01"
+  },
+  {
+   "period": "2025-08-04",
+   "value": 1764.22,
+   "status": "final",
+   "published": "2025-08-04"
+  },
+  {
+   "period": "2025-08-05",
+   "value": 1759.09,
+   "status": "final",
+   "published": "2025-08-05"
+  },
+  {
+   "period": "2025-08-06",
+   "value": 1742.79,
+   "status": "final",
+   "published": "2025-08-06"
+  },
+  {
+   "period": "2025-08-07",
+   "value": 1739.33,
+   "status": "final",
+   "published": "2025-08-07"
+  },
+  {
+   "period": "2025-08-08",
+   "value": 1754.57,
+   "status": "final",
+   "published": "2025-08-08"
+  },
+  {
+   "period": "2025-08-11",
+   "value": 1764.01,
+   "status": "final",
+   "published": "2025-08-11"
+  },
+  {
+   "period": "2025-08-12",
+   "value": 1752.51,
+   "status": "final",
+   "published": "2025-08-12"
+  },
+  {
+   "period": "2025-08-13",
+   "value": 1739.87,
+   "status": "final",
+   "published": "2025-08-13"
+  },
+  {
+   "period": "2025-08-14",
+   "value": 1742.04,
+   "status": "final",
+   "published": "2025-08-14"
+  },
+  {
+   "period": "2025-08-15",
+   "value": 1754.24,
+   "status": "final",
+   "published": "2025-08-15"
+  },
+  {
+   "period": "2025-08-18",
+   "value": 1747.84,
+   "status": "final",
+   "published": "2025-08-18"
+  },
+  {
+   "period": "2025-08-19",
+   "value": 1740.99,
+   "status": "final",
+   "published": "2025-08-19"
+  },
+  {
+   "period": "2025-08-20",
+   "value": 1744.3,
+   "status": "final",
+   "published": "2025-08-20"
+  },
+  {
+   "period": "2025-08-21",
+   "value": 1736.95,
+   "status": "final",
+   "published": "2025-08-21"
+  },
+  {
+   "period": "2025-08-22",
+   "value": 1729.42,
+   "status": "final",
+   "published": "2025-08-22"
+  },
+  {
+   "period": "2025-08-25",
+   "value": 1721.14,
+   "status": "final",
+   "published": "2025-08-25"
+  },
+  {
+   "period": "2025-08-26",
+   "value": 1719.55,
+   "status": "final",
+   "published": "2025-08-26"
+  },
+  {
+   "period": "2025-08-27",
+   "value": 1725.46,
+   "status": "final",
+   "published": "2025-08-27"
+  },
+  {
+   "period": "2025-08-28",
+   "value": 1733.22,
+   "status": "final",
+   "published": "2025-08-28"
+  },
+  {
+   "period": "2025-08-29",
+   "value": 1750.34,
+   "status": "final",
+   "published": "2025-08-29"
+  },
+  {
+   "period": "2025-09-02",
+   "value": 1746.74,
+   "status": "final",
+   "published": "2025-09-02"
+  },
+  {
+   "period": "2025-09-03",
+   "value": 1738.27,
+   "status": "final",
+   "published": "2025-09-03"
+  },
+  {
+   "period": "2025-09-04",
+   "value": 1731.92,
+   "status": "final",
+   "published": "2025-09-04"
+  },
+  {
+   "period": "2025-09-05",
+   "value": 1741.82,
+   "status": "final",
+   "published": "2025-09-05"
+  },
+  {
+   "period": "2025-09-08",
+   "value": 1754.1,
+   "status": "final",
+   "published": "2025-09-08"
+  },
+  {
+   "period": "2025-09-09",
+   "value": 1744.66,
+   "status": "final",
+   "published": "2025-09-09"
+  },
+  {
+   "period": "2025-09-10",
+   "value": 1734.91,
+   "status": "final",
+   "published": "2025-09-10"
+  },
+  {
+   "period": "2025-09-11",
+   "value": 1735.76,
+   "status": "final",
+   "published": "2025-09-11"
+  },
+  {
+   "period": "2025-09-12",
+   "value": 1747.09,
+   "status": "final",
+   "published": "2025-09-12"
+  },
+  {
+   "period": "2025-09-15",
+   "value": 1744.53,
+   "status": "final",
+   "published": "2025-09-15"
+  },
+  {
+   "period": "2025-09-16",
+   "value": 1733.28,
+   "status": "final",
+   "published": "2025-09-16"
+  },
+  {
+   "period": "2025-09-17",
+   "value": 1726.87,
+   "status": "final",
+   "published": "2025-09-17"
+  },
+  {
+   "period": "2025-09-18",
+   "value": 1724.93,
+   "status": "final",
+   "published": "2025-09-18"
+  },
+  {
+   "period": "2025-09-19",
+   "value": 1733.05,
+   "status": "final",
+   "published": "2025-09-19"
+  },
+  {
+   "period": "2025-09-22",
+   "value": 1736.17,
+   "status": "final",
+   "published": "2025-09-22"
+  },
+  {
+   "period": "2025-09-23",
+   "value": 1722.98,
+   "status": "final",
+   "published": "2025-09-23"
+  },
+  {
+   "period": "2025-09-24",
+   "value": 1711.99,
+   "status": "final",
+   "published": "2025-09-24"
+  },
+  {
+   "period": "2025-09-25",
+   "value": 1715.75,
+   "status": "final",
+   "published": "2025-09-25"
+  },
+  {
+   "period": "2025-09-26",
+   "value": 1712.79,
+   "status": "final",
+   "published": "2025-09-26"
+  },
+  {
+   "period": "2025-09-29",
+   "value": 1701.55,
+   "status": "final",
+   "published": "2025-09-29"
+  },
+  {
+   "period": "2025-09-30",
+   "value": 1695.03,
+   "status": "final",
+   "published": "2025-09-30"
+  },
+  {
+   "period": "2025-10-02",
+   "value": 1697.3,
+   "status": "final",
+   "published": "2025-10-02"
+  },
+  {
+   "period": "2025-10-03",
+   "value": 1699.49,
+   "status": "final",
+   "published": "2025-10-03"
+  },
+  {
+   "period": "2025-10-06",
+   "value": 1693.98,
+   "status": "final",
+   "published": "2025-10-06"
+  },
+  {
+   "period": "2025-10-07",
+   "value": 1688.7,
+   "status": "final",
+   "published": "2025-10-07"
+  },
+  {
+   "period": "2025-10-08",
+   "value": 1690.92,
+   "status": "final",
+   "published": "2025-10-08"
+  },
+  {
+   "period": "2025-10-09",
+   "value": 1695.61,
+   "status": "final",
+   "published": "2025-10-09"
+  },
+  {
+   "period": "2025-10-10",
+   "value": 1701.98,
+   "status": "final",
+   "published": "2025-10-10"
+  },
+  {
+   "period": "2025-10-13",
+   "value": 1704.11,
+   "status": "final",
+   "published": "2025-10-13"
+  },
+  {
+   "period": "2025-10-14",
+   "value": 1703.55,
+   "status": "final",
+   "published": "2025-10-14"
+  },
+  {
+   "period": "2025-10-15",
+   "value": 1706.43,
+   "status": "final",
+   "published": "2025-10-15"
+  },
+  {
+   "period": "2025-10-16",
+   "value": 1716.62,
+   "status": "final",
+   "published": "2025-10-16"
+  },
+  {
+   "period": "2025-10-17",
+   "value": 1706.59,
+   "status": "final",
+   "published": "2025-10-17"
+  },
+  {
+   "period": "2025-10-20",
+   "value": 1699.09,
+   "status": "final",
+   "published": "2025-10-20"
+  },
+  {
+   "period": "2025-10-21",
+   "value": 1693.15,
+   "status": "final",
+   "published": "2025-10-21"
+  },
+  {
+   "period": "2025-10-22",
+   "value": 1687.27,
+   "status": "final",
+   "published": "2025-10-22"
+  },
+  {
+   "period": "2025-10-23",
+   "value": 1698.47,
+   "status": "final",
+   "published": "2025-10-23"
+  },
+  {
+   "period": "2025-10-24",
+   "value": 1702.86,
+   "status": "final",
+   "published": "2025-10-24"
+  },
+  {
+   "period": "2025-10-27",
+   "value": 1701.23,
+   "status": "final",
+   "published": "2025-10-27"
+  },
+  {
+   "period": "2025-10-28",
+   "value": 1696.38,
+   "status": "final",
+   "published": "2025-10-28"
+  },
+  {
+   "period": "2025-10-29",
+   "value": 1690.87,
+   "status": "final",
+   "published": "2025-10-29"
+  },
+  {
+   "period": "2025-10-30",
+   "value": 1688.83,
+   "status": "final",
+   "published": "2025-10-30"
+  },
+  {
+   "period": "2025-10-31",
+   "value": 1691.14,
+   "status": "final",
+   "published": "2025-10-31"
+  },
+  {
+   "period": "2025-11-03",
+   "value": 1687.74,
+   "status": "final",
+   "published": "2025-11-03"
+  },
+  {
+   "period": "2025-11-04",
+   "value": 1681.23,
+   "status": "final",
+   "published": "2025-11-04"
+  },
+  {
+   "period": "2025-11-05",
+   "value": 1677.47,
+   "status": "final",
+   "published": "2025-11-05"
+  },
+  {
+   "period": "2025-11-06",
+   "value": 1679.58,
+   "status": "final",
+   "published": "2025-11-06"
+  },
+  {
+   "period": "2025-11-07",
+   "value": 1688.21,
+   "status": "final",
+   "published": "2025-11-07"
+  },
+  {
+   "period": "2025-11-10",
+   "value": 1693.17,
+   "status": "final",
+   "published": "2025-11-10"
+  },
+  {
+   "period": "2025-11-11",
+   "value": 1687.63,
+   "status": "final",
+   "published": "2025-11-11"
+  },
+  {
+   "period": "2025-11-12",
+   "value": 1683.94,
+   "status": "final",
+   "published": "2025-11-12"
+  },
+  {
+   "period": "2025-11-13",
+   "value": 1682.12,
+   "status": "final",
+   "published": "2025-11-13"
+  },
+  {
+   "period": "2025-11-14",
+   "value": 1688.8,
+   "status": "final",
+   "published": "2025-11-14"
+  },
+  {
+   "period": "2025-11-17",
+   "value": 1696.1,
+   "status": "final",
+   "published": "2025-11-17"
+  },
+  {
+   "period": "2025-11-18",
+   "value": 1689.68,
+   "status": "final",
+   "published": "2025-11-18"
+  },
+  {
+   "period": "2025-11-19",
+   "value": 1679.16,
+   "status": "final",
+   "published": "2025-11-19"
+  },
+  {
+   "period": "2025-11-20",
+   "value": 1675.14,
+   "status": "final",
+   "published": "2025-11-20"
+  },
+  {
+   "period": "2025-11-21",
+   "value": 1674.58,
+   "status": "final",
+   "published": "2025-11-21"
+  },
+  {
+   "period": "2025-11-24",
+   "value": 1683.69,
+   "status": "final",
+   "published": "2025-11-24"
+  },
+  {
+   "period": "2025-11-25",
+   "value": 1686.74,
+   "status": "final",
+   "published": "2025-11-25"
+  },
+  {
+   "period": "2025-11-26",
+   "value": 1684.34,
+   "status": "final",
+   "published": "2025-11-26"
+  },
+  {
+   "period": "2025-11-27",
+   "value": 1678.38,
+   "status": "final",
+   "published": "2025-11-27"
+  },
+  {
+   "period": "2025-11-28",
+   "value": 1680.4,
+   "status": "final",
+   "published": "2025-11-28"
+  },
+  {
+   "period": "2025-12-01",
+   "value": 1687.72,
+   "status": "final",
+   "published": "2025-12-01"
+  },
+  {
+   "period": "2025-12-02",
+   "value": 1682.09,
+   "status": "final",
+   "published": "2025-12-02"
+  },
+  {
+   "period": "2025-12-03",
+   "value": 1680.52,
+   "status": "final",
+   "published": "2025-12-03"
+  },
+  {
+   "period": "2025-12-04",
+   "value": 1686.23,
+   "status": "final",
+   "published": "2025-12-04"
+  },
+  {
+   "period": "2025-12-05",
+   "value": 1691.7,
+   "status": "final",
+   "published": "2025-12-05"
+  },
+  {
+   "period": "2025-12-09",
+   "value": 1696.08,
+   "status": "final",
+   "published": "2025-12-09"
+  },
+  {
+   "period": "2025-12-10",
+   "value": 1699.18,
+   "status": "final",
+   "published": "2025-12-10"
+  },
+  {
+   "period": "2025-12-11",
+   "value": 1701.74,
+   "status": "final",
+   "published": "2025-12-11"
+  },
+  {
+   "period": "2025-12-12",
+   "value": 1706.9,
+   "status": "final",
+   "published": "2025-12-12"
+  },
+  {
+   "period": "2025-12-15",
+   "value": 1714.63,
+   "status": "final",
+   "published": "2025-12-15"
+  },
+  {
+   "period": "2025-12-16",
+   "value": 1721.25,
+   "status": "final",
+   "published": "2025-12-16"
+  },
+  {
+   "period": "2025-12-17",
+   "value": 1719.12,
+   "status": "final",
+   "published": "2025-12-17"
+  },
+  {
+   "period": "2025-12-18",
+   "value": 1711.94,
+   "status": "final",
+   "published": "2025-12-18"
+  },
+  {
+   "period": "2025-12-19",
+   "value": 1707.3,
+   "status": "final",
+   "published": "2025-12-19"
+  },
+  {
+   "period": "2025-12-22",
+   "value": 1703.8,
+   "status": "final",
+   "published": "2025-12-22"
+  },
+  {
+   "period": "2025-12-23",
+   "value": 1706.75,
+   "status": "final",
+   "published": "2025-12-23"
+  },
+  {
+   "period": "2025-12-24",
+   "value": 1714.88,
+   "status": "final",
+   "published": "2025-12-24"
+  },
+  {
+   "period": "2025-12-25",
+   "value": 1720.48,
+   "status": "final",
+   "published": "2025-12-25"
+  },
+  {
+   "period": "2025-12-26",
+   "value": 1723.99,
+   "status": "final",
+   "published": "2025-12-26"
+  },
+  {
+   "period": "2025-12-29",
+   "value": 1720.73,
+   "status": "final",
+   "published": "2025-12-29"
+  },
+  {
+   "period": "2025-12-30",
+   "value": 1716.24,
+   "status": "final",
+   "published": "2025-12-30"
+  },
+  {
+   "period": "2026-01-05",
+   "value": 1717.79,
+   "status": "final",
+   "published": "2026-01-05"
+  },
+  {
+   "period": "2026-01-06",
+   "value": 1710.84,
+   "status": "final",
+   "published": "2026-01-06"
+  },
+  {
+   "period": "2026-01-07",
+   "value": 1713.67,
+   "status": "final",
+   "published": "2026-01-07"
+  },
+  {
+   "period": "2026-01-08",
+   "value": 1720.64,
+   "status": "final",
+   "published": "2026-01-08"
+  },
+  {
+   "period": "2026-01-09",
+   "value": 1733.77,
+   "status": "final",
+   "published": "2026-01-09"
+  },
+  {
+   "period": "2026-01-12",
+   "value": 1737.27,
+   "status": "final",
+   "published": "2026-01-12"
+  },
+  {
+   "period": "2026-01-13",
+   "value": 1735.1,
+   "status": "final",
+   "published": "2026-01-13"
+  },
+  {
+   "period": "2026-01-14",
+   "value": 1727.12,
+   "status": "final",
+   "published": "2026-01-14"
+  },
+  {
+   "period": "2026-01-15",
+   "value": 1721.37,
+   "status": "final",
+   "published": "2026-01-15"
+  },
+  {
+   "period": "2026-01-16",
+   "value": 1718,
+   "status": "final",
+   "published": "2026-01-16"
+  },
+  {
+   "period": "2026-01-19",
+   "value": 1716.5,
+   "status": "final",
+   "published": "2026-01-19"
+  },
+  {
+   "period": "2026-01-20",
+   "value": 1730.7,
+   "status": "final",
+   "published": "2026-01-20"
+  },
+  {
+   "period": "2026-01-21",
+   "value": 1734.84,
+   "status": "final",
+   "published": "2026-01-21"
+  },
+  {
+   "period": "2026-01-22",
+   "value": 1740.7,
+   "status": "final",
+   "published": "2026-01-22"
+  },
+  {
+   "period": "2026-01-23",
+   "value": 1742.26,
+   "status": "final",
+   "published": "2026-01-23"
+  },
+  {
+   "period": "2026-01-26",
+   "value": 1735.57,
+   "status": "final",
+   "published": "2026-01-26"
+  },
+  {
+   "period": "2026-01-27",
+   "value": 1739.69,
+   "status": "final",
+   "published": "2026-01-27"
+  },
+  {
+   "period": "2026-01-28",
+   "value": 1743.73,
+   "status": "final",
+   "published": "2026-01-28"
+  },
+  {
+   "period": "2026-01-29",
+   "value": 1752.02,
+   "status": "final",
+   "published": "2026-01-29"
+  },
+  {
+   "period": "2026-01-30",
+   "value": 1756.5,
+   "status": "final",
+   "published": "2026-01-30"
+  },
+  {
+   "period": "2026-02-02",
+   "value": 1758.31,
+   "status": "final",
+   "published": "2026-02-02"
+  },
+  {
+   "period": "2026-02-03",
+   "value": 1761.29,
+   "status": "final",
+   "published": "2026-02-03"
+  },
+  {
+   "period": "2026-02-04",
+   "value": 1766.95,
+   "status": "final",
+   "published": "2026-02-04"
+  },
+  {
+   "period": "2026-02-05",
+   "value": 1766.84,
+   "status": "final",
+   "published": "2026-02-05"
+  },
+  {
+   "period": "2026-02-06",
+   "value": 1768.82,
+   "status": "final",
+   "published": "2026-02-06"
+  },
+  {
+   "period": "2026-02-09",
+   "value": 1773.07,
+   "status": "final",
+   "published": "2026-02-09"
+  },
+  {
+   "period": "2026-02-10",
+   "value": 1779.26,
+   "status": "final",
+   "published": "2026-02-10"
+  },
+  {
+   "period": "2026-02-11",
+   "value": 1781.22,
+   "status": "final",
+   "published": "2026-02-11"
+  },
+  {
+   "period": "2026-02-12",
+   "value": 1778.14,
+   "status": "final",
+   "published": "2026-02-12"
+  },
+  {
+   "period": "2026-02-13",
+   "value": 1778.73,
+   "status": "final",
+   "published": "2026-02-13"
+  },
+  {
+   "period": "2026-02-16",
+   "value": 1768.93,
+   "status": "final",
+   "published": "2026-02-16"
+  },
+  {
+   "period": "2026-02-17",
+   "value": 1764.63,
+   "status": "final",
+   "published": "2026-02-17"
+  },
+  {
+   "period": "2026-02-18",
+   "value": 1756.89,
+   "status": "final",
+   "published": "2026-02-18"
+  },
+  {
+   "period": "2026-02-19",
+   "value": 1756.12,
+   "status": "final",
+   "published": "2026-02-19"
+  },
+  {
+   "period": "2026-02-20",
+   "value": 1761.46,
+   "status": "final",
+   "published": "2026-02-20"
+  },
+  {
+   "period": "2026-02-23",
+   "value": 1767.74,
+   "status": "final",
+   "published": "2026-02-23"
+  },
+  {
+   "period": "2026-02-24",
+   "value": 1771.12,
+   "status": "final",
+   "published": "2026-02-24"
+  },
+  {
+   "period": "2026-02-25",
+   "value": 1771.54,
+   "status": "final",
+   "published": "2026-02-25"
+  },
+  {
+   "period": "2026-02-26",
+   "value": 1767.04,
+   "status": "final",
+   "published": "2026-02-26"
+  },
+  {
+   "period": "2026-02-27",
+   "value": 1774.02,
+   "status": "final",
+   "published": "2026-02-27"
+  },
+  {
+   "period": "2026-03-02",
+   "value": 1774.84,
+   "status": "final",
+   "published": "2026-03-02"
+  },
+  {
+   "period": "2026-03-03",
+   "value": 1771.22,
+   "status": "final",
+   "published": "2026-03-03"
+  },
+  {
+   "period": "2026-03-04",
+   "value": 1769.49,
+   "status": "final",
+   "published": "2026-03-04"
+  },
+  {
+   "period": "2026-03-05",
+   "value": 1762.79,
+   "status": "final",
+   "published": "2026-03-05"
+  },
+  {
+   "period": "2026-03-06",
+   "value": 1766.59,
+   "status": "final",
+   "published": "2026-03-06"
+  },
+  {
+   "period": "2026-03-10",
+   "value": 1765.65,
+   "status": "final",
+   "published": "2026-03-10"
+  },
+  {
+   "period": "2026-03-11",
+   "value": 1769.05,
+   "status": "final",
+   "published": "2026-03-11"
+  },
+  {
+   "period": "2026-03-12",
+   "value": 1765.92,
+   "status": "final",
+   "published": "2026-03-12"
+  },
+  {
+   "period": "2026-03-13",
+   "value": 1760.73,
+   "status": "final",
+   "published": "2026-03-13"
+  },
+  {
+   "period": "2026-03-16",
+   "value": 1751.98,
+   "status": "final",
+   "published": "2026-03-16"
+  },
+  {
+   "period": "2026-03-17",
+   "value": 1753.32,
+   "status": "final",
+   "published": "2026-03-17"
+  },
+  {
+   "period": "2026-03-18",
+   "value": 1761.17,
+   "status": "final",
+   "published": "2026-03-18"
+  },
+  {
+   "period": "2026-03-19",
+   "value": 1772.01,
+   "status": "final",
+   "published": "2026-03-19"
+  },
+  {
+   "period": "2026-03-24",
+   "value": 1766.84,
+   "status": "final",
+   "published": "2026-03-24"
+  },
+  {
+   "period": "2026-03-25",
+   "value": 1770.08,
+   "status": "final",
+   "published": "2026-03-25"
+  },
+  {
+   "period": "2026-03-26",
+   "value": 1763.92,
+   "status": "final",
+   "published": "2026-03-26"
+  },
+  {
+   "period": "2026-03-27",
+   "value": 1763.46,
+   "status": "final",
+   "published": "2026-03-27"
+  },
+  {
+   "period": "2026-03-30",
+   "value": 1765.39,
+   "status": "final",
+   "published": "2026-03-30"
+  },
+  {
+   "period": "2026-03-31",
+   "value": 1766.98,
+   "status": "final",
+   "published": "2026-03-31"
+  },
+  {
+   "period": "2026-04-01",
+   "value": 1765.33,
+   "status": "final",
+   "published": "2026-04-01"
+  },
+  {
+   "period": "2026-04-02",
+   "value": 1766.2,
+   "status": "final",
+   "published": "2026-04-02"
+  },
+  {
+   "period": "2026-04-03",
+   "value": 1762.2,
+   "status": "final",
+   "published": "2026-04-03"
+  },
+  {
+   "period": "2026-04-06",
+   "value": 1768.68,
+   "status": "final",
+   "published": "2026-04-06"
+  },
+  {
+   "period": "2026-04-07",
+   "value": 1769,
+   "status": "final",
+   "published": "2026-04-07"
+  },
+  {
+   "period": "2026-04-08",
+   "value": 1780.28,
+   "status": "final",
+   "published": "2026-04-08"
+  },
+  {
+   "period": "2026-04-09",
+   "value": 1790.37,
+   "status": "final",
+   "published": "2026-04-09"
+  },
+  {
+   "period": "2026-04-10",
+   "value": 1783.17,
+   "status": "final",
+   "published": "2026-04-10"
+  },
+  {
+   "period": "2026-04-13",
+   "value": 1780.46,
+   "status": "final",
+   "published": "2026-04-13"
+  },
+  {
+   "period": "2026-04-14",
+   "value": 1775.13,
+   "status": "final",
+   "published": "2026-04-14"
+  },
+  {
+   "period": "2026-04-15",
+   "value": 1781.18,
+   "status": "final",
+   "published": "2026-04-15"
+  },
+  {
+   "period": "2026-04-16",
+   "value": 1787.06,
+   "status": "final",
+   "published": "2026-04-16"
+  },
+  {
+   "period": "2026-04-17",
+   "value": 1783.63,
+   "status": "final",
+   "published": "2026-04-17"
+  },
+  {
+   "period": "2026-04-20",
+   "value": 1777.58,
+   "status": "final",
+   "published": "2026-04-20"
+  },
+  {
+   "period": "2026-04-21",
+   "value": 1774.4,
+   "status": "final",
+   "published": "2026-04-21"
+  },
+  {
+   "period": "2026-04-22",
+   "value": 1769.39,
+   "status": "final",
+   "published": "2026-04-22"
+  },
+  {
+   "period": "2026-04-23",
+   "value": 1764.91,
+   "status": "final",
+   "published": "2026-04-23"
+  },
+  {
+   "period": "2026-04-24",
+   "value": 1758.34,
+   "status": "final",
+   "published": "2026-04-24"
+  },
+  {
+   "period": "2026-04-27",
+   "value": 1758.33,
+   "status": "final",
+   "published": "2026-04-27"
+  },
+  {
+   "period": "2026-04-28",
+   "value": 1769.37,
+   "status": "final",
+   "published": "2026-04-28"
+  },
+  {
+   "period": "2026-04-29",
+   "value": 1759.48,
+   "status": "final",
+   "published": "2026-04-29"
+  },
+  {
+   "period": "2026-04-30",
+   "value": 1752.13,
+   "status": "final",
+   "published": "2026-04-30"
+  },
+  {
+   "period": "2026-05-01",
+   "value": 1748.13,
+   "status": "final",
+   "published": "2026-05-01"
+  },
+  {
+   "period": "2026-05-04",
+   "value": 1750.5,
+   "status": "final",
+   "published": "2026-05-04"
+  },
+  {
+   "period": "2026-05-05",
+   "value": 1755.93,
+   "status": "final",
+   "published": "2026-05-05"
+  },
+  {
+   "period": "2026-05-06",
+   "value": 1762.33,
+   "status": "final",
+   "published": "2026-05-06"
+  },
+  {
+   "period": "2026-05-07",
+   "value": 1772.61,
+   "status": "final",
+   "published": "2026-05-07"
+  },
+  {
+   "period": "2026-05-08",
+   "value": 1781.12,
+   "status": "final",
+   "published": "2026-05-08"
+  },
+  {
+   "period": "2026-05-12",
+   "value": 1785.16,
+   "status": "final",
+   "published": "2026-05-12"
+  },
+  {
+   "period": "2026-05-13",
+   "value": 1787.91,
+   "status": "final",
+   "published": "2026-05-13"
+  },
+  {
+   "period": "2026-05-14",
+   "value": 1777.96,
+   "status": "final",
+   "published": "2026-05-14"
+  },
+  {
+   "period": "2026-05-15",
+   "value": 1764.95,
+   "status": "final",
+   "published": "2026-05-15"
+  },
+  {
+   "period": "2026-05-18",
+   "value": 1759.92,
+   "status": "final",
+   "published": "2026-05-18"
+  },
+  {
+   "period": "2026-05-19",
+   "value": 1767.59,
+   "status": "final",
+   "published": "2026-05-19"
+  },
+  {
+   "period": "2026-05-20",
+   "value": 1771.12,
+   "status": "final",
+   "published": "2026-05-20"
+  },
+  {
+   "period": "2026-05-21",
+   "value": 1774.86,
+   "status": "final",
+   "published": "2026-05-21"
+  },
+  {
+   "period": "2026-05-22",
+   "value": 1768.32,
+   "status": "final",
+   "published": "2026-05-22"
+  },
+  {
+   "period": "2026-05-25",
+   "value": 1763.16,
+   "status": "final",
+   "published": "2026-05-25"
+  },
+  {
+   "period": "2026-05-26",
+   "value": 1768.52,
+   "status": "final",
+   "published": "2026-05-26"
+  },
+  {
+   "period": "2026-06-01",
+   "value": 1768.87,
+   "status": "final",
+   "published": "2026-06-01"
+  },
+  {
+   "period": "2026-06-02",
+   "value": 1766.25,
+   "status": "final",
+   "published": "2026-06-02"
+  },
+  {
+   "period": "2026-06-03",
+   "value": 1764.59,
+   "status": "final",
+   "published": "2026-06-03"
+  },
+  {
+   "period": "2026-06-04",
+   "value": 1768.04,
+   "status": "final",
+   "published": "2026-06-04"
+  },
+  {
+   "period": "2026-06-05",
+   "value": 1771.17,
+   "status": "final",
+   "published": "2026-06-05"
+  },
+  {
+   "period": "2026-06-08",
+   "value": 1780.7,
+   "status": "final",
+   "published": "2026-06-08"
+  },
+  {
+   "period": "2026-06-09",
+   "value": 1770.92,
+   "status": "final",
+   "published": "2026-06-09"
+  },
+  {
+   "period": "2026-06-10",
+   "value": 1777.6,
+   "status": "final",
+   "published": "2026-06-10"
+  },
+  {
+   "period": "2026-06-11",
+   "value": 1778.25,
+   "status": "final",
+   "published": "2026-06-11"
+  },
+  {
+   "period": "2026-06-12",
+   "value": 1772.62,
+   "status": "final",
+   "published": "2026-06-12"
+  },
+  {
+   "period": "2026-06-15",
+   "value": 1772.09,
+   "status": "final",
+   "published": "2026-06-15"
+  },
+  {
+   "period": "2026-06-16",
+   "value": 1772.92,
+   "status": "final",
+   "published": "2026-06-16"
+  },
+  {
+   "period": "2026-06-17",
+   "value": 1777.86,
+   "status": "final",
+   "published": "2026-06-17"
+  },
+  {
+   "period": "2026-06-18",
+   "value": 1783.45,
+   "status": "final",
+   "published": "2026-06-18"
+  },
+  {
+   "period": "2026-06-19",
+   "value": 1785.74,
+   "status": "final",
+   "published": "2026-06-19"
+  },
+  {
+   "period": "2026-06-22",
+   "value": 1781.34,
+   "status": "final",
+   "published": "2026-06-22"
+  },
+  {
+   "period": "2026-06-23",
+   "value": 1769.91,
+   "status": "final",
+   "published": "2026-06-23"
+  },
+  {
+   "period": "2026-06-24",
+   "value": 1771.59,
+   "status": "final",
+   "published": "2026-06-24"
+  },
+  {
+   "period": "2026-06-25",
+   "value": 1765.62,
+   "status": "final",
+   "published": "2026-06-25"
+  },
+  {
+   "period": "2026-06-26",
+   "value": 1767.16,
+   "status": "final",
+   "published": "2026-06-26"
+  },
+  {
+   "period": "2026-06-29",
+   "value": 1766.54,
+   "status": "final",
+   "published": "2026-06-29"
+  },
+  {
+   "period": "2026-06-30",
+   "value": 1775.14,
+   "status": "final",
+   "published": "2026-06-30"
+  },
+  {
+   "period": "2026-07-01",
+   "value": 1769.84,
+   "status": "final",
+   "published": "2026-07-01"
+  },
+  {
+   "period": "2026-07-02",
+   "value": 1756.46,
+   "status": "final",
+   "published": "2026-07-02"
+  },
+  {
+   "period": "2026-07-03",
+   "value": 1754.23,
+   "status": "final",
+   "published": "2026-07-03"
+  },
+  {
+   "period": "2026-07-06",
+   "value": 1765.25,
+   "status": "final",
+   "published": "2026-07-06"
+  },
+  {
+   "period": "2026-07-07",
+   "value": 1772.71,
+   "status": "final",
+   "published": "2026-07-07"
+  },
+  {
+   "period": "2026-07-08",
+   "value": 1769.25,
+   "status": "final",
+   "published": "2026-07-08"
+  },
+  {
+   "period": "2026-07-09",
+   "value": 1765.46,
+   "status": "final",
+   "published": "2026-07-09"
+  },
+  {
+   "period": "2026-07-10",
+   "value": 1768.09,
+   "status": "final",
+   "published": "2026-07-10"
+  },
+  {
+   "period": "2026-07-13",
+   "value": 1782.01,
+   "status": "final",
+   "published": "2026-07-13"
+  },
+  {
+   "period": "2026-07-14",
+   "value": 1784.37,
+   "status": "final",
+   "published": "2026-07-14"
+  },
+  {
+   "period": "2026-07-15",
+   "value": 1780.04,
+   "status": "final",
+   "published": "2026-07-15"
+  },
+  {
+   "period": "2026-07-16",
+   "value": 1784.43,
+   "status": "final",
+   "published": "2026-07-16"
+  },
+  {
+   "period": "2026-07-17",
+   "value": 1787.13,
+   "status": "final",
+   "published": "2026-07-17"
+  },
+  {
+   "period": "2026-07-20",
+   "value": 1775.33,
+   "status": "final",
+   "published": "2026-07-20"
+  },
+  {
+   "period": "2026-07-21",
+   "value": 1767.41,
+   "status": "final",
+   "published": "2026-07-21"
+  },
+  {
+   "period": "2026-07-22",
+   "value": 1771.67,
+   "status": "final",
+   "published": "2026-07-22"
+  },
+  {
+   "period": "2026-07-23",
+   "value": 1779,
+   "status": "final",
+   "published": "2026-07-23"
+  },
+  {
+   "period": "2026-07-24",
+   "value": 1787.65,
+   "status": "final",
+   "published": "2026-07-24"
+  },
+  {
+   "period": "2026-07-27",
+   "value": 1774.87,
+   "status": "final",
+   "published": "2026-07-27"
+  },
+  {
+   "period": "2026-07-28",
+   "value": 1771.91,
+   "status": "final",
+   "published": "2026-07-28"
+  },
+  {
+   "period": "2026-07-29",
+   "value": 1779.88,
+   "status": "final",
+   "published": "2026-07-29"
+  },
+  {
+   "period": "2026-07-30",
+   "value": 1779,
+   "status": "final",
+   "published": "2026-07-30"
+  },
+  {
+   "period": "2026-07-31",
+   "value": 1777.38,
+   "status": "final",
+   "published": "2026-07-31"
+  },
+  {
+   "period": "2026-08-03",
+   "value": 1771.54,
+   "status": "final",
+   "published": "2026-08-03"
+  },
+  {
+   "period": "2026-08-04",
+   "value": 1775.51,
+   "status": "final",
+   "published": "2026-08-04"
+  },
+  {
+   "period": "2026-08-05",
+   "value": 1768.27,
+   "status": "final",
+   "published": "2026-08-05"
+  },
+  {
+   "period": "2026-08-06",
+   "value": 1761.23,
+   "status": "final",
+   "published": "2026-08-06"
+  },
+  {
+   "period": "2026-08-07",
+   "value": 1765.52,
+   "status": "final",
+   "published": "2026-08-07"
+  },
+  {
+   "period": "2026-08-10",
+   "value": 1771.31,
+   "status": "final",
+   "published": "2026-08-10"
+  },
+  {
+   "period": "2026-08-11",
+   "value": 1769.58,
+   "status": "final",
+   "published": "2026-08-11"
+  },
+  {
+   "period": "2026-08-12",
+   "value": 1762.7,
+   "status": "final",
+   "published": "2026-08-12"
+  },
+  {
+   "period": "2026-08-13",
+   "value": 1771.81,
+   "status": "final",
+   "published": "2026-08-13"
+  },
+  {
+   "period": "2026-08-14",
+   "value": 1770.39,
+   "status": "final",
+   "published": "2026-08-14"
+  },
+  {
+   "period": "2026-08-17",
+   "value": 1763.93,
+   "status": "final",
+   "published": "2026-08-17"
+  },
+  {
+   "period": "2026-08-18",
+   "value": 1759.41,
+   "status": "final",
+   "published": "2026-08-18"
+  },
+  {
+   "period": "2026-08-19",
+   "value": 1753.12,
+   "status": "final",
+   "published": "2026-08-19"
+  },
+  {
+   "period": "2026-08-20",
+   "value": 1750.48,
+   "status": "final",
+   "published": "2026-08-20"
+  },
+  {
+   "period": "2026-08-21",
+   "value": 1762.1,
+   "status": "final",
+   "published": "2026-08-21"
+  },
+  {
+   "period": "2026-08-24",
+   "value": 1763.76,
+   "status": "final",
+   "published": "2026-08-24"
+  },
+  {
+   "period": "2026-08-25",
+   "value": 1757.91,
+   "status": "final",
+   "published": "2026-08-25"
+  },
+  {
+   "period": "2026-08-26",
+   "value": 1752.81,
+   "status": "final",
+   "published": "2026-08-26"
+  },
+  {
+   "period": "2026-08-27",
+   "value": 1759.32,
+   "status": "final",
+   "published": "2026-08-27"
+  },
+  {
+   "period": "2026-08-28",
+   "value": 1756,
+   "status": "final",
+   "published": "2026-08-28"
+  },
+  {
+   "period": "2026-09-02",
+   "value": 1758.76,
+   "status": "final",
+   "published": "2026-09-02"
+  },
+  {
+   "period": "2026-09-03",
+   "value": 1757.53,
+   "status": "final",
+   "published": "2026-09-03"
+  },
+  {
+   "period": "2026-09-04",
+   "value": 1755.44,
+   "status": "final",
+   "published": "2026-09-04"
+  },
+  {
+   "period": "2026-09-07",
+   "value": 1756.14,
+   "status": "final",
+   "published": "2026-09-07"
+  },
+  {
+   "period": "2026-09-08",
+   "value": 1756.72,
+   "status": "final",
+   "published": "2026-09-08"
+  },
+  {
+   "period": "2026-09-09",
+   "value": 1760.38,
+   "status": "final",
+   "published": "2026-09-09"
+  },
+  {
+   "period": "2026-09-10",
+   "value": 1758.84,
+   "status": "final",
+   "published": "2026-09-10"
+  },
+  {
+   "period": "2026-09-11",
+   "value": 1757.07,
+   "status": "final",
+   "published": "2026-09-11"
+  },
+  {
+   "period": "2026-09-14",
+   "value": 1753.91,
+   "status": "final",
+   "published": "2026-09-14"
+  },
+  {
+   "period": "2026-09-15",
+   "value": 1753.78,
+   "status": "final",
+   "published": "2026-09-15"
+  },
+  {
+   "period": "2026-09-16",
+   "value": 1754.41,
+   "status": "final",
+   "published": "2026-09-16"
+  },
+  {
+   "period": "2026-09-17",
+   "value": 1758.98,
+   "status": "final",
+   "published": "2026-09-17"
+  },
+  {
+   "period": "2026-09-18",
+   "value": 1764.17,
+   "status": "final",
+   "published": "2026-09-18"
+  },
+  {
+   "period": "2026-09-19",
+   "value": 1767.71,
+   "status": "final",
+   "published": "2026-09-19"
+  },
+  {
+   "period": "2026-09-22",
+   "value": 1763.87,
+   "status": "final",
+   "published": "2026-09-22"
+  },
+  {
+   "period": "2026-09-23",
+   "value": 1761.49,
+   "status": "final",
+   "published": "2026-09-23"
+  },
+  {
+   "period": "2026-09-24",
+   "value": 1761.32,
+   "status": "final",
+   "published": "2026-09-24"
+  },
+  {
+   "period": "2026-09-25",
+   "value": 1762.49,
+   "status": "final",
+   "published": "2026-09-25"
+  },
+  {
+   "period": "2026-09-26",
+   "value": 1761.49,
+   "status": "final",
+   "published": "2026-09-26"
+  },
+  {
+   "period": "2026-09-29",
+   "value": 1759.48,
+   "status": "final",
+   "published": "2026-09-29"
+  },
+  {
+   "period": "2026-09-30",
+   "value": 1763.46,
+   "status": "final",
+   "published": "2026-09-30"
+  },
+  {
+   "period": "2026-10-01",
+   "value": 1761.29,
+   "status": "final",
+   "published": "2026-10-01"
+  },
+  {
+   "period": "2026-10-03",
+   "value": 1755.95,
+   "status": "final",
+   "published": "2026-10-03"
+  },
+  {
+   "period": "2026-10-06",
+   "value": 1756.77,
+   "status": "final",
+   "published": "2026-10-06"
+  },
+  {
+   "period": "2026-10-07",
+   "value": 1758.61,
+   "status": "final",
+   "published": "2026-10-07"
+  },
+  {
+   "period": "2026-10-08",
+   "value": 1761.36,
+   "status": "final",
+   "published": "2026-10-08"
+  },
+  {
+   "period": "2026-10-09",
+   "value": 1767.54,
+   "status": "final",
+   "published": "2026-10-09"
+  },
+  {
+   "period": "2026-10-10",
+   "value": 1777.88,
+   "status": "final",
+   "published": "2026-10-10"
+  },
+  {
+   "period": "2026-10-13",
+   "value": 1777.89,
+   "status": "final",
+   "published": "2026-10-13"
+  },
+  {
+   "period": "2026-10-14",
+   "value": 1779.76,
+   "status": "final",
+   "published": "2026-10-14"
+  },
+  {
+   "period": "2026-10-15",
+   "value": 1787.47,
+   "status": "final",
+   "published": "2026-10-15"
+  },
+  {
+   "period": "2026-10-16",
+   "value": 1795.17,
+   "status": "final",
+   "published": "2026-10-16"
+  },
+  {
+   "period": "2026-10-17",
+   "value": 1803.07,
+   "status": "final",
+   "published": "2026-10-17"
+  },
+  {
+   "period": "2026-10-20",
+   "value": 1802.89,
+   "status": "final",
+   "published": "2026-10-20"
+  },
+  {
+   "period": "2026-10-21",
+   "value": 1798.76,
+   "status": "final",
+   "published": "2026-10-21"
+  },
+  {
+   "period": "2026-10-22",
+   "value": 1792.29,
+   "status": "final",
+   "published": "2026-10-22"
+  },
+  {
+   "period": "2026-10-23",
+   "value": 1783.4,
+   "status": "final",
+   "published": "2026-10-23"
+  },
+  {
+   "period": "2026-10-24",
+   "value": 1774.87,
+   "status": "final",
+   "published": "2026-10-24"
+  },
+  {
+   "period": "2026-10-27",
+   "value": 1778.88,
+   "status": "final",
+   "published": "2026-10-27"
+  },
+  {
+   "period": "2026-10-28",
+   "value": 1787.6,
+   "status": "final",
+   "published": "2026-10-28"
+  },
+  {
+   "period": "2026-10-29",
+   "value": 1800.68,
+   "status": "final",
+   "published": "2026-10-29"
+  },
+  {
+   "period": "2026-10-30",
+   "value": 1811.36,
+   "status": "final",
+   "published": "2026-10-30"
+  },
+  {
+   "period": "2026-10-31",
+   "value": 1807.33,
+   "status": "final",
+   "published": "2026-10-31"
+  },
+  {
+   "period": "2026-11-03",
+   "value": 1796.17,
+   "status": "final",
+   "published": "2026-11-03"
+  },
+  {
+   "period": "2026-11-04",
+   "value": 1785.22,
+   "status": "final",
+   "published": "2026-11-04"
+  },
+  {
+   "period": "2026-11-05",
+   "value": 1788.85,
+   "status": "final",
+   "published": "2026-11-05"
+  },
+  {
+   "period": "2026-11-06",
+   "value": 1795.53,
+   "status": "final",
+   "published": "2026-11-06"
+  },
+  {
+   "period": "2026-11-07",
+   "value": 1796.96,
+   "status": "final",
+   "published": "2026-11-07"
+  },
+  {
+   "period": "2026-11-10",
+   "value": 1797.46,
+   "status": "final",
+   "published": "2026-11-10"
+  },
+  {
+   "period": "2026-11-11",
+   "value": 1795.1,
+   "status": "final",
+   "published": "2026-11-11"
+  },
+  {
+   "period": "2026-11-12",
+   "value": 1793.56,
+   "status": "final",
+   "published": "2026-11-12"
+  },
+  {
+   "period": "2026-11-13",
+   "value": 1795.58,
+   "status": "final",
+   "published": "2026-11-13"
+  },
+  {
+   "period": "2026-11-14",
+   "value": 1800.9,
+   "status": "final",
+   "published": "2026-11-14"
+  },
+  {
+   "period": "2026-11-17",
+   "value": 1803.42,
+   "status": "final",
+   "published": "2026-11-17"
+  },
+  {
+   "period": "2026-11-18",
+   "value": 1801.75,
+   "status": "final",
+   "published": "2026-11-18"
+  },
+  {
+   "period": "2026-11-19",
+   "value": 1797.18,
+   "status": "final",
+   "published": "2026-11-19"
+  },
+  {
+   "period": "2026-11-20",
+   "value": 1795.74,
+   "status": "final",
+   "published": "2026-11-20"
+  },
+  {
+   "period": "2026-11-21",
+   "value": 1797.29,
+   "status": "final",
+   "published": "2026-11-21"
+  },
+  {
+   "period": "2026-11-24",
+   "value": 1800.97,
+   "status": "final",
+   "published": "2026-11-24"
+  },
+  {
+   "period": "2026-11-25",
+   "value": 1799.17,
+   "status": "final",
+   "published": "2026-11-25"
+  },
+  {
+   "period": "2026-11-26",
+   "value": 1795.75,
+   "status": "final",
+   "published": "2026-11-26"
+  },
+  {
+   "period": "2026-11-27",
+   "value": 1802.06,
+   "status": "final",
+   "published": "2026-11-27"
+  },
+  {
+   "period": "2026-11-28",
+   "value": 1806.01,
+   "status": "final",
+   "published": "2026-11-28"
+  },
+  {
+   "period": "2026-12-01",
+   "value": 1808.23,
+   "status": "final",
+   "published": "2026-12-01"
+  },
+  {
+   "period": "2026-12-02",
+   "value": 1804.08,
+   "status": "final",
+   "published": "2026-12-02"
+  },
+  {
+   "period": "2026-12-03",
+   "value": 1808.6,
+   "status": "final",
+   "published": "2026-12-03"
+  },
+  {
+   "period": "2026-12-04",
+   "value": 1810.75,
+   "status": "final",
+   "published": "2026-12-04"
+  },
+  {
+   "period": "2026-12-05",
+   "value": 1811.6,
+   "status": "final",
+   "published": "2026-12-05"
+  },
+  {
+   "period": "2026-12-08",
+   "value": 1815.72,
+   "status": "final",
+   "published": "2026-12-08"
+  }
+ ]
+}

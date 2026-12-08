@@ -5,7 +5,8 @@
 	import { latest } from '#lib/data/analytics.ts';
 	import { num, t } from '#lib/data/format.ts';
 
-	const items = INDICATORS.map((i) => latest(i.id));
+	// бегущая строка — только основные показатели; второстепенные валюты — в таблице и на своих страницах
+	const items = INDICATORS.filter((i) => !i.secondary).map((i) => latest(i.id));
 </script>
 
 <div class="ticker mono" aria-label={t('b.all')}>

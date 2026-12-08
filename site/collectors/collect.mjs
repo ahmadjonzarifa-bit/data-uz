@@ -81,19 +81,20 @@ async function markStale(id, dir = SERIES) {
 
 const CBU = { name: 'Центральный банк Республики Узбекистан', url: 'https://cbu.uz/ru/arkhiv-kursov-valyut/' };
 
-// ---------- ЦБ РУз: курсы USD и RUB по дням ----------
+// ---------- ЦБ РУз: официальные курсы валют по дням ----------
+const RATES = { USD: 'usd_uzs', EUR: 'eur_uzs', RUB: 'rub_uzs', GBP: 'gbp_uzs', JPY: 'jpy_uzs', CHF: 'chf_uzs', CNY: 'cny_uzs' };
 async function cbuRates() {
-	const usdOld = await readJson(path.join(SERIES, 'usd_uzs.json'));
 	// история уже есть → запрашиваем только дни после последней точки (с запасом 10 дней на пересчёт);
-	// до 2021 года ЦБ устанавливал курс раз в неделю, поэтому «дыры» в будни старых лет — это не пропуски
-	const lastHave = usdOld?.points?.at(-1)?.period;
+	// у новой валюты истории нет → весь ряд с START (один ответ ЦБ содержит сразу все валюты).
+	// До 2021 года ЦБ устанавливал курс раз в неделю, поэтому «дыры» в будни старых лет — это не пропуски
+	const lasts = await Promise.all(Object.values(RATES).map(async (id) => (await readJson(path.join(SERIES, `${id}.json`)))?.points?.at(-1)?.period ?? null));
+	const lastHave = lasts.includes(null) ? null : lasts.sort()[0];
 	const from = lastHave ? new Date(new Date(lastHave + 'T00:00:00Z').getTime() - 10 * 864e5) : new Date(START + 'T00:00:00Z');
 	const days = [];
 	for (let d = from; d <= NOW; d.setUTCDate(d.getUTCDate() + 1)) {
 		if (d.getUTCDay() !== 0) days.push(d.toISOString().slice(0, 10));
 	}
-	const usd = new Map();
-	const rub = new Map();
+	const by = Object.fromEntries(Object.keys(RATES).map((c) => [c, new Map()]));
 	let i = 0;
 	const worker = async () => {
 		while (i < days.length) {
@@ -101,11 +102,11 @@ async function cbuRates() {
 			try {
 				const list = await get(`https://cbu.uz/ru/arkhiv-kursov-valyut/json/all/${day}/`);
 				for (const x of list) {
+					if (!by[x.Ccy]) continue;
 					const period = dmy(x.Date); // дата установления курса — может отличаться от запрошенной
 					if (period < START) continue;
-					const pt = { period, value: +(+x.Rate / +x.Nominal).toFixed(4), status: 'final', published: period };
-					if (x.Ccy === 'USD') usd.set(period, pt);
-					if (x.Ccy === 'RUB') rub.set(period, pt);
+					// курс за номинал (у части валют ЦБ котирует за 10 или 100 единиц) → за 1 единицу
+					by[x.Ccy].set(period, { period, value: +(+x.Rate / +x.Nominal).toFixed(4), status: 'final', published: period });
 				}
 			} catch (e) {
 				console.warn('  пропуск', day, e.message);
@@ -114,9 +115,9 @@ async function cbuRates() {
 	};
 	await Promise.all(Array.from({ length: 6 }, worker));
 	const meta = { unit: 'сум', frequency: 'daily', source: CBU };
-	const a = await saveSeries('usd_uzs', meta, [...usd.values()]);
-	const b = await saveSeries('rub_uzs', meta, [...rub.values()]);
-	return `USD ${a}, RUB ${b} точек (запрошено дней: ${days.length})`;
+	const out = [];
+	for (const [ccy, id] of Object.entries(RATES)) out.push(`${ccy} ${await saveSeries(id, meta, [...by[ccy].values()])}`);
+	return `${out.join(', ')} точек (запрошено дней: ${days.length})`;
 }
 
 // ---------- ЦБ РУз: основная ставка ----------
@@ -448,7 +449,7 @@ async function calendar() {
 
 // ---------- запуск ----------
 const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
-const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
+const STALE_ON_FAIL = { cbuRates: Object.values(RATES), policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
 const only = process.argv.slice(2);
 const report = { retrieved_at: RETRIEVED, sources: {} };
 const prev = await readJson(path.join(DATA, 'build.json'), { sources: {} });

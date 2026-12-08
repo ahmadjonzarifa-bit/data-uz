@@ -18,6 +18,7 @@
 	import Icon from '#lib/components/Icon.svelte';
 	import Dumbbell from '#lib/components/Dumbbell.svelte';
 	import Delta from '#lib/components/Delta.svelte';
+	import CurrencyStrip from '#lib/components/CurrencyStrip.svelte';
 	import { i18n, t } from '#lib/i18n.svelte.ts';
 	import { exportIndicator } from '#lib/data/excel.ts';
 	import { pp } from '#lib/data/format.ts';
@@ -215,6 +216,11 @@
 				</div>
 			</Board>
 		</div>
+
+		<!-- Курсы других валют ЦБ — только на страницах курсов -->
+		{#if ind.id.endsWith('_uzs')}
+			<div class="cell s12"><CurrencyStrip active={ind.id} /></div>
+		{/if}
 
 		<!-- Основной график -->
 		<div class="cell s8">

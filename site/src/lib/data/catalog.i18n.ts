@@ -106,6 +106,106 @@ export const IND_TR: Record<string, IndTr> = {
 			howToRead: 'Inflyatsiya farqi doirasida asta-sekin qadrsizlanish — meʼyor; keskin harakatlar toʻlov balansiga bosim belgisi.'
 		}
 	},
+	eur_uzs: {
+		en: {
+			name: 'Euro exchange rate',
+			short: 'EUR/UZS rate, UZS',
+			unit: 'UZS',
+			freqLabel: 'daily',
+			code: 'EUR/UZS',
+			definition: 'The official exchange rate of the sum against the euro set by the CBU.',
+			howToRead: 'The euro is the settlement currency with the EU; EUR/UZS largely mirrors EUR/USD on the world market.'
+		},
+		uz: {
+			name: 'Yevro kursi',
+			short: 'EUR/UZS kursi, soʻm',
+			unit: 'soʻm',
+			freqLabel: 'har kuni',
+			code: 'EUR/UZS',
+			definition: 'Markaziy bank tomonidan belgilanadigan soʻmning yevroga nisbatan rasmiy kursi.',
+			howToRead: 'Yevro — Yevropa Ittifoqi bilan hisob-kitob valyutasi; EUR/UZS asosan jahon bozoridagi EUR/USD harakatini takrorlaydi.'
+		}
+	},
+	gbp_uzs: {
+		en: {
+			name: 'Pound sterling exchange rate',
+			short: 'GBP/UZS rate, UZS',
+			unit: 'UZS',
+			freqLabel: 'daily',
+			code: 'GBP/UZS',
+			definition: 'The official exchange rate of the sum against the pound sterling set by the CBU.',
+			howToRead: 'Driven mostly by GBP/USD on the world market.'
+		},
+		uz: {
+			name: 'Funt sterling kursi',
+			short: 'GBP/UZS kursi, soʻm',
+			unit: 'soʻm',
+			freqLabel: 'har kuni',
+			code: 'GBP/UZS',
+			definition: 'Markaziy bank tomonidan belgilanadigan soʻmning funt sterlingga nisbatan rasmiy kursi.',
+			howToRead: 'Asosan jahon bozoridagi GBP/USD kursi bilan belgilanadi.'
+		}
+	},
+	jpy_uzs: {
+		en: {
+			name: 'Japanese yen exchange rate',
+			short: 'JPY/UZS rate, UZS',
+			unit: 'UZS',
+			freqLabel: 'daily',
+			code: 'JPY/UZS',
+			definition: 'The official exchange rate of the sum against the Japanese yen (sums per 1 yen) set by the CBU.',
+			howToRead: 'Reflects USD/JPY on the world market.'
+		},
+		uz: {
+			name: 'Yaponiya iyenasi kursi',
+			short: 'JPY/UZS kursi, soʻm',
+			unit: 'soʻm',
+			freqLabel: 'har kuni',
+			code: 'JPY/UZS',
+			definition: 'Markaziy bank tomonidan belgilanadigan soʻmning Yaponiya iyenasiga nisbatan (1 iyena uchun soʻm) rasmiy kursi.',
+			howToRead: 'Jahon bozoridagi USD/JPY kursini aks ettiradi.'
+		}
+	},
+	chf_uzs: {
+		en: {
+			name: 'Swiss franc exchange rate',
+			short: 'CHF/UZS rate, UZS',
+			unit: 'UZS',
+			freqLabel: 'daily',
+			code: 'CHF/UZS',
+			definition: 'The official exchange rate of the sum against the Swiss franc set by the CBU.',
+			howToRead: 'The franc is a traditional safe-haven currency and usually strengthens in times of global stress.'
+		},
+		uz: {
+			name: 'Shveytsariya franki kursi',
+			short: 'CHF/UZS kursi, soʻm',
+			unit: 'soʻm',
+			freqLabel: 'har kuni',
+			code: 'CHF/UZS',
+			definition: 'Markaziy bank tomonidan belgilanadigan soʻmning Shveytsariya frankiga nisbatan rasmiy kursi.',
+			howToRead: 'Frank — anʼanaviy «himoya» valyutasi: jahon beqarorligi davrida odatda qimmatlashadi.'
+		}
+	},
+	cny_uzs: {
+		en: {
+			name: 'Chinese yuan exchange rate',
+			short: 'CNY/UZS rate, UZS',
+			unit: 'UZS',
+			freqLabel: 'daily',
+			code: 'CNY/UZS',
+			definition: 'The official exchange rate of the sum against the Chinese yuan set by the CBU.',
+			howToRead: 'Matters for trade with China, one of Uzbekistan’s largest trading partners.'
+		},
+		uz: {
+			name: 'Xitoy yuani kursi',
+			short: 'CNY/UZS kursi, soʻm',
+			unit: 'soʻm',
+			freqLabel: 'har kuni',
+			code: 'CNY/UZS',
+			definition: 'Markaziy bank tomonidan belgilanadigan soʻmning Xitoy yuaniga nisbatan rasmiy kursi.',
+			howToRead: 'Oʻzbekistonning eng yirik savdo hamkorlaridan biri — Xitoy bilan savdo uchun muhim.'
+		}
+	},
 	rub_uzs: {
 		en: {
 			name: 'Russian ruble exchange rate',
@@ -311,7 +411,7 @@ export const IND_TR: Record<string, IndTr> = {
 };
 
 export const RU_CODES: Record<string, string> = {
-	usd_uzs: 'USD/UZS', rub_uzs: 'RUB/UZS', gold: 'ЗОЛОТО', uzse_index: 'UZSE', cpi_yoy: 'ИНФЛЯЦИЯ', policy_rate: 'СТАВКА ЦБ',
+	usd_uzs: 'USD/UZS', rub_uzs: 'RUB/UZS', eur_uzs: 'EUR/UZS', gbp_uzs: 'GBP/UZS', jpy_uzs: 'JPY/UZS', chf_uzs: 'CHF/UZS', cny_uzs: 'CNY/UZS', gold: 'ЗОЛОТО', uzse_index: 'UZSE', cpi_yoy: 'ИНФЛЯЦИЯ', policy_rate: 'СТАВКА ЦБ',
 	reserves: 'РЕЗЕРВЫ', m2: 'M2', monetization: 'МОНЕТИЗАЦИЯ', exports: 'ЭКСПОРТ', imports: 'ИМПОРТ', trade_balance: 'САЛЬДО',
 	external_debt: 'ВНЕШ. ДОЛГ', budget_balance: 'БЮДЖЕТ', retail: 'РОЗНИЦА'
 };
