@@ -18,6 +18,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Vercel: токен — в секретах репозитория; без него шаг пропускается
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: team_p9q64SZPu5nLAw3uLp2lCc6e
+      VERCEL_PROJECT_ID: prj_rRSOD6gHVu8U0GUsb1Imt9l2imXQ
     defaults:
       run:
         working-directory: site
@@ -59,3 +64,9 @@ jobs:
           publish_dir: site/build
           force_orphan: true
           commit_message: 'Публикация сайта'
+
+      # вторая копия сайта на Vercel: Vercel сам собирает папку site по vercel.json
+      - name: Deploy to Vercel
+        if: env.VERCEL_TOKEN != ''
+        working-directory: .
+        run: npx --yes vercel@65 deploy --prod --yes --token "$VERCEL_TOKEN"
