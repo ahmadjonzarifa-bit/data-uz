@@ -152,6 +152,7 @@
 		const q = new URLSearchParams(location.search);
 		if (q.get('range')) range = q.get('range') as Range;
 		else if (ind.freq === 'annual') range = 'all';
+		if (ind.id === 'gold') kind = 'area'; // история редкая (архивные копии), свечи по ней неинформативны
 		if (q.get('transform') === 'yoy' && ind.yoy) transform = 'yoy';
 		if (q.get('view') === 'table') view = 'table';
 	});

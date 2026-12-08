@@ -13,6 +13,7 @@
 	import Watchlist from '#lib/components/Watchlist.svelte';
 	import Dumbbell from '#lib/components/Dumbbell.svelte';
 	import Delta from '#lib/components/Delta.svelte';
+	import LineChart from '#lib/components/LineChart.svelte';
 	import { t } from '#lib/i18n.svelte.ts';
 	import { exportAll } from '#lib/data/excel.ts';
 
@@ -64,6 +65,7 @@
 	const reserves = tail(series('reserves'), 10);
 	const debt = tail(series('external_debt'), 10);
 	const monet = tail(series('monetization'), 10);
+	const m2 = tail(series('m2'));
 
 	const heatYears = [...new Set(cpi.map((p) => p.period.slice(0, 4)))];
 	const heatValues = cpi.map((p) => [+p.period.slice(5, 7) - 1, heatYears.indexOf(p.period.slice(0, 4)), p.value] as [number, number, number | null]);
@@ -181,6 +183,27 @@
 				<div class="cell s3">
 					<Board title={t('b.monetY')} href={indHref('monetization')} source={t('src.wbAnnual')} delay={270}>
 						<Chart make={(k) => barOption(k, { categories: monet.map((p) => p.period.slice(2)), series: [{ name: BY_ID.monetization.name, data: monet.map((p) => p.value) }], unit: BY_ID.monetization.unit, highlightLast: true })} height={150} label={t('b.monetY')} />
+					</Board>
+				</div>
+			{/if}
+			{#if show('money') && has('m2')}
+				<div class="cell s3">
+					<Board title={t('b.m2')} href={indHref('m2')} source={t('src.months12', { src: BY_ID.m2.source.short })} delay={285}>
+						<Chart make={(k) => barOption(k, { categories: m2.map((p) => mShort(p.period)), series: [{ name: BY_ID.m2.name, data: m2.map((p) => p.value) }], unit: BY_ID.m2.unit, highlightLast: true })} height={150} label={t('b.m2')} />
+					</Board>
+				</div>
+			{/if}
+			{#if show('fx') && has('gold')}
+				<div class="cell s3">
+					<Board title={t('b.gold')} href={indHref('gold')} source={t('src.gold')} delay={290}>
+						<LineChart series={[{ name: BY_ID.gold.name, points: series('gold')! }]} freq="daily" decimals={1} unit={BY_ID.gold.unit} range="all" height={150} events={false} area />
+					</Board>
+				</div>
+			{/if}
+			{#if show('markets') && has('uzse_index')}
+				<div class="cell s6">
+					<Board title={t('b.uzse')} href={indHref('uzse_index')} source={t('src.uzse')} delay={295}>
+						<LineChart series={[{ name: BY_ID.uzse_index.name, points: series('uzse_index')! }]} freq="daily" decimals={2} unit={BY_ID.uzse_index.unit} range="1y" height={170} events={false} area />
 					</Board>
 				</div>
 			{/if}

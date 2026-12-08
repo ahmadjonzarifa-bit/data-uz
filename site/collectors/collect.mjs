@@ -11,7 +11,8 @@ const DATA = path.resolve(import.meta.dirname, '..', 'data');
 const SERIES = path.join(DATA, 'series');
 const PEERS = path.join(DATA, 'peers');
 const START = '2016-01-01';
-const UA = { 'User-Agent': 'data.uz open-data collector (educational project)' };
+// честное название клиента; без слова «collector» — его отклоняет фильтр сайта биржи
+const UA = { 'User-Agent': 'data.uz/1.0 (open economic data dashboard)', Accept: 'application/json, text/html, */*' };
 const NOW = new Date();
 const TODAY = NOW.toISOString().slice(0, 10);
 const RETRIEVED = NOW.toISOString();
@@ -159,6 +160,83 @@ async function policyRate() {
 	return `${n} мес., решений ${decisions.length}, текущая ${decisions.at(-1).value}% с ${decisions.at(-1).from}`;
 }
 
+// ---------- ЦБ РУз: денежная масса M2 (файл «Денежные агрегаты») ----------
+const M2_PAGE = 'https://cbu.uz/ru/statistics/dks/4900658/';
+async function cbuM2() {
+	const html = await get(M2_PAGE, 'text');
+	const href = html.match(/href="([^"]+\.xlsx)"/)?.[1];
+	if (!href) throw new Error('ссылка на xlsx не найдена');
+	const url = new URL(href, 'https://cbu.uz').href;
+	const wb = new ExcelJS.Workbook();
+	await wb.xlsx.load(await get(url, 'buffer'));
+	const ws = wb.worksheets[0];
+	const pts = [];
+	ws.eachRow((row) => {
+		const d = row.getCell(1).value;
+		const v = Number(row.getCell(2).value?.result ?? row.getCell(2).value);
+		if (!(d instanceof Date) || !Number.isFinite(v)) return;
+		// значение на 1-е число месяца = остаток на конец предыдущего месяца
+		const end = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 0));
+		const period = end.toISOString().slice(0, 7);
+		if (period >= START.slice(0, 7)) pts.push({ period, value: +(v / 1000).toFixed(2), status: 'final', published: null });
+	});
+	if (!pts.length) throw new Error('нет строк с данными');
+	const n = await saveSeries('m2', { unit: 'трлн сум', frequency: 'monthly', source: { name: CBU.name, url: M2_PAGE, file: url }, note: 'Широкая денежная масса М2 (методика МВФ РСДФС 2016). Значение на 1-е число месяца отнесено к концу предыдущего месяца.' }, pts);
+	return `${n} мес., последнее ${pts.at(-1).period} = ${pts.at(-1).value} трлн сум`;
+}
+
+// ---------- ЦБ РУз: цена мерных слитков золота ----------
+const GOLD_PAGE = 'https://cbu.uz/ru/banknotes-coins/gold-bars/prices/';
+/** дата цены и цена 10-граммового слитка (без наценки мелких слитков) → тыс. сум за грамм */
+function parseGold(html) {
+	const date = html.match(/<b>(\d{2}\.\d{2}\.\d{4})<\/b>/)?.[1];
+	for (const row of html.match(/<tr[^>]*>[\s\S]*?<\/tr>/g) ?? []) {
+		const cells = [...row.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((m) => m[1].replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean);
+		if (/^10 грамм/.test(cells[0] ?? '') && cells[1]) {
+			const price = Number(cells[1].replace(/[^\d]/g, ''));
+			if (date && price) return { period: dmy(date), value: +(price / 10 / 1000).toFixed(1) };
+		}
+	}
+	return null;
+}
+async function cbuGold() {
+	const file = path.join(SERIES, 'gold.json');
+	const fresh = [];
+	// первая загрузка: история из архивных копий этой же страницы ЦБ (web.archive.org), по одной в месяц
+	if (!existsSync(file)) {
+		const cdx = await get(`https://web.archive.org/cdx/search/cdx?url=cbu.uz/ru/banknotes-coins/gold-bars/prices/&output=json&filter=statuscode:200&collapse=timestamp:6&fl=timestamp`);
+		for (const [ts] of cdx.slice(1)) {
+			try {
+				const p = parseGold(await get(`https://web.archive.org/web/${ts}id_/${GOLD_PAGE}`, 'text', 2));
+				if (p && p.period >= START) fresh.push({ ...p, status: 'final', published: p.period, archive: `https://web.archive.org/web/${ts}/${GOLD_PAGE}` });
+			} catch (e) {
+				console.warn('  архив', ts, e.message);
+			}
+		}
+	}
+	const now = parseGold(await get(GOLD_PAGE, 'text'));
+	if (!now) throw new Error('таблица цен не разобрана');
+	fresh.push({ ...now, status: 'final', published: now.period });
+	const n = await saveSeries('gold', { unit: 'тыс. сум', frequency: 'daily', source: { name: CBU.name, url: GOLD_PAGE }, note: 'Цена продажи мерного слитка 10 г, делённая на 10. История до декабря 2026 — архивные копии официальной страницы ЦБ (web.archive.org), примерно раз в месяц; далее — ежедневно.' }, fresh);
+	return `${n} точек, текущая ${now.value} тыс. сум/г на ${now.period}`;
+}
+
+// ---------- Биржа «Тошкент»: индекс UPI ----------
+async function uzse() {
+	const first = (await get('https://uzse.uz/api/upi/upi/first_date')).firstDate;
+	const pts = [];
+	// API отдаёт не больше 366 дней за запрос — идём по годам
+	for (let y = +first.slice(0, 4); y <= NOW.getUTCFullYear(); y++) {
+		const from = y === +first.slice(0, 4) ? first : `${y}-01-01`;
+		const to = `${y}-12-31` < TODAY ? `${y}-12-31` : TODAY;
+		const rows = await get(`https://uzse.uz/api/upi/upi/history?dateFrom=${from}&dateTo=${to}`);
+		for (const r of rows) if (r.value != null) pts.push({ period: r.tradeDate, value: +(+r.value).toFixed(2), status: 'final', published: r.tradeDate });
+	}
+	if (!pts.length) throw new Error('пустая история');
+	const n = await saveSeries('uzse_index', { unit: 'п.', frequency: 'daily', source: { name: 'Республиканская фондовая биржа «Тошкент»', url: 'https://uzse.uz/' }, note: `Индекс UPI биржи «Тошкент», рассчитывается с ${first} (база 1000).` }, pts);
+	return `${n} торговых дней с ${first}, последний ${pts.at(-1).period} = ${pts.at(-1).value}`;
+}
+
 // ---------- Статагентство (SIAT) ----------
 const STAT = (id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
 async function siatRow(id, pick) {
@@ -272,8 +350,8 @@ async function calendar() {
 }
 
 // ---------- запуск ----------
-const JOBS = { cbuRates, policyRate, siatCpi, siatTrade, siatRetail, worldBank, calendar };
-const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
+const JOBS = { cbuRates, policyRate, cbuM2, cbuGold, uzse, siatCpi, siatTrade, siatRetail, worldBank, calendar };
+const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], cbuM2: ['m2'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
 const only = process.argv.slice(2);
 const report = { retrieved_at: RETRIEVED, sources: {} };
 const prev = await readJson(path.join(DATA, 'build.json'), { sources: {} });

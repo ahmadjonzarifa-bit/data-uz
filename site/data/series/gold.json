@@ -1,0 +1,174 @@
+{
+ "id": "gold",
+ "unit": "тыс. сум",
+ "frequency": "daily",
+ "source": {
+  "name": "Центральный банк Республики Узбекистан",
+  "url": "https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+ },
+ "note": "Цена продажи мерного слитка 10 г, делённая на 10. История до декабря 2026 — архивные копии официальной страницы ЦБ (web.archive.org), примерно раз в месяц; далее — ежедневно.",
+ "retrieved_at": "2026-12-08T04:22:31.928Z",
+ "status": "ok",
+ "points": [
+  {
+   "period": "2020-11-09",
+   "value": 688.2,
+   "status": "final",
+   "published": "2020-11-09",
+   "archive": "https://web.archive.org/web/20201108044459/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-01-20",
+   "value": 647.1,
+   "status": "final",
+   "published": "2021-01-20",
+   "archive": "https://web.archive.org/web/20210121015040/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-02-25",
+   "value": 649.3,
+   "status": "final",
+   "published": "2021-02-25",
+   "archive": "https://web.archive.org/web/20210225071514/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-04-20",
+   "value": 629.7,
+   "status": "final",
+   "published": "2021-04-20",
+   "archive": "https://web.archive.org/web/20210420061151/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-06-25",
+   "value": 624.9,
+   "status": "final",
+   "published": "2021-06-25",
+   "archive": "https://web.archive.org/web/20210626161425/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-07-23",
+   "value": 632.3,
+   "status": "final",
+   "published": "2021-07-23",
+   "archive": "https://web.archive.org/web/20210723160920/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-09-24",
+   "value": 644.6,
+   "status": "final",
+   "published": "2021-09-24",
+   "archive": "https://web.archive.org/web/20210925084645/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-10-08",
+   "value": 640.8,
+   "status": "final",
+   "published": "2021-10-08",
+   "archive": "https://web.archive.org/web/20211008144213/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2021-12-16",
+   "value": 641.6,
+   "status": "final",
+   "published": "2021-12-16",
+   "archive": "https://web.archive.org/web/20211216135047/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2022-01-18",
+   "value": 653.3,
+   "status": "final",
+   "published": "2022-01-18",
+   "archive": "https://web.archive.org/web/20220118133319/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2022-04-29",
+   "value": 707.8,
+   "status": "final",
+   "published": "2022-04-29",
+   "archive": "https://web.archive.org/web/20220430030410/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2022-08-11",
+   "value": 652.5,
+   "status": "final",
+   "published": "2022-08-11",
+   "archive": "https://web.archive.org/web/20220811235819/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2022-11-07",
+   "value": 640.4,
+   "status": "final",
+   "published": "2022-11-07",
+   "archive": "https://web.archive.org/web/20221108044900/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2023-02-03",
+   "value": 725,
+   "status": "final",
+   "published": "2023-02-03",
+   "archive": "https://web.archive.org/web/20230203133322/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2023-03-16",
+   "value": 736.1,
+   "status": "final",
+   "published": "2023-03-16",
+   "archive": "https://web.archive.org/web/20230316131448/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2023-06-06",
+   "value": 748.7,
+   "status": "final",
+   "published": "2023-06-06",
+   "archive": "https://web.archive.org/web/20230607123446/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2023-09-29",
+   "value": 756.1,
+   "status": "final",
+   "published": "2023-09-29",
+   "archive": "https://web.archive.org/web/20230930030558/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2024-04-23",
+   "value": 982.7,
+   "status": "final",
+   "published": "2024-04-23",
+   "archive": "https://web.archive.org/web/20240423210403/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2026-01-19",
+   "value": 1827.7,
+   "status": "final",
+   "published": "2026-01-19",
+   "archive": "https://web.archive.org/web/20260120025717/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2026-02-11",
+   "value": 2059.5,
+   "status": "final",
+   "published": "2026-02-11",
+   "archive": "https://web.archive.org/web/20260211175044/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2026-04-17",
+   "value": 1935.1,
+   "status": "final",
+   "published": "2026-04-17",
+   "archive": "https://web.archive.org/web/20260419234117/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2026-09-18",
+   "value": 1807.6,
+   "status": "final",
+   "published": "2026-09-18",
+   "archive": "https://web.archive.org/web/20260918214529/https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
+  },
+  {
+   "period": "2026-12-07",
+   "value": 1610.3,
+   "status": "final",
+   "published": "2026-12-07"
+  }
+ ]
+}

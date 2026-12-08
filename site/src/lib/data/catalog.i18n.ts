@@ -53,7 +53,7 @@ export const IND_TR: Record<string, IndTr> = {
 			unit: 'UZS trn',
 			freqLabel: 'monthly',
 			code: 'M2',
-			definition: 'Cash outside banks plus demand and time deposits in national and foreign currency.',
+			definition: 'Broad money: cash outside banks, transferable, savings and time deposits in national and foreign currency (IMF methodology). End-of-month stock.',
 			howToRead: 'M2 growth is compared with nominal GDP growth: faster growth adds to inflation.'
 		},
 		uz: {
@@ -62,7 +62,7 @@ export const IND_TR: Record<string, IndTr> = {
 			unit: 'trln soʻm',
 			freqLabel: 'har oy',
 			code: 'M2',
-			definition: 'Banklardan tashqaridagi naqd pul, milliy va xorijiy valyutadagi talab qilib olinguncha va muddatli depozitlar.',
+			definition: 'Keng pul massasi: banklardan tashqaridagi naqd pul, milliy va xorijiy valyutadagi oʻtkaziladigan, jamgʻarma va muddatli depozitlar (XVF metodikasi). Oy oxiridagi qoldiq.',
 			howToRead: 'M2 oʻsish surʼati nominal YaIM oʻsishi bilan solishtiriladi: tezroq oʻsish inflyatsiya omili hisoblanadi.'
 		}
 	},
@@ -153,7 +153,7 @@ export const IND_TR: Record<string, IndTr> = {
 			unit: 'UZS thous.',
 			freqLabel: 'daily',
 			code: 'GOLD',
-			definition: 'The CBU selling price of measured gold bars per gram.',
+			definition: 'CBU selling price of a measured gold bar per gram (based on the 10 g bar).',
 			howToRead: 'Reflects the world gold price and the sum exchange rate; affects the value of reserves.'
 		},
 		uz: {
@@ -162,7 +162,7 @@ export const IND_TR: Record<string, IndTr> = {
 			unit: 'ming soʻm',
 			freqLabel: 'har kuni',
 			code: 'OLTIN',
-			definition: 'Markaziy bankning oʻlchovli oltin quymalarini sotish narxi, bir gramm uchun.',
+			definition: 'Markaziy bankning oʻlchovli oltin quymasini sotish narxi, bir grammga (10 g quyma asosida).',
 			howToRead: 'Jahon oltin narxi va soʻm kursini aks ettiradi; zaxiralar qiymatiga taʼsir qiladi.'
 		}
 	},
@@ -290,21 +290,21 @@ export const IND_TR: Record<string, IndTr> = {
 	},
 	uzse_index: {
 		en: {
-			name: 'Tashkent Stock Exchange index',
-			short: 'UZSE index, points',
+			name: '“Tashkent” stock exchange index (UPI)',
+			short: 'UPI index, points',
 			unit: 'pts',
 			freqLabel: 'on trading days',
 			code: 'UZSE',
-			definition: 'The composite index of shares traded on the Republican Stock Exchange “Tashkent”.',
+			definition: 'Price index of shares traded on the Republican Stock Exchange “Tashkent”. Calculated since 13 July 2022, base 1,000 points.',
 			howToRead: 'The market is thin, so the index is sensitive to trades in individual stocks.'
 		},
 		uz: {
-			name: '“Toshkent” birjasi indeksi',
-			short: 'UZSE indeksi, punkt',
+			name: '“Toshkent” birjasi indeksi (UPI)',
+			short: 'UPI indeksi, punkt',
 			unit: 'p.',
 			freqLabel: 'savdo kunlarida',
 			code: 'UZSE',
-			definition: '“Toshkent” respublika fond birjasida savdo qilinadigan aksiyalarning umumiy indeksi.',
+			definition: '“Toshkent” respublika fond birjasida savdo qilinadigan aksiyalar narx indeksi. 2022-yil 13-iyuldan hisoblanadi, baza — 1000 punkt.',
 			howToRead: 'Bozor tor, shuning uchun indeks alohida qimmatli qogʻozlar bilan bitimlarga sezgir.'
 		}
 	}
