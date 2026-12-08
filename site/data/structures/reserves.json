@@ -7,7 +7,7 @@
   "url": "https://cbu.uz/ru/statistics/intlreserves/5137026/",
   "file": "https://cbu.uz/upload/medialibrary/169/xtmljzm4yzypsn4ho9bwwv2jlta0zxdt/Reserves_IMF_rus-2026.xlsx"
  },
- "retrieved_at": "2026-12-08T04:57:30.511Z",
+ "retrieved_at": "2026-12-08T05:05:41.144Z",
  "items": [
   {
    "key": "gold",
@@ -23,108 +23,6 @@
   }
  ],
  "history": [
-  {
-   "period": "2019-12",
-   "gold": 16.33,
-   "fx": 12.47,
-   "sdr": 0.37
-  },
-  {
-   "period": "2020-03",
-   "gold": 17.45,
-   "fx": 12.45,
-   "sdr": 0.36
-  },
-  {
-   "period": "2020-06",
-   "gold": 19.48,
-   "fx": 12.48,
-   "sdr": 0.36
-  },
-  {
-   "period": "2020-09",
-   "gold": 18.6,
-   "fx": 14.49,
-   "sdr": 0.37
-  },
-  {
-   "period": "2020-10",
-   "gold": 19.04,
-   "fx": 13.94,
-   "sdr": 0.37
-  },
-  {
-   "period": "2020-11",
-   "gold": 18.46,
-   "fx": 14.06,
-   "sdr": 0.38
-  },
-  {
-   "period": "2020-12",
-   "gold": 20.22,
-   "fx": 14.3,
-   "sdr": 0.38
-  },
-  {
-   "period": "2021-03",
-   "gold": 19.28,
-   "fx": 13.02,
-   "sdr": 0.38
-  },
-  {
-   "period": "2021-06",
-   "gold": 20.23,
-   "fx": 13.54,
-   "sdr": 0.38
-  },
-  {
-   "period": "2021-10",
-   "gold": 21.67,
-   "fx": 12.42,
-   "sdr": 1.12
-  },
-  {
-   "period": "2021-11",
-   "gold": 20.44,
-   "fx": 13.2,
-   "sdr": 1.11
-  },
-  {
-   "period": "2021-12",
-   "gold": 20.95,
-   "fx": 13.08,
-   "sdr": 1.11
-  },
-  {
-   "period": "2022-03",
-   "gold": 20.88,
-   "fx": 13.17,
-   "sdr": 1.1
-  },
-  {
-   "period": "2022-10",
-   "gold": 21.01,
-   "fx": 10.29,
-   "sdr": 1.02
-  },
-  {
-   "period": "2022-11",
-   "gold": 22.46,
-   "fx": 9.93,
-   "sdr": 1.04
-  },
-  {
-   "period": "2023-10",
-   "gold": 23.97,
-   "fx": 8.38,
-   "sdr": 0
-  },
-  {
-   "period": "2023-11",
-   "gold": 23.73,
-   "fx": 8.62,
-   "sdr": 0
-  },
   {
    "period": "2023-12",
    "gold": 24.63,
