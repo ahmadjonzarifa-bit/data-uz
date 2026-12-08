@@ -14,6 +14,11 @@
 
 	let { items }: { items: Latest[] } = $props();
 
+	// сколько плиток в ряду: без пустых клеток — неполный последний ряд растягивается на всю ширину
+	const n = $derived(items.length);
+	const cd = $derived(n <= 6 ? n : Math.ceil(n / 2)); // компьютер
+	const ct = $derived(n <= 4 ? n : n <= 6 ? 3 : 4); // планшет
+
 	// перекат числа у обновлённых сегодня
 	const tweens = untrack(() => items.map((l) => new Tween((l.last.published === TODAY ? l.prev.value : l.last.value) ?? 0, { duration: 800, easing: cubicOut })));
 	onMount(() => {
@@ -21,7 +26,7 @@
 	});
 </script>
 
-<div class="strip card rise">
+<div class="strip card rise" style:--cd={cd} style:--ct={ct}>
 	{#each items as l, i (l.ind.id)}
 		<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 		<div class="cell" onclick={() => goto(indHref(l.ind.id))}>
@@ -43,34 +48,39 @@
 
 <style>
 	.strip {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+		--c: var(--cd);
+		display: flex;
+		flex-wrap: wrap;
 		overflow: hidden;
 	}
 	.cell {
+		flex: 1 1 calc(100% / var(--c) - 1px);
 		padding: 16px 18px 12px;
 		min-width: 0;
 		cursor: pointer;
 		border-left: 1px solid var(--border);
+		border-top: 1px solid var(--border);
 		margin-left: -1px;
+		margin-top: -1px;
 		transition: background-color var(--dur-fast);
 	}
 	.cell:hover {
 		background: var(--muted);
 	}
 	.name {
-		display: flex;
-		align-items: center;
-		gap: 6px;
+		display: -webkit-box;
+		-webkit-box-orient: vertical;
+		-webkit-line-clamp: 2;
+		line-clamp: 2;
+		overflow: hidden;
 		font-size: 13px;
 		line-height: 18px;
 		color: var(--ink-3);
-		white-space: nowrap;
-		overflow: hidden;
-		text-overflow: ellipsis;
 	}
 	.live {
-		flex: none;
+		display: inline-block;
+		vertical-align: middle;
+		margin-left: 4px;
 		width: 6px;
 		height: 6px;
 		border-radius: 50%;
@@ -103,14 +113,17 @@
 	.row .meta {
 		white-space: nowrap;
 	}
+	@media (max-width: 1180px) {
+		.strip {
+			--c: var(--ct);
+		}
+	}
 	@media (max-width: 700px) {
 		.strip {
-			grid-template-columns: 1fr 1fr;
+			--c: 2;
 		}
 		.cell {
 			padding: 12px 12px 10px;
-			border-top: 1px solid var(--border);
-			margin-top: -1px;
 		}
 		.value {
 			font-size: 21px;

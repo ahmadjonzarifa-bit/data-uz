@@ -633,8 +633,10 @@
 		.s8 {
 			grid-column: span 12;
 		}
+		/* планшет: статистика одной строкой во всю ширину */
 		.stats {
-			grid-template-columns: repeat(2, minmax(110px, 1fr));
+			width: 100%;
+			grid-template-columns: repeat(4, minmax(0, 1fr));
 		}
 	}
 	@media (max-width: 700px) {
@@ -652,8 +654,41 @@
 		.spacer {
 			display: none;
 		}
+		/* телефон: три числа одной компактной строкой, график ближе к началу */
 		.stats {
 			width: 100%;
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+		.stats div:last-child {
+			display: none;
+		}
+		.stats div {
+			padding: 8px 10px;
+		}
+		.stats dt {
+			font-size: 11px;
+			line-height: 14px;
+		}
+		.stats dd {
+			font-size: 16px;
+			line-height: 22px;
+		}
+		.hero-in {
+			gap: var(--s4);
+		}
+		/* переключатели — одна лента с прокруткой вбок вместо трёх рядов */
+		.controls {
+			flex-wrap: nowrap;
+			overflow-x: auto;
+			scrollbar-width: none;
+			margin: 0 -16px var(--s3);
+			padding: 0 16px 2px;
+		}
+		.controls::-webkit-scrollbar {
+			display: none;
+		}
+		.controls > :global(*) {
+			flex: none;
 		}
 	}
 </style>

@@ -139,12 +139,55 @@
 	}
 	@media (max-width: 700px) {
 		.hide-s,
-		.theme {
-			display: none;
-		}
+		.theme,
 		.spark-h,
 		.spark {
-			width: 26%;
+			display: none;
+		}
+		table {
+			font-size: 14px;
+			margin: 0 -16px;
+			width: calc(100% + 32px);
+		}
+		th:first-child,
+		td:first-child {
+			padding-left: 16px;
+		}
+		th:nth-child(3),
+		td:nth-child(3) {
+			padding-right: 16px;
+		}
+		td {
+			padding-top: 9px;
+			padding-bottom: 9px;
+		}
+		.name {
+			display: -webkit-box;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: 2;
+			line-clamp: 2;
+			overflow: hidden;
+			max-width: calc(100vw - 256px);
+			line-height: 18px;
+		}
+		td.r :global(.chip) {
+			font-size: 12px;
+			padding-left: 6px;
+			padding-right: 6px;
+		}
+		td.v {
+			white-space: nowrap;
+		}
+		.today {
+			display: inline-block;
+			width: 6px;
+			height: 6px;
+			padding: 0;
+			margin-left: 4px;
+			vertical-align: middle;
+			border: 0;
+			background: var(--live);
+			font-size: 0;
 		}
 	}
 </style>

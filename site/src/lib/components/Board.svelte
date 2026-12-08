@@ -113,4 +113,19 @@
 		overflow: hidden;
 		text-overflow: ellipsis;
 	}
+	/* планшет и телефон: заголовок целиком, легенда и переключатели — строкой ниже */
+	@media (max-width: 1180px) {
+		header {
+			flex-wrap: wrap;
+			row-gap: 8px;
+		}
+		.title {
+			white-space: normal;
+		}
+	}
+	@media (max-width: 700px) {
+		.board {
+			padding: 16px 16px 12px;
+		}
+	}
 </style>

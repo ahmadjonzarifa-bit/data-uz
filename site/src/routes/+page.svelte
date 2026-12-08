@@ -27,6 +27,10 @@
 		(['all', 'money', 'fx', 'external', 'markets', 'peers'] as Filter[]).map((value) => ({ value, label: t(`f.${value}`) }))
 	);
 	const show = (...tags: Filter[]) => filter === 'all' || tags.includes(filter);
+	// телефон: в обзоре сначала главное, остальные графики — по кнопке
+	const overview = $derived(filter === 'all');
+	let more = $state(false);
+	const EXTRA_N = 11;
 	const has = (id: string) => !!BY_ID[id];
 
 	const OVERVIEW = ['usd_uzs', 'cpi_yoy', 'policy_rate', 'exports', 'retail', 'reserves'].filter(has);
@@ -110,7 +114,7 @@
 	<div in:fade={{ duration: 180 }}>
 		<KpiStrip items={kpis} />
 
-		<div class="grid">
+		<div class="grid" class:more>
 			{#if show('fx')}
 				<div class="cell s8">
 					<Board title={t('b.usd')} href={indHref('usd_uzs')} source={t('src.usd', { kind: t(usdCandles.by === 'week' ? 'kind.week' : 'kind.month') })} delay={60} class="hero-card">
@@ -129,7 +133,7 @@
 			{/if}
 
 			{#if show('peers', 'money')}
-				<div class="cell s4">
+				<div class="cell s4" class:extra={overview}>
 					<Board title={t('b.peersInfl')} href={indHref('cpi_yoy')} source={t('src.peersWB')} delay={90}>
 						<Dumbbell rows={peerInfl} unit="%" />
 					</Board>
@@ -176,8 +180,14 @@
 				</div>
 			{/if}
 
+			{#if overview}
+				<div class="cell s12 more-btn">
+					<button class="more" onclick={() => (more = !more)} aria-expanded={more}>{more ? t('home.less') : t('home.more', { n: EXTRA_N })}</button>
+				</div>
+			{/if}
+
 			{#if show('money')}
-				<div class="cell s6">
+				<div class="cell s6" class:extra={overview}>
 					<Board title={t('b.heat')} href={indHref('cpi_yoy')} source={t('src.heat')} delay={180}>
 						<Chart make={(k) => heatmapOption(k, { years: heatYears, values: heatValues, unit: '%' })} height={60 + heatYears.length * 40} label={t('b.heat')} />
 					</Board>
@@ -185,56 +195,56 @@
 			{/if}
 
 			{#if show('fx') && has('reserves')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.reservesY')} href={indHref('reserves')} source={t('src.months12', { src: BY_ID.reserves.source.short })} delay={210}>
 						<Chart make={(k) => barOption(k, { categories: reserves.map((p) => mShort(p.period)), series: [{ name: BY_ID.reserves.name, data: reserves.map((p) => p.value) }], unit: BY_ID.reserves.unit, highlightLast: true })} height={150} label={t('b.reservesY')} />
 					</Board>
 				</div>
 			{/if}
 			{#if show('external') && has('external_debt')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.debtY')} href={indHref('external_debt')} source={t('src.wbAnnual')} delay={240}>
 						<Chart make={(k) => barOption(k, { categories: debt.map((p) => p.period.slice(2)), series: [{ name: BY_ID.external_debt.name, data: debt.map((p) => p.value) }], unit: BY_ID.external_debt.unit, highlightLast: true })} height={150} label={t('b.debtY')} />
 					</Board>
 				</div>
 			{/if}
 			{#if show('money') && has('monetization')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.monetY')} href={indHref('monetization')} source={t('src.wbAnnual')} delay={270}>
 						<Chart make={(k) => barOption(k, { categories: monet.map((p) => p.period.slice(2)), series: [{ name: BY_ID.monetization.name, data: monet.map((p) => p.value) }], unit: BY_ID.monetization.unit, highlightLast: true })} height={150} label={t('b.monetY')} />
 					</Board>
 				</div>
 			{/if}
 			{#if show('money') && has('m2')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.m2')} href={indHref('m2')} source={t('src.months12', { src: BY_ID.m2.source.short })} delay={285}>
 						<Chart make={(k) => barOption(k, { categories: m2.map((p) => mShort(p.period)), series: [{ name: BY_ID.m2.name, data: m2.map((p) => p.value) }], unit: BY_ID.m2.unit, highlightLast: true })} height={150} label={t('b.m2')} />
 					</Board>
 				</div>
 			{/if}
 			{#if show('fx') && has('gold')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.gold')} href={indHref('gold')} source={t('src.gold')} delay={290}>
 						<LineChart series={[{ name: BY_ID.gold.name, points: series('gold')! }]} freq="daily" decimals={1} unit={BY_ID.gold.unit} range="all" height={150} events={false} area />
 					</Board>
 				</div>
 			{/if}
 			{#if show('markets') && has('retail')}
-				<div class="cell s3">
+				<div class="cell s3" class:extra={overview}>
 					<Board title={t('b.retail')} href={indHref('retail')} source={t('src.months12', { src: BY_ID.retail.source.short })} delay={300}>
 						<Chart make={(k) => barOption(k, { categories: retail.map((p) => mShort(p.period)), series: [{ name: BY_ID.retail.name, data: retail.map((p) => p.value) }], unit: BY_ID.retail.unit, highlightLast: true })} height={150} label={t('b.retail')} />
 					</Board>
 				</div>
 			{/if}
 			{#if show('markets') && has('uzse_index')}
-				<div class="cell s8">
+				<div class="cell s8 t-half" class:extra={overview}>
 					<Board title={t('b.uzse')} href={indHref('uzse_index')} source={t('src.uzse')} delay={295}>
 						<LineChart series={[{ name: BY_ID.uzse_index.name, points: series('uzse_index')! }]} freq="daily" decimals={2} unit={BY_ID.uzse_index.unit} range="1y" height={190} events={false} area />
 					</Board>
 				</div>
 			{/if}
 			{#if show('fx') && resS}
-				<div class="cell s4">
+				<div class="cell s4" class:extra={overview}>
 					<Board title={t('b.reserves')} href={indHref('reserves')} source={t('src.resStruct', { period: monthYear(resS.period) })} delay={310}>
 						<div class="donut">
 							<div class="ring">
@@ -263,7 +273,7 @@
 
 			<div class="cell s4 side">
 				{#if show('external') && expS}
-					<Board title={t('b.exportStruct')} href={indHref('exports')} source={t('src.expStruct', { period: expPeriod })} delay={345} class="grow">
+					<Board title={t('b.exportStruct')} href={indHref('exports')} source={t('src.expStruct', { period: expPeriod })} delay={345} class={overview ? 'grow extra' : 'grow'}>
 						<Chart make={(k) => treemapOption(k, { items: expItems, unit: t('res.total') })} height={300} fill label={t('b.exportStruct')} />
 						<ul class="shares rows">
 							{#each expItems as it, i (i)}
@@ -423,6 +433,28 @@
 	.s8 {
 		grid-column: span 8;
 	}
+	.s12 {
+		grid-column: 1 / -1;
+	}
+	.more-btn {
+		display: none;
+	}
+	.more {
+		width: 100%;
+		height: 44px;
+		border: 1px solid var(--border);
+		border-radius: var(--r-control);
+		background: var(--card);
+		color: var(--ink);
+		font: inherit;
+		font-size: 14px;
+		font-weight: 500;
+		cursor: pointer;
+		transition: border-color var(--dur-fast);
+	}
+	.more:hover {
+		border-color: var(--border-strong);
+	}
 
 	.figure {
 		display: flex;
@@ -524,17 +556,35 @@
 		line-height: 20px;
 	}
 
+	/* планшет: две колонки; доски парами, без пустых мест */
 	@media (max-width: 1180px) {
 		.grid {
 			grid-template-columns: repeat(6, minmax(0, 1fr));
 		}
-		.s3 {
-			grid-column: span 3;
-		}
+		.s3,
 		.s4,
 		.s6,
+		.t-half {
+			grid-column: span 3;
+		}
 		.s8 {
 			grid-column: span 6;
+		}
+		.s8.t-half {
+			grid-column: span 3;
+		}
+		/* структура экспорта во всю ширину: график и список рядом; календарь — полосой ниже */
+		.side {
+			grid-column: span 6;
+		}
+		.side > :global(.board.grow .body) {
+			display: grid;
+			grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+			align-items: center;
+			column-gap: 24px;
+		}
+		.side .shares.rows {
+			margin-top: 0;
 		}
 	}
 	@media (max-width: 700px) {
@@ -545,12 +595,31 @@
 		.s3,
 		.s4,
 		.s6,
-		.s8 {
+		.s8,
+		.s8.t-half,
+		.side {
 			grid-column: span 1;
 		}
+		.side {
+			flex-direction: column;
+		}
+		.side > :global(.board.grow .body) {
+			display: flex;
+			flex-direction: column;
+		}
+		.side .shares.rows {
+			margin-top: 14px;
+		}
+		.more-btn {
+			display: flex;
+		}
+		.grid:not(.more) .extra,
+		.grid:not(.more) :global(.extra) {
+			display: none;
+		}
 		h1 {
-			font-size: 30px;
-			line-height: 36px;
+			font-size: 26px;
+			line-height: 32px;
 		}
 		.hero {
 			padding: 24px 0 18px;

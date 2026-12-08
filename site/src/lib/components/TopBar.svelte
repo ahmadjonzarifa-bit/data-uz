@@ -123,6 +123,12 @@
 		border-color: var(--border-strong);
 		color: var(--ink);
 	}
+	/* телефон: шапка уезжает при прокрутке — экран отдан данным */
+	@media (max-width: 700px) {
+		.top {
+			position: relative;
+		}
+	}
 	@media (max-width: 860px) {
 		.bar {
 			padding: 0 var(--s4);
