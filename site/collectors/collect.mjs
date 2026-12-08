@@ -10,6 +10,7 @@ import ExcelJS from 'exceljs';
 const DATA = path.resolve(import.meta.dirname, '..', 'data');
 const SERIES = path.join(DATA, 'series');
 const PEERS = path.join(DATA, 'peers');
+const STRUCT = path.join(DATA, 'structures');
 const START = '2016-01-01';
 // честное название клиента; без слова «collector» — его отклоняет фильтр сайта биржи
 const UA = { 'User-Agent': 'data.uz/1.0 (open economic data dashboard)', Accept: 'application/json, text/html, */*' };
@@ -237,6 +238,84 @@ async function uzse() {
 	return `${n} торговых дней с ${first}, последний ${pts.at(-1).period} = ${pts.at(-1).value}`;
 }
 
+// ---------- ЦБ: международные резервы помесячно (шаблон МВФ) ----------
+const RES_LIST = (y) => `https://cbu.uz/ru/statistics/intlreserves/?arFilter_ff%5BSECTION_ID%5D=3493&year=${y}&month=12&set_filter=Y`;
+const cellText = (v) => (v?.richText ? v.richText.map((r) => r.text).join('') : typeof v === 'string' ? v : '').trim();
+const addMonth = (d, n) => new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + n, 1));
+/** Лист «Rus»: строка с датами (остаток на 1-е число), строки показателей ищутся по подписи */
+function parseReserves(wb) {
+	const ws = wb.worksheets[0];
+	let cols = null;
+	const rows = {};
+	const want = { total: /^[AА]\.\s*Официальные резервные активы/, fx: /^(\(1\))?\s*Резервы в иностранной валюте/, imf: /Резервная позиция в МВФ/, sdr: /^(\(3\))?\s*СДР/, gold: /^(\(4\))?\s*Золото$/ };
+	ws.eachRow((row) => {
+		const vals = row.values;
+		if (!cols) {
+			const ds = [];
+			for (let j = 2; j < vals.length; j++) if (vals[j] instanceof Date) ds.push([j, vals[j]]);
+			if (ds.length >= 2) cols = ds;
+			return;
+		}
+		const label = cellText(row.getCell(1).value) || cellText(row.getCell(2).value);
+		for (const [k, re] of Object.entries(want)) if (!rows[k] && re.test(label)) rows[k] = row;
+	});
+	if (!cols || !rows.total) return [];
+	// даты: в части файлов день и месяц переставлены (2023-01-11 = 1 ноября); встречаются опечатки в годе
+	let ds = cols.map(([, d]) => (d.getUTCDate() !== 1 ? new Date(Date.UTC(d.getUTCFullYear(), d.getUTCDate() - 1, 1)) : new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1))));
+	for (let i = 1; i < ds.length; i++) {
+		const bad = ds[i] <= ds[i - 1] || (i + 1 < ds.length && ds[i] >= ds[i + 1] && ds[i + 1] > ds[i - 1]);
+		if (bad) ds[i] = addMonth(ds[i - 1], 1);
+	}
+	const num = (row, j) => {
+		const v = row?.getCell(j).value;
+		const n = Number(v?.result ?? v);
+		return v == null || v === '' || !Number.isFinite(n) ? null : n;
+	};
+	return cols
+		.map(([j], i) => ({ period: addMonth(ds[i], -1).toISOString().slice(0, 7), total: num(rows.total, j), fx: num(rows.fx, j), imf: num(rows.imf, j), sdr: num(rows.sdr, j), gold: num(rows.gold, j) }))
+		.filter((p) => p.total != null);
+}
+async function cbuReserves() {
+	const file = path.join(SERIES, 'reserves.json');
+	const old = await readJson(file);
+	const y = NOW.getUTCFullYear();
+	// первая загрузка — все годы; дальше — текущий и прошлый
+	const years = old?.frequency === 'monthly' ? [y - 1, y] : Array.from({ length: y - 2017 }, (_, i) => 2018 + i);
+	const by = new Map();
+	let lastFile = null;
+	for (const yr of years) {
+		const ids = [...new Set((await get(RES_LIST(yr), 'text')).match(/\/ru\/statistics\/intlreserves\/\d+\//g) ?? [])];
+		for (const rel of ids.reverse()) {
+			const href = (await get('https://cbu.uz' + rel, 'text')).match(/href="([^"]+\.xlsx?)"/)?.[1];
+			if (!href) continue;
+			const url = new URL(href, 'https://cbu.uz').href;
+			const wb = new ExcelJS.Workbook();
+			try {
+				await wb.xlsx.load(await get(url, 'buffer'));
+			} catch {
+				continue; // старый формат .xls — пропускаем
+			}
+			const pts = parseReserves(wb);
+			for (const p of pts) by.set(p.period, p);
+			if (pts.length) lastFile = { page: 'https://cbu.uz' + rel, file: url };
+		}
+	}
+	const all = [...by.values()].sort((a, b) => a.period.localeCompare(b.period));
+	if (!all.length) throw new Error('нет данных в файлах');
+	if (old && old.frequency !== 'monthly') await writeFile(file, 'null'); // раньше был годовой ряд Всемирного банка
+	const source = { name: CBU.name, url: lastFile.page, file: lastFile.file };
+	const n = await saveSeries('reserves', { unit: 'млрд $', frequency: 'monthly', source, note: 'Официальные резервные активы по шаблону МВФ. Значение на 1-е число месяца отнесено к концу предыдущего месяца.' }, all.map((p) => ({ period: p.period, value: +(p.total / 1000).toFixed(2), status: 'final', published: null })));
+	const last = all.at(-1);
+	const b = (v) => +((v ?? 0) / 1000).toFixed(2);
+	await writeJson(path.join(STRUCT, 'reserves.json'), {
+		id: 'reserves', unit: 'млрд $', period: last.period, source, retrieved_at: RETRIEVED,
+		items: [{ key: 'gold', value: b(last.gold) }, { key: 'fx', value: b(last.fx) }, { key: 'sdr', value: b((last.sdr ?? 0) + (last.imf ?? 0)) }],
+		history: all.filter((p) => p.gold != null).map((p) => ({ period: p.period, gold: b(p.gold), fx: b(p.fx), sdr: b((p.sdr ?? 0) + (p.imf ?? 0)) }))
+	});
+	return `${n} мес., последнее ${last.period} = ${b(last.total)} млрд $ (золото ${b(last.gold)}, валюта ${b(last.fx)})`;
+}
+
+
 // ---------- Статагентство (SIAT) ----------
 const STAT = (id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
 async function siatRow(id, pick) {
@@ -283,6 +362,25 @@ async function siatTrade() {
 	return `экспорт ${a}, импорт ${b}, сальдо ${c} мес.`;
 }
 
+/** Структура экспорта по разделам МСТК (товары + услуги), нарастающим итогом с начала года, млн $ */
+async function siatExportStructure() {
+	const rows = await get('https://siat.stat.uz/api/sdmx/3082/table/');
+	const val = (r, key) => {
+		const x = r.data.find((d) => key in d);
+		const v = x?.[key];
+		return v == null || v === '' ? null : +v;
+	};
+	const keys = rows[0].data.map((d) => Object.keys(d)[0]).filter((k) => rows.every((r) => val(r, k) != null));
+	const key = keys.at(-1);
+	if (!key) throw new Error('нет значений');
+	const [y, m] = key.split('-M');
+	const prevKey = `${+y - 1}-M${m}`;
+	const items = rows.map((r) => ({ code: String(r.code), name_ru: r.name_ru, value: +val(r, key).toFixed(1), prev: val(r, prevKey) })).sort((a, b) => b.value - a.value);
+	const total = items.reduce((s, i) => s + i.value, 0);
+	await writeJson(path.join(STRUCT, 'exports.json'), { id: 'exports', unit: 'млн $', period: monthKey(key), months: +m, basis: 'нарастающим итогом с начала года', classifier: 'МСТК-2008 (SITC Rev. 4), разделы; 99 — услуги', source: STAT(3082), retrieved_at: RETRIEVED, total: +total.toFixed(1), items });
+	return `${monthKey(key)}: ${items.length} разделов, всего ${(total / 1000).toFixed(1)} млрд долл.`;
+}
+
 async function siatRetail() {
 	const pts = decumulate(await siatRow(2699, (r) => /Республика Узбекистан/.test(r.name_ru)), 1e6);
 	const n = await saveSeries('retail', { unit: 'трлн сум', frequency: 'monthly', source: STAT(2699), note: 'Объём розничной торговли; месячные значения = разность нарастающих итогов' }, pts);
@@ -303,7 +401,6 @@ const WBSRC = (code) => ({ name: 'Всемирный банк, World Development
 async function worldBank() {
 	const out = [];
 	const series = [
-		['reserves', 'FI.RES.TOTL.CD', 'млрд $', 1e9, 2],
 		['external_debt', 'DT.DOD.DECT.CD', 'млрд $', 1e9, 2],
 		['monetization', 'FM.LBL.BMNY.GD.ZS', '% ВВП', 1, 1]
 	];
@@ -350,8 +447,8 @@ async function calendar() {
 }
 
 // ---------- запуск ----------
-const JOBS = { cbuRates, policyRate, cbuM2, cbuGold, uzse, siatCpi, siatTrade, siatRetail, worldBank, calendar };
-const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], cbuM2: ['m2'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
+const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
+const STALE_ON_FAIL = { cbuRates: ['usd_uzs', 'rub_uzs'], policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
 const only = process.argv.slice(2);
 const report = { retrieved_at: RETRIEVED, sources: {} };
 const prev = await readJson(path.join(DATA, 'build.json'), { sources: {} });

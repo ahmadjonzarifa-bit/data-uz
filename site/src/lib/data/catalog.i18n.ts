@@ -131,18 +131,18 @@ export const IND_TR: Record<string, IndTr> = {
 			name: 'International reserves',
 			short: 'Reserves, $ bn',
 			unit: '$ bn',
-			freqLabel: 'annual, end of year',
+			freqLabel: 'monthly, end of month',
 			code: 'RESERVES',
-			definition: 'Foreign currency assets and monetary gold controlled by the central bank and available to support the exchange rate and the balance of payments.',
+			definition: 'Official reserve assets (IMF template): monetary gold, foreign currency, SDRs and the IMF reserve position. Controlled by the central bank and available to support the exchange rate and the balance of payments.',
 			howToRead: 'Adequacy is measured in months of imports: the threshold is at least 3 months. Gold makes up a large share of Uzbekistan’s reserves.'
 		},
 		uz: {
 			name: 'Xalqaro zaxiralar',
 			short: 'Zaxiralar, mlrd $',
 			unit: 'mlrd $',
-			freqLabel: 'har yili, yil oxirida',
+			freqLabel: 'har oy, oy oxirida',
 			code: 'ZAXIRALAR',
-			definition: 'Markaziy bank nazorat qiladigan va kursni hamda toʻlov balansini qoʻllab-quvvatlash uchun foydalana oladigan valyuta aktivlari va monetar oltin.',
+			definition: 'Rasmiy zaxira aktivlari (XVJ shabloni): monetar oltin, xorijiy valyuta, SDR va XVJdagi zaxira pozitsiyasi. Markaziy bank ularni kursni hamda toʻlov balansini qoʻllab-quvvatlash uchun ishlata oladi.',
 			howToRead: 'Yetarlilik import oylari bilan baholanadi: chegara — kamida 3 oy. Oʻzbekiston zaxiralarining katta qismi — oltin.'
 		}
 	},

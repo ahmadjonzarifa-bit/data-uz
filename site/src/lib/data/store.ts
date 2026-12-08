@@ -54,3 +54,18 @@ export const CALENDAR_SOURCE: string = calendar.source;
 
 /** Решения ЦБ по основной ставке: с какой даты действует значение */
 export const RATE_DECISIONS: { from: string; value: number; source: string }[] = rateDecisions.decisions;
+
+/** Структуры (доли): резервы ЦБ по видам активов, экспорт по разделам МСТК */
+export interface Structure {
+	id: string;
+	unit: string;
+	period: string;
+	months?: number;
+	total?: number;
+	source: { name: string; url: string; dataset?: number | string; file?: string };
+	retrieved_at: string;
+	items: { key?: string; code?: string; name_ru?: string; value: number; prev?: number | null }[];
+}
+const STRUCT_FILES = import.meta.glob<Structure>('../../../data/structures/*.json', { eager: true, import: 'default' });
+const STRUCTS: Record<string, Structure> = Object.fromEntries(Object.values(STRUCT_FILES).map((f) => [f.id, f]));
+export const structure = (id: string): Structure | null => STRUCTS[id] ?? null;

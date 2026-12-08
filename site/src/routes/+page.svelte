@@ -3,9 +3,10 @@
 	import { fade } from 'svelte/transition';
 	import { BY_ID, COUNTRIES, INDICATORS, type Country, type ThemeId } from '#lib/data/catalog.ts';
 	import { latest } from '#lib/data/analytics.ts';
-	import { CALENDAR, PEERS_CPI, RATE_DECISIONS, series, type Point } from '#lib/data/store.ts';
-	import { date, monthTiny, num } from '#lib/data/format.ts';
-	import { barOption, candleOption, comboOption, heatmapOption, toCandles } from '#lib/charts/theme.ts';
+	import { CALENDAR, PEERS_CPI, RATE_DECISIONS, series, structure, type Point } from '#lib/data/store.ts';
+	import { date, monthTiny, monthYear, num } from '#lib/data/format.ts';
+	import { barOption, candleOption, colors, comboOption, donutOption, heatmapOption, toCandles, treemapOption } from '#lib/charts/theme.ts';
+	import { ui } from '#lib/state.svelte.ts';
 	import Board from '#lib/components/Board.svelte';
 	import KpiStrip from '#lib/components/KpiStrip.svelte';
 	import Chart from '#lib/components/Chart.svelte';
@@ -14,7 +15,7 @@
 	import Dumbbell from '#lib/components/Dumbbell.svelte';
 	import Delta from '#lib/components/Delta.svelte';
 	import LineChart from '#lib/components/LineChart.svelte';
-	import { t } from '#lib/i18n.svelte.ts';
+	import { t, type Key } from '#lib/i18n.svelte.ts';
 	import { exportAll } from '#lib/data/excel.ts';
 
 	type Filter = ThemeId | 'all' | 'peers';
@@ -62,7 +63,25 @@
 	const ex = tail(series('exports'));
 	const im = tail(series('imports'));
 	const retail = tail(series('retail'));
-	const reserves = tail(series('reserves'), 10);
+	const reserves = tail(series('reserves'));
+
+	// структуры: резервы ЦБ по видам активов, экспорт по разделам МСТК
+	const K = $derived(colors(ui.theme === 'dark'));
+	const resS = structure('reserves');
+	const resTotal = resS ? resS.items.reduce((sum, i) => sum + i.value, 0) : 0;
+	const resItems = $derived(resS ? resS.items.map((i) => ({ name: t(`res.${i.key}` as Key), value: i.value })) : []);
+	const expS = structure('exports');
+	const expItems = $derived.by(() => {
+		if (!expS) return [];
+		// крупные разделы отдельно, остальные — одной плиткой, чтобы подписи читались
+		const top = expS.items.slice(0, 5);
+		const rest = expS.items.slice(5).reduce((sum, i) => sum + i.value, 0);
+		const out = top.map((i) => ({ name: t(`sitc.${i.code}` as Key), value: +(i.value / 1000).toFixed(2) }));
+		if (rest > 0) out.push({ name: t('sitc.rest'), value: +(rest / 1000).toFixed(2) });
+		return out;
+	});
+	const expTotal = $derived(expItems.reduce((sum, i) => sum + i.value, 0));
+	const expPeriod = $derived(expS ? `${monthTiny(0)}–${monthTiny((expS.months ?? 12) - 1)} ${expS.period.slice(0, 4)}` : '');
 	const debt = tail(series('external_debt'), 10);
 	const monet = tail(series('monetization'), 10);
 	const m2 = tail(series('m2'));
@@ -167,8 +186,8 @@
 
 			{#if show('fx') && has('reserves')}
 				<div class="cell s3">
-					<Board title={t('b.reservesY')} href={indHref('reserves')} source={t('src.wbAnnual')} delay={210}>
-						<Chart make={(k) => barOption(k, { categories: reserves.map((p) => p.period.slice(2)), series: [{ name: BY_ID.reserves.name, data: reserves.map((p) => p.value) }], unit: BY_ID.reserves.unit, highlightLast: true })} height={150} label={t('b.reservesY')} />
+					<Board title={t('b.reservesY')} href={indHref('reserves')} source={t('src.months12', { src: BY_ID.reserves.source.short })} delay={210}>
+						<Chart make={(k) => barOption(k, { categories: reserves.map((p) => mShort(p.period)), series: [{ name: BY_ID.reserves.name, data: reserves.map((p) => p.value) }], unit: BY_ID.reserves.unit, highlightLast: true })} height={150} label={t('b.reservesY')} />
 					</Board>
 				</div>
 			{/if}
@@ -200,13 +219,6 @@
 					</Board>
 				</div>
 			{/if}
-			{#if show('markets') && has('uzse_index')}
-				<div class="cell s6">
-					<Board title={t('b.uzse')} href={indHref('uzse_index')} source={t('src.uzse')} delay={295}>
-						<LineChart series={[{ name: BY_ID.uzse_index.name, points: series('uzse_index')! }]} freq="daily" decimals={2} unit={BY_ID.uzse_index.unit} range="1y" height={170} events={false} area />
-					</Board>
-				</div>
-			{/if}
 			{#if show('markets') && has('retail')}
 				<div class="cell s3">
 					<Board title={t('b.retail')} href={indHref('retail')} source={t('src.months12', { src: BY_ID.retail.source.short })} delay={300}>
@@ -214,6 +226,31 @@
 					</Board>
 				</div>
 			{/if}
+			{#if show('markets') && has('uzse_index')}
+				<div class="cell s8">
+					<Board title={t('b.uzse')} href={indHref('uzse_index')} source={t('src.uzse')} delay={295}>
+						<LineChart series={[{ name: BY_ID.uzse_index.name, points: series('uzse_index')! }]} freq="daily" decimals={2} unit={BY_ID.uzse_index.unit} range="1y" height={190} events={false} area />
+					</Board>
+				</div>
+			{/if}
+			{#if show('fx') && resS}
+				<div class="cell s4">
+					<Board title={t('b.reserves')} href={indHref('reserves')} source={t('src.resStruct', { period: monthYear(resS.period) })} delay={310}>
+						<div class="donut">
+							<div class="ring">
+								<Chart make={(k) => donutOption(k, { items: resItems, decimals: 2, unit: t('res.total') })} height={168} label={t('b.reserves')} />
+								<div class="center"><b>{num(resTotal, 1)}</b><span>{t('res.total')}</span></div>
+							</div>
+							<ul class="shares">
+								{#each resItems as it, i (i)}
+									<li><i style:background={K.cats[i]}></i><span>{it.name}</span><b>{num((it.value / resTotal) * 100, 0)}%</b></li>
+								{/each}
+							</ul>
+						</div>
+					</Board>
+				</div>
+			{/if}
+
 
 			<div class="cell s8">
 				<Board title={t('b.all')} delay={330}>
@@ -224,7 +261,17 @@
 				</Board>
 			</div>
 
-			<div class="cell s4">
+			<div class="cell s4 side">
+				{#if show('external') && expS}
+					<Board title={t('b.exportStruct')} href={indHref('exports')} source={t('src.expStruct', { period: expPeriod })} delay={345} class="grow">
+						<Chart make={(k) => treemapOption(k, { items: expItems, unit: t('res.total') })} height={300} label={t('b.exportStruct')} />
+						<ul class="shares rows">
+							{#each expItems as it, i (i)}
+								<li><i style:background={K.cats[i]}></i><span>{it.name}</span><em>{num(it.value, 1)} {t('res.total')}</em><b>{num((it.value / expTotal) * 100, 0)}%</b></li>
+							{/each}
+						</ul>
+					</Board>
+				{/if}
 				<Board title={t('b.calendar')} delay={360}>
 					{#if rateNow}<p class="meta now">{t('cal.lastDecision', { value: num(rateNow.value, rateNow.value % 1 ? 1 : 0), date: date(rateNow.from) })}</p>{/if}
 					<ul class="cal">
@@ -284,6 +331,84 @@
 	}
 	.s3 {
 		grid-column: span 3;
+	}
+	.side {
+		flex-direction: column;
+		gap: var(--gap);
+	}
+	.side > :global(.board) {
+		flex: 0 0 auto;
+	}
+	.side > :global(.board.grow) {
+		flex: 1 1 auto;
+	}
+	.donut {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+		align-items: center;
+		gap: var(--s4, 16px);
+	}
+	.ring {
+		position: relative;
+	}
+	.ring .center {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		pointer-events: none;
+	}
+	.ring .center b {
+		font-size: 22px;
+		font-weight: 600;
+		letter-spacing: -0.02em;
+		font-variant-numeric: tabular-nums;
+	}
+	.ring .center span {
+		font-size: 11px;
+		color: var(--ink-3);
+	}
+	.shares {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		gap: 10px;
+		font-size: 13px;
+	}
+	.shares li {
+		display: grid;
+		grid-template-columns: 10px 1fr auto;
+		align-items: center;
+		gap: 8px;
+		color: var(--ink-2);
+	}
+	.shares i {
+		width: 10px;
+		height: 10px;
+		border-radius: 3px;
+	}
+	.shares.rows {
+		margin-top: 14px;
+		gap: 8px;
+	}
+	.shares.rows li {
+		grid-template-columns: 10px 1fr auto 40px;
+	}
+	.shares em {
+		font-style: normal;
+		color: var(--ink-3);
+		font-variant-numeric: tabular-nums;
+	}
+	.shares.rows b {
+		text-align: right;
+	}
+	.shares b {
+		font-weight: 600;
+		color: var(--ink);
+		font-variant-numeric: tabular-nums;
 	}
 	.s4 {
 		grid-column: span 4;
