@@ -226,18 +226,18 @@
 		<div class="cell s8">
 			<Board>
 				<div class="controls">
-					<Switch options={ranges} bind:value={range} label={t('r.label')} />
+					<Switch options={ranges} bind:value={range} label={t('r.label')} track="range" />
 					{#if ind.yoy}
-						<Switch options={[{ value: 'level', label: t('level') }, { value: 'yoy', label: t('yoy') }]} bind:value={transform} label={t('transform')} />
+						<Switch options={[{ value: 'level', label: t('level') }, { value: 'yoy', label: t('yoy') }]} bind:value={transform} label={t('transform')} track="transform" />
 					{/if}
 					{#if ZONES[ind.id]}
 						<label class="check"><input type="checkbox" bind:checked={zonesOn} /> {t('thresholds')}</label>
 					{/if}
 					<span class="spacer"></span>
 					{#if view === 'chart'}
-						<Switch options={[{ value: 'main', label: ind.freq === 'daily' && transform === 'level' ? t('candles') : t('bars') }, { value: 'area', label: t('area') }]} bind:value={kind} label={t('chartType')} />
+						<Switch options={[{ value: 'main', label: ind.freq === 'daily' && transform === 'level' ? t('candles') : t('bars') }, { value: 'area', label: t('area') }]} bind:value={kind} label={t('chartType')} track="chart_kind" />
 					{/if}
-					<Switch options={[{ value: 'chart', label: t('chart') }, { value: 'table', label: t('table') }]} bind:value={view} label={t('view')} />
+					<Switch options={[{ value: 'chart', label: t('chart') }, { value: 'table', label: t('table') }]} bind:value={view} label={t('view')} track="view" />
 				</div>
 				{#if view === 'chart' && kind === 'main'}
 					<Chart id="main-{ind.id}" title="{ind.short}{transform === 'yoy' ? ', ' + t('yoy') : ''}" source={pubLine(ind.source.name)} make={mainMake} height={380} label="{ind.name}: {withUnit(l.last.value, ind)}" />
@@ -295,16 +295,16 @@
 				</dl>
 				<div class="cite-head">
 					<span class="label">{t('cite')}</span>
-					<Switch small options={formats} bind:value={ui.citeFormat} label={t('citeFormat')} />
+					<Switch small options={formats} bind:value={ui.citeFormat} label={t('citeFormat')} track="cite_format" />
 				</div>
 				<blockquote>{citeText}</blockquote>
-				<button class="primary" onclick={copy}><Icon name="copy" size={16} />{copied ? t('copied') : t('copy')}</button>
+				<button class="primary" data-track="cite_copy" onclick={copy}><Icon name="copy" size={16} />{copied ? t('copied') : t('copy')}</button>
 				<div class="exports">
-					<button disabled={view !== 'chart'} onclick={() => exportPNG(`main-${ind.id}`, `data-uz_${ind.id}`)}>PNG</button>
-					<button disabled={view !== 'chart'} onclick={() => exportSVG(`main-${ind.id}`, `data-uz_${ind.id}`)}>SVG</button>
-					<button onclick={() => download(`data-uz_${ind.id}.csv`, csv(ind, raw))}>CSV</button>
-					<button class="xl" onclick={downloadXlsx} disabled={xlsBusy}>{xlsBusy ? '…' : t('dl.excel')}</button>
-					<button onclick={copyLink}>{linkCopied ? t('copied') : t('link')}</button>
+					<button data-track="png" disabled={view !== 'chart'} onclick={() => exportPNG(`main-${ind.id}`, `data-uz_${ind.id}`)}>PNG</button>
+					<button data-track="svg" disabled={view !== 'chart'} onclick={() => exportSVG(`main-${ind.id}`, `data-uz_${ind.id}`)}>SVG</button>
+					<button data-track="csv" onclick={() => download(`data-uz_${ind.id}.csv`, csv(ind, raw))}>CSV</button>
+					<button class="xl" data-track="excel" onclick={downloadXlsx} disabled={xlsBusy}>{xlsBusy ? '…' : t('dl.excel')}</button>
+					<button data-track="link_copy" onclick={copyLink}>{linkCopied ? t('copied') : t('link')}</button>
 				</div>
 			</Board>
 		</div>

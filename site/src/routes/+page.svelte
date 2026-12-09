@@ -107,7 +107,7 @@
 
 <section class="hero">
 	<h1>{t('home.title')} <span class="accent">{t('home.accent')}</span></h1>
-	<Switch options={FILTERS} bind:value={filter} label={t('f.label')} />
+	<Switch options={FILTERS} bind:value={filter} label={t('f.label')} track="filter" />
 </section>
 
 {#key filter}
@@ -119,7 +119,7 @@
 				<div class="cell s8">
 					<Board title={t('b.usd')} href={indHref('usd_uzs')} source={t('src.usd', { kind: t(usdCandles.by === 'week' ? 'kind.week' : 'kind.month') })} delay={60} class="hero-card">
 						{#snippet actions()}
-							<Switch small options={[{ value: '6m', label: t('r.6m') }, { value: '1y', label: t('r.1y') }, { value: '3y', label: t('r.3y') }, { value: 'all', label: t('r.all') }]} bind:value={usdRange} label={t('r.label')} />
+							<Switch small options={[{ value: '6m', label: t('r.6m') }, { value: '1y', label: t('r.1y') }, { value: '3y', label: t('r.3y') }, { value: 'all', label: t('r.all') }]} bind:value={usdRange} label={t('r.label')} track="usd_range" />
 						{/snippet}
 						<div class="figure">
 							<span class="big">{num(usd.last.value, 2)}</span>
@@ -182,7 +182,7 @@
 
 			{#if overview}
 				<div class="cell s12 more-btn">
-					<button class="more" onclick={() => (more = !more)} aria-expanded={more}>{more ? t('home.less') : t('home.more', { n: EXTRA_N })}</button>
+					<button class="more" data-track={more ? 'home_less' : 'home_more'} onclick={() => (more = !more)} aria-expanded={more}>{more ? t('home.less') : t('home.more', { n: EXTRA_N })}</button>
 				</div>
 			{/if}
 
@@ -265,7 +265,7 @@
 			<div class="cell s8">
 				<Board title={t('b.all')} delay={330}>
 					{#snippet actions()}
-						<button class="xls" onclick={downloadAll} disabled={xlsBusy}>{xlsBusy ? t('dl.preparing') : t('dl.allExcel')}</button>
+						<button class="xls" data-track="excel_all" onclick={downloadAll} disabled={xlsBusy}>{xlsBusy ? t('dl.preparing') : t('dl.allExcel')}</button>
 					{/snippet}
 					<Watchlist theme={filter === 'all' || filter === 'peers' ? 'all' : filter} />
 				</Board>

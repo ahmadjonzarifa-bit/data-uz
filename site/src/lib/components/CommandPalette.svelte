@@ -4,6 +4,7 @@
 	import { goto } from '$app/navigation';
 	import { ui } from '#lib/state.svelte.ts';
 	import { INDICATORS, THEMES } from '#lib/data/catalog.ts';
+	import { trackSearch } from '#lib/track.ts';
 
 	let q = $state('');
 	let active = $state(0);
@@ -27,6 +28,11 @@
 			active = 0;
 			queueMicrotask(() => input?.focus());
 		}
+	});
+
+	// что ищут (и что не находят) — для раздела «Поиск» в админке
+	$effect(() => {
+		if (ui.palette) trackSearch(q, items.length - (q.trim() ? 0 : 1));
 	});
 
 	function go(href: string) {

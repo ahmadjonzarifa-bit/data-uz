@@ -2,7 +2,7 @@
 	// Вкладки как у Stanbase: серая подложка, выбранная — белая «плитка» с рамкой; плавно перетекает
 	import { tick } from 'svelte';
 
-	let { options, value = $bindable(), label, small = false }: { options: { value: T; label: string }[]; value: T; label: string; small?: boolean } =
+	let { options, value = $bindable(), label, small = false, track }: { options: { value: T; label: string }[]; value: T; label: string; small?: boolean; track?: string } =
 		$props();
 
 	let wrap: HTMLDivElement;
@@ -26,10 +26,10 @@
 	});
 </script>
 
-<div class="switch" class:small bind:this={wrap} role="radiogroup" aria-label={label}>
+<div class="switch" class:small bind:this={wrap} role="radiogroup" aria-label={label} data-track={track}>
 	<span class="drop" class:ready={pos.ready} style:left="{pos.left}px" style:width="{pos.width}px" aria-hidden="true"></span>
 	{#each options as o}
-		<button role="radio" aria-checked={value === o.value} class:on={value === o.value} onclick={() => (value = o.value)}>
+		<button role="radio" data-value={String(o.value)} aria-checked={value === o.value} class:on={value === o.value} onclick={() => (value = o.value)}>
 			{o.label}
 		</button>
 	{/each}

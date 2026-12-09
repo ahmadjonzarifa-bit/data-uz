@@ -11,16 +11,16 @@
 	<div class="bar">
 		<a class="brand" href={homeHref()} aria-label={t('top.home')}>data<span>.uz</span></a>
 		<span class="sp"></span>
-		<button class="search" onclick={() => (ui.palette = true)}>
+		<button class="search" data-track="search_open" onclick={() => (ui.palette = true)}>
 			<Icon name="search" size={15} />
 			<span>{t('top.search')}</span>
 		</button>
-		<div class="langs" role="radiogroup" aria-label={t('lang')}>
+		<div class="langs" role="radiogroup" aria-label={t('lang')} data-track="lang">
 			{#each LANGS as l}
-				<button role="radio" aria-checked={i18n.lang === l.value} class:on={i18n.lang === l.value} onclick={() => ui.setLang(l.value)}>{l.label}</button>
+				<button role="radio" data-value={l.value} aria-checked={i18n.lang === l.value} class:on={i18n.lang === l.value} onclick={() => ui.setLang(l.value)}>{l.label}</button>
 			{/each}
 		</div>
-		<button class="round" onclick={() => ui.toggleTheme()} aria-label={ui.theme === 'dark' ? t('theme.light') : t('theme.dark')} title={ui.theme === 'dark' ? t('theme.light') : t('theme.dark')}>
+		<button class="round" data-track="theme_toggle" onclick={() => ui.toggleTheme()} aria-label={ui.theme === 'dark' ? t('theme.light') : t('theme.dark')} title={ui.theme === 'dark' ? t('theme.light') : t('theme.dark')}>
 			<Icon name={ui.theme === 'dark' ? 'sun' : 'moon'} size={16} />
 		</button>
 	</div>
