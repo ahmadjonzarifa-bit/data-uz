@@ -40,7 +40,7 @@ create table if not exists public.admins (
 create or replace function public.is_admin() returns boolean
 language sql stable security definer set search_path = public as $$
 	select exists (select 1 from public.admins where lower(email) = lower(auth.jwt() ->> 'email'));
-$;
+$$;
 grant execute on function public.is_admin() to authenticated;
 
 -- ---------- доступ ----------
@@ -83,3 +83,4 @@ end $$;
 
 -- ---------- последний шаг (вручную, со своей почтой) ----------
 -- insert into public.admins (email) values ('ваша@почта');
+-- Вход в админку — по ссылке из письма: Authentication → URL Configuration → Site URL = адрес админки.

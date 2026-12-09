@@ -1,5 +1,5 @@
 <script lang="ts">
-	// Оболочка админки: вход по почте и паролю (пользователь создаётся в Supabase), меню разделов слева
+	// Оболочка админки: вход по ссылке из письма (без пароля), меню разделов слева
 	// (на телефоне — лентой сверху), тёмная тема. Доступ только у почт из таблицы admins.
 	import '@fontsource-variable/inter';
 	import '#lib/global.css';
@@ -16,7 +16,7 @@
 	let admin = $state<boolean | null>(null);
 	let loading = $state(true);
 	let email = $state('');
-	let password = $state('');
+	let sent = $state(false);
 	let error = $state('');
 	let theme = $state<'light' | 'dark'>('light');
 
@@ -38,22 +38,22 @@
 		});
 		const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => {
 			session = s;
-			if (!s) admin = null;
+			if (s) checkAdmin();
+			else admin = null;
 		});
 		return () => sub.subscription.unsubscribe();
 	});
 
+	// вход по ссылке: Supabase присылает письмо, ссылка возвращает сюда уже вошедшим
 	async function login(e: SubmitEvent) {
 		e.preventDefault();
 		error = '';
-		const { data, error: err } = await supabase.auth.signInWithPassword({ email, password });
+		const { error: err } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin } });
 		if (err) {
-			error = err.message === 'Invalid login credentials' ? 'Неверная почта или пароль' : err.message;
+			error = /rate limit/i.test(err.message) ? 'Слишком много писем подряд — попробуйте через несколько минут' : err.message;
 			return;
 		}
-		session = data.session;
-		await checkAdmin();
-		password = '';
+		sent = true;
 	}
 
 	function toggleTheme() {
@@ -82,10 +82,15 @@
 	<div class="center">
 		<form class="card box" onsubmit={login}>
 			<div class="brand">data<span>.uz</span> <em>админка</em></div>
-			<label>Почта<input type="email" bind:value={email} autocomplete="username" required /></label>
-			<label>Пароль<input type="password" bind:value={password} autocomplete="current-password" required /></label>
-			{#if error}<p class="err">{error}</p>{/if}
-			<button class="primary" type="submit">Войти</button>
+				{#if sent}
+				<p>Письмо со ссылкой для входа отправлено на <b>{email}</b>. Откройте его на этом устройстве.</p>
+				<button type="button" onclick={() => (sent = false)}>Другая почта</button>
+			{:else}
+				<label>Почта<input type="email" bind:value={email} autocomplete="email" required /></label>
+				{#if error}<p class="err">{error}</p>{/if}
+				<button class="primary" type="submit">Получить ссылку для входа</button>
+				<p class="meta">Пароль не нужен: придёт письмо со ссылкой.</p>
+			{/if}
 		</form>
 	</div>
 {:else if admin === false}
