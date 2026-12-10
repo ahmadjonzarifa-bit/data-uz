@@ -479,8 +479,157 @@ async function cbuBanks() {
 	return `${months.length} мес. просмотрено, банков ${list.length}, последнее: активы ${lastA?.value ?? '—'} трлн сум (${lastA?.period ?? '—'}), NPL ${sector.npl.at(-1)?.value ?? '—'}%, ROE ${sector.roe.at(-1)?.value ?? '—'}%`;
 }
 
+// ---------- Нефть и газ: годовые отчёты АО на openinfo.uz ----------
+// Единый портал корпоративной информации: АО раскрывают годовой отчёт по НСБУ (баланс — форма 1,
+// финансовые результаты — форма 2, сведения об аудиторе). Портал отдаёт их через открытый API в JSON.
+// Суммы в отчётах — в тысячах сумов; храним в млрд сум.
+const OI_API = 'https://new-api.openinfo.uz/api/v2';
+// id на портале → название по-русски (узбекское латиницей берём из портала)
+const OIL_GAS = {
+	735: 'Узбекнефтегаз', 702: 'Узтрансгаз', 817: 'Худудгазтаъминот', 375: 'Еростигаз', 736: 'Сарбон-Нефтегаз',
+	739: 'Узташкинефтгаз', 534: 'УзЛИТИнефтгаз', 559: 'Махсусэнергогаз', 560: 'Нефть таъминот', 155: 'Узнефтгазкудуктаъмирлаш',
+	153: 'Бухоронефтгазпармалаш', 438: 'Кукон НГПИ', 220: 'Нефть ва газ кудукларини синаш', 225: 'Нефть ва газ ишлаб чикаришни таъмирлаш',
+	224: 'Муборакнефтгазтранс', 226: 'Муборакнефтгазмонтаж', 147: 'Бухоронефтгазавтонакл', 131: 'Нефтгазкурилиштаъмир',
+	132: 'Нефтгазтадкикот', 133: 'Бухорогазсаноаткурилиш', 198: 'Кашкадарё нефть-газ курилиш ва таъмирлаш',
+	199: 'Кашкадарёнефтгазсаноаткурилиш', 216: 'Кашкадарёнефтгазишчитаъминот', 482: 'Юггазстрой', 558: 'Узнефтгазинформатика',
+	590: 'Электрогаз', 603: 'Газавтоматика', 614: 'Тошнефтегазкурилиш', 737: 'Трансгазмахсускурилиш'
+};
+// вид аудиторского заключения: в портале — свободный текст на трёх языках
+function auditOpinion(raw = '') {
+	const s = raw.toLowerCase();
+	if (/оговорк|shartli/.test(s)) return 'qualified';
+	if (/отриц|салбий|salbiy/.test(s)) return 'adverse';
+	if (/отказ|rad etish/.test(s)) return 'disclaimer';
+	if (/полож|полаж|ижобий|ijobiy|достовер/.test(s)) return 'unmodified';
+	return null; // текст не говорит о виде мнения — показываем как есть
+}
+const oiNum = (row, k) => {
+	const v = parseFloat(row?.[k]);
+	return Number.isFinite(v) ? v / 1e6 : null; // тыс. сум → млрд сум
+};
+const r3 = (v) => (v == null ? null : Math.round(v * 1000) / 1000);
+function oiReport(j, rid, pub) {
+	const bs = Object.fromEntries((j.balance_sheet_report ?? []).map((x) => [x.tnum, x]));
+	const fr = Object.fromEntries((j.financial_results_report ?? []).map((x) => [x.tnum, x]));
+	const pl = (t) => (fr[t] ? (oiNum(fr[t], 'value3') ?? 0) - (oiNum(fr[t], 'value4') ?? 0) : null);
+	const debt = ['570', '580', '730', '740'].reduce((s, t) => s + (oiNum(bs[t], 'value2') ?? 0), 0);
+	const m = {
+		revenue: oiNum(fr['010'], 'value3'),
+		revenue_prev: oiNum(fr['010'], 'value1'),
+		op_profit: pl('100'),
+		net_profit: pl('270'),
+		assets: oiNum(bs['400'], 'value2'),
+		assets0: oiNum(bs['400'], 'value1'),
+		equity: oiNum(bs['480'], 'value2'),
+		equity0: oiNum(bs['480'], 'value1'),
+		liabilities: oiNum(bs['770'], 'value2'),
+		debt
+	};
+	const empty = !m.assets && !m.revenue; // общество сдало форму с нулями
+	const a = (j.audition_result_report ?? [])[0];
+	const file = a?.conclusion_file ? (/^https?:/.test(a.conclusion_file) ? a.conclusion_file : 'https://openinfo.uz/media/' + encodeURI(a.conclusion_file)) : null;
+	return {
+		rid,
+		pub: pub.slice(0, 10),
+		ry: j.reporting_year ?? null,
+		empty,
+		...(empty ? {} : Object.fromEntries(Object.entries(m).map(([k, v]) => [k, r3(v)]))),
+		audit: a
+			? { firm: (a.org_name ?? '').replace(/\s+/g, ' ').trim() || null, opinion: auditOpinion(a.conclusion_type), raw: (a.conclusion_type ?? '').replace(/\s+/g, ' ').trim() || null, date: a.conclusion_date ?? null, auditor: (a.auditor_name ?? '').trim() || null, file }
+			: null
+	};
+}
+// Год отчёта: в портале поле «отчётный год» часто пустое или неверное (дата заполнения, будущий год).
+// Надёжно — только «ГГГГ-12-31» не позже года до публикации; иначе год публикации − 1.
+// Если на один год пришлось два отчёта: более ранний, чья выручка или активы совпадают с «прошлым годом»
+// в другом, — это отчёт за предыдущий год; иначе это повторная подача, остаётся последняя.
+function assignYears(reps) {
+	const close = (a, b) => a > 0 && b > 0 && Math.abs(a - b) / Math.max(a, b) <= 0.005;
+	for (const r of reps) {
+		const py = +r.pub.slice(0, 4);
+		const ry = /^\d{4}-12-31/.test(r.ry ?? '') ? +r.ry.slice(0, 4) : null;
+		r.firm = ry != null && ry <= py - 1;
+		r.year = r.firm ? ry : py - 1;
+		r.dropped = false;
+	}
+	for (let guard = 0; guard < 50; guard++) {
+		const live = reps.filter((r) => !r.dropped);
+		const byYear = Map.groupBy(live, (r) => r.year);
+		const dup = [...byYear.values()].find((g) => g.length > 1);
+		if (!dup) break;
+		dup.sort((a, b) => +b.firm - +a.firm || +!b.empty - +!a.empty || b.pub.localeCompare(a.pub));
+		const [keep, ...rest] = dup;
+		for (const o of rest) {
+			const pred = !o.firm && (close(o.revenue, keep.revenue_prev) || close(o.assets, keep.assets0));
+			if (pred && o.year - 1 >= +o.pub.slice(0, 4) - 4) o.year -= 1;
+			else o.dropped = true;
+		}
+	}
+	return reps;
+}
+async function pool(items, n, fn) {
+	const out = [];
+	let i = 0;
+	await Promise.all(Array.from({ length: n }, async () => {
+		while (i < items.length) {
+			const k = i++;
+			out[k] = await fn(items[k]);
+		}
+	}));
+	return out;
+}
+async function openinfoOilGas() {
+	const file = path.join(STRUCT, 'oilgas.json');
+	const old = await readJson(file);
+	const cache = new Map((old?.companies ?? []).flatMap((c) => (c.reports ?? []).map((r) => [r.rid, r])));
+	let fetched = 0;
+	const companies = [];
+	for (const [id, ru] of Object.entries(OIL_GAS)) {
+		try {
+			const org = await get(`${OI_API}/organizations/organizations/${id}/`);
+			const list = (await get(`${OI_API}/reports/unified-financial-reports/?page=1&page_size=200&organization=${id}`)).results ?? [];
+			const annual = list.filter((r) => r.properties?.report_type === 'annual' && r.properties?.org_type === 'jsc');
+			const reports = await pool(annual, 4, async (r) => {
+				const rid = String(r.report_link.split('/').pop());
+				if (cache.has(rid)) return { ...cache.get(rid) };
+				fetched++;
+				return oiReport(await get(`${OI_API}/reports/jsc/annual/${rid}/`), rid, r.pub_date);
+			});
+			assignYears(reports);
+			const years = {};
+			for (const r of reports.filter((r) => !r.dropped)) years[r.year] = r.rid;
+			companies.push({
+				id: +id,
+				ru,
+				uz: (org.short_name_text || org.full_name_text || '').replace(/["“”«»]/g, '').replace(/\s+AJ$|\s+АJ$/i, '').split(/[;,]/)[0].trim(),
+				inn: org.inn ?? null,
+				ticker: org.exchange_ticket_name ?? null,
+				quarters: list.filter((r) => r.properties?.report_type === 'quarter').length,
+				ifrs: list.filter((r) => r.report_type === 'MSFO' && r.pdf_url).map((r) => ({ pub: r.pub_date.slice(0, 10), url: r.pdf_url })),
+				years,
+				reports: reports.map(({ firm, dropped, ...r }) => ({ ...r, dropped }))
+			});
+		} catch (e) {
+			console.warn('  openinfo:', id, ru, e.message);
+			const prevC = old?.companies?.find((c) => c.id === +id);
+			if (prevC) companies.push(prevC);
+		}
+	}
+	if (!companies.length) throw new Error('портал не ответил');
+	await writeJson(file, {
+		id: 'oilgas',
+		unit: 'млрд сум',
+		source: { name: 'Единый портал корпоративной информации', url: 'https://openinfo.uz/' },
+		retrieved_at: RETRIEVED,
+		companies
+	});
+	const withYear = (y) => companies.filter((c) => c.years[y]).length;
+	const lastY = Math.max(...companies.flatMap((c) => Object.keys(c.years).map(Number)));
+	return `компаний ${companies.length}, новых отчётов ${fetched}; за ${lastY} — ${withYear(lastY)}, за ${lastY - 1} — ${withYear(lastY - 1)}`;
+}
+
 // ---------- Статагентство (SIAT) ----------
-const STAT = (id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
+const STAT =(id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
 async function siatRow(id, pick) {
 	const rows = await get(`https://siat.stat.uz/api/sdmx/${id}/table/`);
 	const row = rows.find(pick) ?? rows[0];
@@ -610,7 +759,7 @@ async function calendar() {
 }
 
 // ---------- запуск ----------
-const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuBanks, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
+const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuBanks, openinfoOilGas, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
 const STALE_ON_FAIL = { cbuRates: Object.values(RATES), policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuBanks: ['bank_assets', 'bank_loans', 'bank_deposits', 'bank_capital', 'bank_npl', 'bank_car', 'bank_roe'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
 const only = process.argv.slice(2);
 const report = { retrieved_at: RETRIEVED, sources: {} };

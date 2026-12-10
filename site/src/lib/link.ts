@@ -7,3 +7,5 @@ export const homeHref = () => r('/');
 export const indHref = (id: string) => r(`/i/${id}`);
 export const banksHref = () => r('/sectors/banks');
 export const bankHref = (slug: string) => r(`/sectors/banks/${slug}`);
+export const oilGasHref = () => r('/sectors/oil-gas');
+export const ogHref = (slug: string) => r(`/sectors/oil-gas/${slug}`);

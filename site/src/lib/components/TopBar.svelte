@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { banksHref, homeHref } from '#lib/link.ts';
+	import { banksHref, homeHref, oilGasHref } from '#lib/link.ts';
 	import { page } from '$app/state';
 	// Шапка во всю ширину: логотип (единственный акцент — «.uz»), поиск, тема. Под ней — бегущая строка.
 	import { ui } from '#lib/state.svelte.ts';
@@ -17,6 +17,7 @@
 			<a class="nav" class:on={page.route.id?.startsWith('/sectors/banks')} href={banksHref()} data-track="nav_banks"
 				>{t('nav.banks')}</a
 			>
+			<a class="nav" class:on={page.route.id?.startsWith('/sectors/oil-gas')} href={oilGasHref()} data-track="nav_oilgas">{t('nav.oilgas')}</a>
 		</nav>
 		<span class="sp"></span>
 		<button class="search" data-track="search_open" onclick={() => (ui.palette = true)}>
