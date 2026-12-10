@@ -1,0 +1,13 @@
+# Временная проверка: отвечает ли API openinfo.uz серверам GitHub. Удалить после проверки.
+name: Probe openinfo
+on:
+  push:
+    branches: [industries]
+    paths: ['.github/workflows/probe-openinfo.yml']
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sS -m 30 -A 'data.uz/1.0 (open economic data dashboard)' -o r.json -w 'HTTP %{http_code} in %{time_total}s\n' https://new-api.openinfo.uz/api/v2/reports/jsc/annual/6182/ || true
+          head -c 200 r.json; echo
