@@ -7,7 +7,7 @@
   "url": "https://uzse.uz/"
  },
  "note": "Индекс UPI биржи «Тошкент», рассчитывается с 2022-07-13 (база 1000).",
- "retrieved_at": "2026-12-10T05:07:27.643Z",
+ "retrieved_at": "2026-12-10T19:36:31.020Z",
  "status": "ok",
  "points": [
   {
@@ -6609,6 +6609,12 @@
    "value": 1942.13,
    "status": "final",
    "published": "2026-12-09"
+  },
+  {
+   "period": "2026-12-10",
+   "value": 1937.08,
+   "status": "final",
+   "published": "2026-12-10"
   }
  ]
 }
