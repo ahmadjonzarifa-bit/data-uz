@@ -48,9 +48,9 @@
 	async function login(e: SubmitEvent) {
 		e.preventDefault();
 		error = '';
-		const { error: err } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin } });
+		const { error: err } = await supabase.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin, shouldCreateUser: false } });
 		if (err) {
-			error = /rate limit/i.test(err.message) ? 'Слишком много писем подряд — попробуйте через несколько минут' : err.message;
+			error = /rate limit/i.test(err.message) ? 'Слишком много писем подряд — попробуйте через несколько минут' : /signups not allowed|not found|otp_disabled/i.test(err.message) ? 'Эта почта не зарегистрирована в админке' : err.message;
 			return;
 		}
 		sent = true;
