@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { homeHref } from '#lib/link.ts';
+	import { homeHref, sectorsHref } from '#lib/link.ts';
 	// Шапка во всю ширину: логотип (единственный акцент — «.uz»), поиск, тема. Под ней — бегущая строка.
 	import { ui } from '#lib/state.svelte.ts';
 	import Icon from './Icon.svelte';
@@ -10,6 +10,7 @@
 <header class="top">
 	<div class="bar">
 		<a class="brand" href={homeHref()} aria-label={t('top.home')}>data<span>.uz</span></a>
+		<a class="nav" href={sectorsHref()} data-track="nav_sectors">{t('nav.sectors')}</a>
 		<span class="sp"></span>
 		<button class="search" data-track="search_open" onclick={() => (ui.palette = true)}>
 			<Icon name="search" size={15} />
@@ -28,6 +29,18 @@
 </header>
 
 <style>
+	.nav {
+		margin-left: 18px;
+		padding: 6px 10px;
+		border-radius: var(--r-control);
+		font-size: 14px;
+		font-weight: 500;
+		color: var(--ink-2);
+	}
+	.nav:hover {
+		background: var(--muted);
+		color: var(--ink);
+	}
 	.top {
 		position: sticky;
 		top: 0;
@@ -125,7 +138,19 @@
 	}
 	/* телефон: шапка уезжает при прокрутке — экран отдан данным */
 	@media (max-width: 700px) {
-		.top {
+		.nav {
+		margin-left: 18px;
+		padding: 6px 10px;
+		border-radius: var(--r-control);
+		font-size: 14px;
+		font-weight: 500;
+		color: var(--ink-2);
+	}
+	.nav:hover {
+		background: var(--muted);
+		color: var(--ink);
+	}
+	.top {
 			position: relative;
 		}
 	}

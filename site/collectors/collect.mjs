@@ -317,6 +317,168 @@ async function cbuReserves() {
 }
 
 
+// ---------- ЦБ: банковский сектор и банки, ежемесячно (PLAN.md, часть VI) ----------
+const BANK_LIST = (y, m) => `https://cbu.uz/ru/statistics/bankstats/?arFilter_ff%5BSECTION_ID%5D=3490&year=${y}&month=${m}&set_filter=Y`;
+const BANK_FILES = {
+	main: /основных показателях коммерческих банков/i, // по банкам: активы, кредиты, капитал, депозиты
+	npl: /проблемных кредитах/i, // по банкам: портфель, NPL, доля
+	car: /Достаточность собственного капитала банковского сектора/i,
+	profit: /Показатели доходности банковского сектора/i
+};
+const cellStr = (v) => (v?.richText ? v.richText.map((r) => r.text).join('') : v == null ? '' : String(v)).replace(/\s+/g, ' ').trim();
+const cellNum = (v) => {
+	const n = Number(v?.result ?? v);
+	return v == null || v === '' || !Number.isFinite(n) ? null : n;
+};
+
+/** выпуски месяца: заголовок → ссылка на страницу выпуска */
+async function bankReleases(y, m) {
+	const html = await get(BANK_LIST(y, m), 'text');
+	const out = {};
+	for (const [, href, title] of html.matchAll(/href="(\/ru\/statistics\/bankstats\/\d+\/)"[^>]*>\s*<div class="link_box__title">([^<]+)<\/div>/g)) {
+		const t = title.replace(/\s+/g, ' ');
+		for (const [k, re] of Object.entries(BANK_FILES)) if (!out[k] && re.test(t)) out[k] = 'https://cbu.uz' + href;
+	}
+	return out;
+}
+async function releaseSheet(page) {
+	const href = (await get(page, 'text')).match(/href="([^"]+\.xlsx)"/)?.[1];
+	if (!href) return null;
+	const wb = new ExcelJS.Workbook();
+	await wb.xlsx.load(await get(new URL(href, 'https://cbu.uz').href, 'buffer'));
+	return { ws: wb.worksheets[0], file: new URL(href, 'https://cbu.uz').href };
+}
+/** таблица по банкам: группа (гос / другие) берётся из строки-заголовка над банком */
+function perBank(ws, cols) {
+	const rows = [];
+	let group = null;
+	ws.eachRow((r) => {
+		const no = cellStr(r.getCell(1).value);
+		const name = cellStr(r.getCell(2).value);
+		if (/гос/i.test(no)) group = 'state';
+		else if (/Другие/i.test(no)) group = 'private';
+		if (!/^\d+$/.test(no) || !name) return;
+		const row = { name, group };
+		for (const [k, c] of Object.entries(cols)) row[k] = cellNum(r.getCell(c).value);
+		rows.push(row);
+	});
+	return rows;
+}
+const totalRow = (ws, cols) => {
+	let out = null;
+	ws.eachRow((r) => {
+		if (!out && /^Всего$/i.test(cellStr(r.getCell(1).value))) out = Object.fromEntries(Object.entries(cols).map(([k, c]) => [k, cellNum(r.getCell(c).value)]));
+	});
+	return out;
+};
+const rowByLabel = (ws, re, col) => {
+	let v = null;
+	ws.eachRow((r) => {
+		if (v == null && re.test(cellStr(r.getCell(1).value))) v = cellNum(r.getCell(col).value);
+	});
+	return v;
+};
+/** последняя дата в шапке («01.11.2026 г.») → период: конец предыдущего месяца */
+function headerPeriod(ws) {
+	let last = null;
+	ws.getRow(3).eachCell((c) => {
+		const m = cellStr(c.value).match(/(\d{2})\.(\d{2})\.(\d{4})/);
+		if (m) last = new Date(Date.UTC(+m[3], +m[2] - 2, 1)).toISOString().slice(0, 7);
+	});
+	return last;
+}
+
+async function cbuBanks() {
+	const file = path.join(STRUCT, 'banks.json');
+	const old = await readJson(file);
+	// первая загрузка — с января 2023; дальше — последние 3 месяца (ЦБ иногда публикует с опозданием)
+	const months = [];
+	const start = old ? new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth() - 2, 1)) : new Date(Date.UTC(2023, 0, 1));
+	for (let d = start; d <= NOW; d = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1))) months.push([d.getUTCFullYear(), d.getUTCMonth() + 1]);
+
+	const sector = { assets: [], loans: [], capital: [], deposits: [], npl: [], car: [], roe: [] };
+	const banks = new Map((old?.banks ?? []).map((b) => [b.name, b]));
+	const periods = new Set(old?.periods ?? []);
+	let source = old?.source ?? null;
+
+	for (const [y, m] of months) {
+		let rel;
+		try {
+			rel = await bankReleases(y, m);
+		} catch (e) {
+			console.warn('  банки: список', y, m, e.message);
+			continue;
+		}
+		if (!rel.main) continue;
+		const fallback = new Date(Date.UTC(y, m - 2, 1)).toISOString().slice(0, 7);
+		const pt = (period, value) => ({ period, value: value == null ? null : +value.toFixed(2), status: 'final', published: null });
+		try {
+			const main = await releaseSheet(rel.main);
+			if (main) {
+				const period = fallback;
+				const tot = totalRow(main.ws, { assets: 3, loans: 5, capital: 7, deposits: 9 });
+				if (tot) for (const k of ['assets', 'loans', 'capital', 'deposits']) sector[k].push(pt(period, tot[k] / 1000));
+				for (const b of perBank(main.ws, { assets: 3, loans: 5, capital: 7, deposits: 9 })) {
+					const cur = banks.get(b.name) ?? { name: b.name, group: b.group, series: {} };
+					cur.group = b.group ?? cur.group;
+					for (const k of ['assets', 'loans', 'capital', 'deposits']) (cur.series[k] ??= {})[period] = b[k] == null ? null : +b[k].toFixed(1);
+					banks.set(b.name, cur);
+				}
+				periods.add(period);
+				source = { name: CBU.name, url: rel.main, file: main.file };
+			}
+			if (rel.npl) {
+				const s = await releaseSheet(rel.npl);
+				if (s) {
+					const tot = totalRow(s.ws, { share: 5 });
+					if (tot?.share != null) sector.npl.push(pt(fallback, tot.share * 100));
+					for (const b of perBank(s.ws, { portfolio: 3, npl: 4, share: 5 })) {
+						const cur = banks.get(b.name) ?? { name: b.name, group: b.group, series: {} };
+						(cur.series.npl_share ??= {})[fallback] = b.share == null ? null : +(b.share * 100).toFixed(2);
+						banks.set(b.name, cur);
+					}
+				}
+			}
+			if (rel.car) {
+				const s = await releaseSheet(rel.car);
+				const period = s && (headerPeriod(s.ws) ?? fallback);
+				const v = s && rowByLabel(s.ws, /^Коэффициент достаточности капитала$/i, 4);
+				if (v != null) sector.car.push(pt(period, v * 100));
+			}
+			if (rel.profit) {
+				const s = await releaseSheet(rel.profit);
+				const period = s && (headerPeriod(s.ws) ?? fallback);
+				const v = s && rowByLabel(s.ws, /\(ROE\)/i, 3);
+				if (v != null) sector.roe.push(pt(period, v));
+			}
+		} catch (e) {
+			console.warn('  банки:', y, m, e.message);
+		}
+	}
+	if (!sector.assets.length && !old) throw new Error('нет выпусков');
+
+	const S = { name: CBU.name, url: 'https://cbu.uz/ru/statistics/bankstats/' };
+	const note = 'Данные ЦБ на 1-е число месяца отнесены к концу предыдущего месяца.';
+	const series = [
+		['bank_assets', 'assets', 'трлн сум'],
+		['bank_loans', 'loans', 'трлн сум'],
+		['bank_deposits', 'deposits', 'трлн сум'],
+		['bank_capital', 'capital', 'трлн сум'],
+		['bank_npl', 'npl', '%'],
+		['bank_car', 'car', '%'],
+		['bank_roe', 'roe', '%']
+	];
+	for (const [id, k, unit] of series) if (sector[k].length) await saveSeries(id, { unit, frequency: 'monthly', source: S, note }, sector[k]);
+
+	const list = [...banks.values()].sort((a, b) => {
+		const last = (x) => Object.entries(x.series.assets ?? {}).sort().at(-1)?.[1] ?? 0;
+		return last(b) - last(a);
+	});
+	await writeJson(file, { id: 'banks', unit: 'млрд сум', source, retrieved_at: RETRIEVED, periods: [...periods].sort(), banks: list });
+	const lastA = sector.assets.at(-1);
+	return `${months.length} мес. просмотрено, банков ${list.length}, последнее: активы ${lastA?.value ?? '—'} трлн сум (${lastA?.period ?? '—'}), NPL ${sector.npl.at(-1)?.value ?? '—'}%, ROE ${sector.roe.at(-1)?.value ?? '—'}%`;
+}
+
 // ---------- Статагентство (SIAT) ----------
 const STAT = (id) => ({ name: 'Агентство статистики при Президенте Республики Узбекистан', url: `https://siat.stat.uz/` , dataset: id });
 async function siatRow(id, pick) {
@@ -448,8 +610,8 @@ async function calendar() {
 }
 
 // ---------- запуск ----------
-const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
-const STALE_ON_FAIL = { cbuRates: Object.values(RATES), policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
+const JOBS = { cbuRates, policyRate, cbuM2, cbuReserves, cbuBanks, cbuGold, uzse, siatCpi, siatTrade, siatExportStructure, siatRetail, worldBank, calendar };
+const STALE_ON_FAIL = { cbuRates: Object.values(RATES), policyRate: ['policy_rate'], cbuM2: ['m2'], cbuReserves: ['reserves'], cbuBanks: ['bank_assets', 'bank_loans', 'bank_deposits', 'bank_capital', 'bank_npl', 'bank_car', 'bank_roe'], cbuGold: ['gold'], uzse: ['uzse_index'], siatCpi: ['cpi_yoy'], siatTrade: ['exports', 'imports', 'trade_balance'], siatRetail: ['retail'] };
 const only = process.argv.slice(2);
 const report = { retrieved_at: RETRIEVED, sources: {} };
 const prev = await readJson(path.join(DATA, 'build.json'), { sources: {} });

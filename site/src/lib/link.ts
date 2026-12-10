@@ -5,3 +5,6 @@ import { resolve } from '$app/paths';
 const r = resolve as (p: string) => string;
 export const homeHref = () => r('/');
 export const indHref = (id: string) => r(`/i/${id}`);
+export const sectorsHref = () => r('/sectors');
+export const banksHref = () => r('/sectors/banks');
+export const bankHref = (slug: string) => r(`/sectors/banks/${slug}`);

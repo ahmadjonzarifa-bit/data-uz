@@ -7,7 +7,7 @@ import { hasSeries } from './store.ts';
 export type Freq = 'daily' | 'monthly' | 'quarterly' | 'annual';
 export type Direction = 'higher_better' | 'lower_better' | 'neutral';
 export type ChangeUnit = 'pct' | 'pp' | 'abs';
-export type ThemeId = 'money' | 'fx' | 'external' | 'government' | 'markets';
+export type ThemeId = 'money' | 'fx' | 'external' | 'government' | 'markets' | 'banks';
 export type Country = 'UZB' | 'KAZ' | 'RUS' | 'TJK' | 'KGZ' | 'TKM';
 
 export interface Source {
@@ -37,6 +37,7 @@ export interface Indicator {
 	derived?: string; // формула, если показатель расчётный
 	peers?: boolean;
 	yoy?: boolean; // доступно преобразование г/г
+	sector?: string; // раздел «Отрасли и компании»: показатель живёт на странице отрасли, не на главной
 	secondary?: boolean; // не выводится на главной (бегущая строка, плитки): только в таблице, поиске и на своей странице
 }
 
@@ -78,7 +79,8 @@ export const THEMES: { id: ThemeId; name: string }[] = [
 	{ id: 'fx', name: 'Валюта и резервы' },
 	{ id: 'external', name: 'Внешний сектор' },
 	{ id: 'government', name: 'Государство' },
-	{ id: 'markets', name: 'Рынки и потребление' }
+	{ id: 'markets', name: 'Рынки и потребление' },
+	{ id: 'banks', name: 'Банки' }
 ];
 
 export const COUNTRIES: Record<Country, { name: string; color: string }> = {
@@ -423,6 +425,129 @@ const ALL: Indicator[] = [
 		howToRead: 'Номинальный рост сравнивают с инфляцией: реальная динамика показывает потребительский спрос.',
 		related: ['cpi_yoy', 'm2'],
 		yoy: true
+	},
+	{
+		id: 'bank_assets',
+		name: 'Активы банковского сектора',
+		short: 'Активы банков, трлн сум',
+		theme: 'banks',
+		unit: 'трлн сум',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Совокупные активы всех коммерческих банков Узбекистана.',
+		howToRead: 'Рост активов быстрее номинального ВВП означает углубление банковской системы; важна структура — кредиты и ликвидные активы.',
+		related: ['bank_loans', 'bank_capital', 'm2'],
+		sector: 'banks',
+		yoy: true
+	},
+	{
+		id: 'bank_loans',
+		name: 'Кредитный портфель банков',
+		short: 'Кредиты банков, трлн сум',
+		theme: 'banks',
+		unit: 'трлн сум',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Остаток кредитов, выданных коммерческими банками.',
+		howToRead: 'Темп роста кредитов сравнивают с инфляцией и ростом депозитов: быстрый рост без депозитов повышает зависимость от внешнего и государственного фондирования.',
+		related: ['bank_deposits', 'bank_npl', 'policy_rate'],
+		sector: 'banks',
+		yoy: true
+	},
+	{
+		id: 'bank_deposits',
+		name: 'Депозиты в банках',
+		short: 'Депозиты, трлн сум',
+		theme: 'banks',
+		unit: 'трлн сум',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'neutral',
+		changeUnit: 'pct',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Остаток депозитов клиентов в коммерческих банках.',
+		howToRead: 'Главный источник фондирования банков; если кредитов больше, чем депозитов, кредиты финансируются и из других источников.',
+		related: ['bank_loans', 'm2', 'policy_rate'],
+		sector: 'banks',
+		yoy: true
+	},
+	{
+		id: 'bank_capital',
+		name: 'Капитал банков',
+		short: 'Капитал банков, трлн сум',
+		theme: 'banks',
+		unit: 'трлн сум',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'higher_better',
+		changeUnit: 'pct',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Собственный капитал коммерческих банков по балансу.',
+		howToRead: 'Запас прочности на случай убытков; сравнивают с активами и рисками — см. достаточность капитала.',
+		related: ['bank_car', 'bank_roe', 'bank_assets'],
+		sector: 'banks',
+		yoy: true
+	},
+	{
+		id: 'bank_npl',
+		name: 'Проблемные кредиты (NPL)',
+		short: 'Доля NPL, %',
+		theme: 'banks',
+		unit: '%',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'lower_better',
+		changeUnit: 'pp',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Доля проблемных кредитов (NPL) в кредитном портфеле коммерческих банков.',
+		howToRead: 'Рост доли NPL — сигнал ухудшения качества кредитов; смотрят вместе с темпом роста кредитов: быстрый рост портфеля временно «разбавляет» долю.',
+		related: ['bank_loans', 'bank_car', 'policy_rate'],
+		sector: 'banks'
+	},
+	{
+		id: 'bank_car',
+		name: 'Достаточность капитала банков',
+		short: 'Достаточность капитала, %',
+		theme: 'banks',
+		unit: '%',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'higher_better',
+		changeUnit: 'pp',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Коэффициент достаточности регулятивного капитала банковского сектора: капитал к активам, взвешенным по риску.',
+		howToRead: 'Показывает запас капитала на рискованные активы; снижение означает, что активы растут быстрее капитала.',
+		related: ['bank_capital', 'bank_npl', 'bank_roe'],
+		sector: 'banks'
+	},
+	{
+		id: 'bank_roe',
+		name: 'Рентабельность капитала банков (ROE)',
+		short: 'ROE банков, %',
+		theme: 'banks',
+		unit: '%',
+		freq: 'monthly',
+		freqLabel: 'ежемесячно, на конец месяца',
+		direction: 'higher_better',
+		changeUnit: 'pp',
+		decimals: 1,
+		source: SOURCES.cbu,
+		definition: 'Отношение чистой прибыли к совокупному капиталу банковского сектора по балансу, по данным ЦБ.',
+		howToRead: 'Сравнивают с инфляцией и основной ставкой; высокий ROE при растущих проблемных кредитах может означать недооценку рисков.',
+		related: ['bank_capital', 'bank_npl', 'policy_rate'],
+		sector: 'banks'
 	},
 	{
 		id: 'uzse_index',

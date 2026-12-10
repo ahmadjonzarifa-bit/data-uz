@@ -206,6 +206,132 @@ export const IND_TR: Record<string, IndTr> = {
 			howToRead: 'Oʻzbekistonning eng yirik savdo hamkorlaridan biri — Xitoy bilan savdo uchun muhim.'
 		}
 	},
+	bank_assets: {
+		en: {
+			name: 'Banking sector assets',
+			short: 'Bank assets, UZS trn',
+			unit: 'UZS trn',
+			freqLabel: 'monthly, end of month',
+			definition: 'Total assets of all commercial banks in Uzbekistan.',
+			howToRead: 'Assets growing faster than nominal GDP mean financial deepening; the structure matters — loans and liquid assets.'
+		},
+		uz: {
+			name: 'Bank sektori aktivlari',
+			short: 'Bank aktivlari, trln soʻm',
+			unit: 'trln soʻm',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Oʻzbekistondagi barcha tijorat banklarining jami aktivlari.',
+			howToRead: 'Aktivlarning nominal YaIMdan tezroq oʻsishi bank tizimining chuqurlashuvini bildiradi; tarkib — kreditlar va likvid aktivlar muhim.'
+		}
+	},
+	bank_loans: {
+		en: {
+			name: 'Bank loan portfolio',
+			short: 'Bank loans, UZS trn',
+			unit: 'UZS trn',
+			freqLabel: 'monthly, end of month',
+			definition: 'Outstanding loans issued by commercial banks.',
+			howToRead: 'Loan growth is compared with inflation and deposit growth: fast growth without deposits raises reliance on external and state funding.'
+		},
+		uz: {
+			name: 'Banklarning kredit portfeli',
+			short: 'Bank kreditlari, trln soʻm',
+			unit: 'trln soʻm',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Tijorat banklari bergan kreditlar qoldigʻi.',
+			howToRead: 'Kreditlar oʻsishi inflyatsiya va depozitlar oʻsishi bilan solishtiriladi: depozitlarsiz tez oʻsish tashqi va davlat moliyalashtirishiga bogʻliqlikni oshiradi.'
+		}
+	},
+	bank_deposits: {
+		en: {
+			name: 'Bank deposits',
+			short: 'Deposits, UZS trn',
+			unit: 'UZS trn',
+			freqLabel: 'monthly, end of month',
+			definition: 'Outstanding client deposits in commercial banks.',
+			howToRead: 'The main funding source for banks; when loans exceed deposits, lending is also funded from other sources.'
+		},
+		uz: {
+			name: 'Banklardagi depozitlar',
+			short: 'Depozitlar, trln soʻm',
+			unit: 'trln soʻm',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Tijorat banklaridagi mijozlar depozitlari qoldigʻi.',
+			howToRead: 'Banklarning asosiy moliyalashtirish manbai; kreditlar depozitlardan koʻp boʻlsa, kreditlar boshqa manbalardan ham moliyalashtiriladi.'
+		}
+	},
+	bank_capital: {
+		en: {
+			name: 'Bank capital',
+			short: 'Bank capital, UZS trn',
+			unit: 'UZS trn',
+			freqLabel: 'monthly, end of month',
+			definition: 'Balance-sheet equity of commercial banks.',
+			howToRead: 'A buffer against losses; compared with assets and risks — see capital adequacy.'
+		},
+		uz: {
+			name: 'Banklar kapitali',
+			short: 'Banklar kapitali, trln soʻm',
+			unit: 'trln soʻm',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Tijorat banklarining balans boʻyicha oʻz kapitali.',
+			howToRead: 'Zararlar uchun zaxira; aktivlar va xatarlar bilan solishtiriladi — kapital yetarliligiga qarang.'
+		}
+	},
+	bank_npl: {
+		en: {
+			name: 'Non-performing loans (NPL)',
+			short: 'NPL ratio, %',
+			unit: '%',
+			freqLabel: 'monthly, end of month',
+			definition: 'Share of non-performing loans (NPL) in commercial banks’ loan portfolio.',
+			howToRead: 'A rising NPL ratio signals worsening loan quality; read it with loan growth — fast portfolio growth temporarily dilutes the ratio.'
+		},
+		uz: {
+			name: 'Muammoli kreditlar (NPL)',
+			short: 'NPL ulushi, %',
+			unit: '%',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Tijorat banklari kredit portfelidagi muammoli kreditlar (NPL) ulushi.',
+			howToRead: 'NPL ulushining oʻsishi kreditlar sifati yomonlashayotganini bildiradi; kreditlar oʻsishi bilan birga oʻqiladi — portfelning tez oʻsishi ulushni vaqtincha kamaytiradi.'
+		}
+	},
+	bank_car: {
+		en: {
+			name: 'Bank capital adequacy',
+			short: 'Capital adequacy, %',
+			unit: '%',
+			freqLabel: 'monthly, end of month',
+			definition: 'Regulatory capital adequacy ratio of the banking sector: capital to risk-weighted assets.',
+			howToRead: 'Shows the capital buffer against risky assets; a decline means assets grow faster than capital.'
+		},
+		uz: {
+			name: 'Banklar kapitalining yetarliligi',
+			short: 'Kapital yetarliligi, %',
+			unit: '%',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'Bank sektorining regulyativ kapital yetarliligi koeffitsiyenti: kapitalning xatar boʻyicha tortilgan aktivlarga nisbati.',
+			howToRead: 'Xatarli aktivlar uchun kapital zaxirasini koʻrsatadi; pasayish aktivlar kapitaldan tezroq oʻsayotganini bildiradi.'
+		}
+	},
+	bank_roe: {
+		en: {
+			name: 'Bank return on equity (ROE)',
+			short: 'Bank ROE, %',
+			unit: '%',
+			freqLabel: 'monthly, end of month',
+			definition: 'Net profit to total balance-sheet capital of the banking sector, per the CBU.',
+			howToRead: 'Compared with inflation and the policy rate; high ROE alongside rising NPLs may signal underpriced risk.'
+		},
+		uz: {
+			name: 'Banklar kapitali rentabelligi (ROE)',
+			short: 'Banklar ROE, %',
+			unit: '%',
+			freqLabel: 'har oy, oy oxirida',
+			definition: 'MB maʼlumotlariga koʻra, sof foydaning bank sektori balans boʻyicha jami kapitaliga nisbati.',
+			howToRead: 'Inflyatsiya va asosiy stavka bilan solishtiriladi; muammoli kreditlar oʻsayotganda yuqori ROE xatarlar kam baholanganini bildirishi mumkin.'
+		}
+	},
 	rub_uzs: {
 		en: {
 			name: 'Russian ruble exchange rate',
@@ -413,7 +539,7 @@ export const IND_TR: Record<string, IndTr> = {
 export const RU_CODES: Record<string, string> = {
 	usd_uzs: 'USD/UZS', rub_uzs: 'RUB/UZS', eur_uzs: 'EUR/UZS', gbp_uzs: 'GBP/UZS', jpy_uzs: 'JPY/UZS', chf_uzs: 'CHF/UZS', cny_uzs: 'CNY/UZS', gold: 'ЗОЛОТО', uzse_index: 'UZSE', cpi_yoy: 'ИНФЛЯЦИЯ', policy_rate: 'СТАВКА ЦБ',
 	reserves: 'РЕЗЕРВЫ', m2: 'M2', monetization: 'МОНЕТИЗАЦИЯ', exports: 'ЭКСПОРТ', imports: 'ИМПОРТ', trade_balance: 'САЛЬДО',
-	external_debt: 'ВНЕШ. ДОЛГ', budget_balance: 'БЮДЖЕТ', retail: 'РОЗНИЦА'
+	external_debt: 'ВНЕШ. ДОЛГ', bank_assets: 'АКТИВЫ БАНКОВ', bank_loans: 'КРЕДИТЫ', bank_deposits: 'ДЕПОЗИТЫ', bank_capital: 'КАПИТАЛ БАНКОВ', bank_npl: 'NPL', bank_car: 'ДОСТ. КАПИТАЛА', bank_roe: 'ROE БАНКОВ', budget_balance: 'БЮДЖЕТ', retail: 'РОЗНИЦА'
 };
 
 export const SOURCE_TR: Record<string, IndTr> = {
@@ -444,7 +570,8 @@ export const THEME_TR: Record<string, IndTr> = {
 	fx: { en: { name: 'Currency & reserves' }, uz: { name: 'Valyuta va zaxiralar' } },
 	external: { en: { name: 'External sector' }, uz: { name: 'Tashqi sektor' } },
 	government: { en: { name: 'Government' }, uz: { name: 'Davlat' } },
-	markets: { en: { name: 'Markets & consumption' }, uz: { name: 'Bozorlar va isteʼmol' } }
+	markets: { en: { name: 'Markets & consumption' }, uz: { name: 'Bozorlar va isteʼmol' } },
+	banks: { en: { name: 'Banks' }, uz: { name: 'Banklar' } }
 };
 
 export const COUNTRY_TR: Record<string, IndTr> = {

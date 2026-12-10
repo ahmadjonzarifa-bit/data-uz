@@ -69,3 +69,28 @@ export interface Structure {
 const STRUCT_FILES = import.meta.glob<Structure>('../../../data/structures/*.json', { eager: true, import: 'default' });
 const STRUCTS: Record<string, Structure> = Object.fromEntries(Object.values(STRUCT_FILES).map((f) => [f.id, f]));
 export const structure = (id: string): Structure | null => STRUCTS[id] ?? null;
+
+/** Банки по данным ЦБ: история показателей каждого банка по месяцам (млрд сум; NPL — %) */
+export interface Bank {
+	name: string;
+	group: 'state' | 'private' | null;
+	series: Partial<Record<'assets' | 'loans' | 'capital' | 'deposits' | 'npl_share', Record<string, number | null>>>;
+}
+export interface BanksFile {
+	id: 'banks';
+	unit: string;
+	source: { name: string; url: string; file?: string } | null;
+	retrieved_at: string;
+	periods: string[];
+	banks: Bank[];
+}
+export const BANKS: BanksFile | null = (STRUCTS['banks'] as unknown as BanksFile) ?? null;
+
+/** короткий адрес банка латиницей: «Капитал банк» → kapital-bank */
+const TR: Record<string, string> = { а: 'a', б: 'b', в: 'v', г: 'g', д: 'd', е: 'e', ё: 'yo', ж: 'zh', з: 'z', и: 'i', й: 'y', к: 'k', л: 'l', м: 'm', н: 'n', о: 'o', п: 'p', р: 'r', с: 's', т: 't', у: 'u', ф: 'f', х: 'h', ц: 'ts', ч: 'ch', ш: 'sh', щ: 'sch', ъ: '', ы: 'y', ь: '', э: 'e', ю: 'yu', я: 'ya', ў: 'o', қ: 'q', ғ: 'g', ҳ: 'h' };
+export const bankSlug = (name: string) =>
+	name
+		.toLowerCase()
+		.replace(/[а-яёўқғҳ]/g, (c) => TR[c] ?? '')
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-|-$/g, '');

@@ -11,7 +11,8 @@
 	import Delta from './Delta.svelte';
 
 	let { theme = 'all' }: { theme?: ThemeId | 'all' } = $props();
-	const rows = INDICATORS.map((i) => latest(i.id));
+	// показатели отраслей живут на своих страницах («Отрасли и компании»)
+	const rows = INDICATORS.filter((i) => !i.sector).map((i) => latest(i.id));
 	const shown = $derived(theme === 'all' ? rows : rows.filter((r) => r.ind.theme === theme));
 </script>
 

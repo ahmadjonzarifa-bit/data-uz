@@ -1,0 +1,296 @@
+{
+ "id": "bank_capital",
+ "unit": "трлн сум",
+ "frequency": "monthly",
+ "source": {
+  "name": "Центральный банк Республики Узбекистан",
+  "url": "https://cbu.uz/ru/statistics/bankstats/"
+ },
+ "note": "Данные ЦБ на 1-е число месяца отнесены к концу предыдущего месяца.",
+ "retrieved_at": "2026-12-10T06:43:38.263Z",
+ "status": "ok",
+ "points": [
+  {
+   "period": "2022-12",
+   "value": 79.57,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-01",
+   "value": 80.69,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-02",
+   "value": 81.58,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-03",
+   "value": 82.85,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-04",
+   "value": 83.9,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-05",
+   "value": 84.77,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-06",
+   "value": 86.09,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-07",
+   "value": 86.35,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-08",
+   "value": 86.9,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-09",
+   "value": 89.03,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-10",
+   "value": 90.56,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-11",
+   "value": 92.48,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2023-12",
+   "value": 97.08,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-01",
+   "value": 98.48,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-02",
+   "value": 99.05,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-03",
+   "value": 100.71,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-04",
+   "value": 101.42,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-05",
+   "value": 102.75,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-06",
+   "value": 104.16,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-07",
+   "value": 105.16,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-08",
+   "value": 106.1,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-09",
+   "value": 109.17,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-10",
+   "value": 110.81,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-11",
+   "value": 112.99,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2024-12",
+   "value": 114.79,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-01",
+   "value": 116.11,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-02",
+   "value": 117.42,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-03",
+   "value": 120.76,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-04",
+   "value": 121.63,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-05",
+   "value": 121.49,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-06",
+   "value": 125.29,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-07",
+   "value": 126.96,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-08",
+   "value": 128.76,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-09",
+   "value": 130.39,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-10",
+   "value": 131.79,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-11",
+   "value": 133.12,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2025-12",
+   "value": 135.34,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-01",
+   "value": 136.88,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-02",
+   "value": 138.35,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-03",
+   "value": 141.49,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-04",
+   "value": 143.95,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-05",
+   "value": 145.51,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-06",
+   "value": 148.88,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-07",
+   "value": 150.56,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-08",
+   "value": 151.47,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-09",
+   "value": 152.95,
+   "status": "final",
+   "published": null
+  },
+  {
+   "period": "2026-10",
+   "value": 154.74,
+   "status": "final",
+   "published": null
+  }
+ ]
+}
