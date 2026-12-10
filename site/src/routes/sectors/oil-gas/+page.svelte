@@ -161,6 +161,10 @@
 
 	<div class="cell s12">
 		<Board title={t('og.rank', { year })} source="{src} · {t('og.bn')}" delay={120}>
+			<!-- тот же выбор года, что и вверху страницы: не нужно прокручивать обратно -->
+			{#snippet actions()}
+				<Switch options={yearOpts} bind:value={ys} label={t('og.year')} small track="og_year_table" />
+			{/snippet}
 			<div class="scroll">
 				<table>
 					<thead>
