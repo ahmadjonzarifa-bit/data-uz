@@ -2,7 +2,7 @@
 	// Банковский сектор: показатели сектора (ЦБ, ежемесячно) и рейтинг всех банков.
 	// Таблица сортируется по клику на заголовок; строка ведёт на карточку банка.
 	import { goto } from '$app/navigation';
-	import { bankHref, sectorsHref } from '#lib/link.ts';
+	import { bankHref, homeHref } from '#lib/link.ts';
 	import { BY_ID } from '#lib/data/catalog.ts';
 	import { latest } from '#lib/data/analytics.ts';
 	import { BANKS, bankSlug, hasSeries, series } from '#lib/data/store.ts';
@@ -79,7 +79,7 @@
 
 <svelte:head><title>{t('bk.title')} — data.uz</title></svelte:head>
 
-<a class="back" href={sectorsHref()}><span aria-hidden="true">←</span> {t('sec.title')}</a>
+<a class="back" href={homeHref()}><span aria-hidden="true">←</span> {t('back')}</a>
 
 <section class="head">
 	<h1>{t('bk.title')}</h1>

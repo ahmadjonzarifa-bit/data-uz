@@ -48,7 +48,7 @@
 <a class="back" href={banksHref()}><span aria-hidden="true">←</span> {t('bk.back')}</a>
 
 <div class="card hero">
-	<div class="label">{t('sec.banks')} · <span class="tag" class:state={b.group === 'state'}>{b.group === 'state' ? t('bk.state') : t('bk.private')}</span></div>
+	<div class="label">{t('nav.banks')} · <span class="tag" class:state={b.group === 'state'}>{b.group === 'state' ? t('bk.state') : t('bk.private')}</span></div>
 	<h1>{b.name}</h1>
 	<dl class="figs">
 		<div><dt>{t('bk.rankPos')}</dt><dd>{rank}<span> / {active}</span></dd></div>

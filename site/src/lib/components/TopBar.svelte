@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { homeHref, sectorsHref } from '#lib/link.ts';
+	import { banksHref, homeHref } from '#lib/link.ts';
+	import { page } from '$app/state';
 	// Шапка во всю ширину: логотип (единственный акцент — «.uz»), поиск, тема. Под ней — бегущая строка.
 	import { ui } from '#lib/state.svelte.ts';
 	import Icon from './Icon.svelte';
@@ -10,7 +11,13 @@
 <header class="top">
 	<div class="bar">
 		<a class="brand" href={homeHref()} aria-label={t('top.home')}>data<span>.uz</span></a>
-		<a class="nav" href={sectorsHref()} data-track="nav_sectors">{t('nav.sectors')}</a>
+		<!-- разделы сайта; новые отрасли добавляются сюда по мере готовности -->
+		<nav class="links">
+			<a class="nav" class:on={page.route.id === '/'} href={homeHref()} data-track="nav_home">{t('nav.home')}</a>
+			<a class="nav" class:on={page.route.id?.startsWith('/sectors/banks')} href={banksHref()} data-track="nav_banks"
+				>{t('nav.banks')}</a
+			>
+		</nav>
 		<span class="sp"></span>
 		<button class="search" data-track="search_open" onclick={() => (ui.palette = true)}>
 			<Icon name="search" size={15} />
@@ -29,15 +36,21 @@
 </header>
 
 <style>
+	.links {
+		display: flex;
+		gap: 2px;
+		margin-left: 14px;
+	}
 	.nav {
-		margin-left: 18px;
 		padding: 6px 10px;
 		border-radius: var(--r-control);
 		font-size: 14px;
 		font-weight: 500;
+		white-space: nowrap;
 		color: var(--ink-2);
 	}
-	.nav:hover {
+	.nav:hover,
+	.nav.on {
 		background: var(--muted);
 		color: var(--ink);
 	}
@@ -138,20 +151,23 @@
 	}
 	/* телефон: шапка уезжает при прокрутке — экран отдан данным */
 	@media (max-width: 700px) {
-		.nav {
-		margin-left: 18px;
-		padding: 6px 10px;
-		border-radius: var(--r-control);
-		font-size: 14px;
-		font-weight: 500;
-		color: var(--ink-2);
-	}
-	.nav:hover {
-		background: var(--muted);
-		color: var(--ink);
-	}
-	.top {
+		.top {
 			position: relative;
+		}
+		/* разделы — отдельной строкой под логотипом: им нужно место, а отраслей будет больше */
+		.bar {
+			height: auto;
+			flex-wrap: wrap;
+			row-gap: 6px;
+			padding-top: 10px;
+			padding-bottom: 8px;
+		}
+		.links {
+			order: 9;
+			width: 100%;
+			margin: 0 0 0 -10px;
+			overflow-x: auto;
+			scrollbar-width: none;
 		}
 	}
 	@media (max-width: 860px) {
