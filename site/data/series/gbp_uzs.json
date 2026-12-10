@@ -6,7 +6,7 @@
   "name": "Центральный банк Республики Узбекистан",
   "url": "https://cbu.uz/ru/arkhiv-kursov-valyut/"
  },
- "retrieved_at": "2026-12-09T11:16:07.959Z",
+ "retrieved_at": "2026-12-10T05:07:27.643Z",
  "status": "ok",
  "points": [
   {
@@ -10298,6 +10298,12 @@
    "value": 15732.55,
    "status": "final",
    "published": "2026-12-08"
+  },
+  {
+   "period": "2026-12-10",
+   "value": 15800.24,
+   "status": "final",
+   "published": "2026-12-10"
   }
  ]
 }
