@@ -7,7 +7,7 @@
   "url": "https://cbu.uz/ru/banknotes-coins/gold-bars/prices/"
  },
  "note": "Цена продажи мерного слитка 10 г, делённая на 10. История до декабря 2026 — архивные копии официальной страницы ЦБ (web.archive.org), примерно раз в месяц; далее — ежедневно.",
- "retrieved_at": "2026-12-12T01:56:49.139Z",
+ "retrieved_at": "2026-12-12T07:08:38.905Z",
  "status": "ok",
  "points": [
   {
@@ -187,6 +187,12 @@
    "value": 1597.4,
    "status": "final",
    "published": "2026-12-11"
+  },
+  {
+   "period": "2026-12-12",
+   "value": 1591.6,
+   "status": "final",
+   "published": "2026-12-12"
   }
  ]
 }
