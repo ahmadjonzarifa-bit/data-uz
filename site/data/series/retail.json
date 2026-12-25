@@ -8,7 +8,7 @@
   "dataset": 2699
  },
  "note": "Объём розничной торговли; месячные значения = разность нарастающих итогов",
- "retrieved_at": "2026-12-24T20:02:17.443Z",
+ "retrieved_at": "2026-12-25T11:29:14.880Z",
  "status": "ok",
  "points": [
   {
@@ -433,15 +433,27 @@
   },
   {
    "period": "2025-11",
-   "value": 17.342,
-   "status": "final",
-   "published": null
+   "value": 43.206,
+   "status": "revised",
+   "published": "2026-12-25",
+   "vintages": [
+    {
+     "value": 17.342,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2025-12",
-   "value": 79.491,
-   "status": "final",
-   "published": null
+   "value": 53.626,
+   "status": "revised",
+   "published": "2026-12-25",
+   "vintages": [
+    {
+     "value": 79.491,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2026-01",
@@ -502,6 +514,12 @@
    "value": 55.092,
    "status": "final",
    "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": 53.631,
+   "status": "final",
+   "published": "2026-12-25"
   }
  ]
 }
