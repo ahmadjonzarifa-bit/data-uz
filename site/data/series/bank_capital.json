@@ -7,7 +7,7 @@
   "url": "https://cbu.uz/ru/statistics/bankstats/"
  },
  "note": "Данные ЦБ на 1-е число месяца отнесены к концу предыдущего месяца.",
- "retrieved_at": "2026-12-27T11:07:26.624Z",
+ "retrieved_at": "2026-12-29T21:21:47.998Z",
  "status": "ok",
  "points": [
   {
@@ -291,6 +291,12 @@
    "value": 154.74,
    "status": "final",
    "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": 155.97,
+   "status": "final",
+   "published": "2026-12-29"
   }
  ]
 }
