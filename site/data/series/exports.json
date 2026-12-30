@@ -8,7 +8,7 @@
   "dataset": 1141
  },
  "note": "Экспорт товаров в ценах FOB; месячные значения = разность нарастающих итогов",
- "retrieved_at": "2026-12-30T11:48:57.565Z",
+ "retrieved_at": "2026-12-30T16:38:07.501Z",
  "status": "ok",
  "points": [
   {
@@ -361,15 +361,27 @@
   },
   {
    "period": "2025-11",
-   "value": 1.159,
-   "status": "final",
-   "published": null
+   "value": 1.501,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": 1.159,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2025-12",
-   "value": 1.634,
-   "status": "final",
-   "published": null
+   "value": 1.292,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": 1.634,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2026-01",
@@ -430,6 +442,12 @@
    "value": 1.828,
    "status": "final",
    "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": 3.92,
+   "status": "final",
+   "published": "2026-12-30"
   }
  ]
 }

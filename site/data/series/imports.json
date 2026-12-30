@@ -8,7 +8,7 @@
   "dataset": 1166
  },
  "note": "Импорт товаров в ценах CIF; месячные значения = разность нарастающих итогов",
- "retrieved_at": "2026-12-30T11:48:57.565Z",
+ "retrieved_at": "2026-12-30T16:38:07.501Z",
  "status": "ok",
  "points": [
   {
@@ -361,15 +361,27 @@
   },
   {
    "period": "2025-11",
-   "value": 3.973,
-   "status": "final",
-   "published": null
+   "value": 3.971,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": 3.973,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2025-12",
-   "value": 4.664,
-   "status": "final",
-   "published": null
+   "value": 4.667,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": 4.664,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2026-01",
@@ -430,6 +442,12 @@
    "value": 4.073,
    "status": "final",
    "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": 4.423,
+   "status": "final",
+   "published": "2026-12-30"
   }
  ]
 }

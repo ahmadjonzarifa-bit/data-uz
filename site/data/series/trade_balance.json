@@ -8,7 +8,7 @@
   "dataset": "1141 − 1166"
  },
  "note": "Экспорт товаров минус импорт товаров",
- "retrieved_at": "2026-12-30T11:48:57.565Z",
+ "retrieved_at": "2026-12-30T16:38:07.501Z",
  "status": "ok",
  "points": [
   {
@@ -361,15 +361,27 @@
   },
   {
    "period": "2025-11",
-   "value": -2.814,
-   "status": "final",
-   "published": null
+   "value": -2.47,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": -2.814,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2025-12",
-   "value": -3.03,
-   "status": "final",
-   "published": null
+   "value": -3.375,
+   "status": "revised",
+   "published": "2026-12-30",
+   "vintages": [
+    {
+     "value": -3.03,
+     "published": null
+    }
+   ]
   },
   {
    "period": "2026-01",
@@ -430,6 +442,12 @@
    "value": -2.245,
    "status": "final",
    "published": null
+  },
+  {
+   "period": "2026-11",
+   "value": -0.503,
+   "status": "final",
+   "published": "2026-12-30"
   }
  ]
 }
