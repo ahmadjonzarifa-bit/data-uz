@@ -6,7 +6,7 @@
   "name": "Центральный банк Республики Узбекистан",
   "url": "https://cbu.uz/ru/monetary-policy/refinancing-rate/"
  },
- "retrieved_at": "2026-12-31T20:58:04.170Z",
+ "retrieved_at": "2027-01-01T12:43:55.795Z",
  "status": "ok",
  "points": [
   {
@@ -797,6 +797,12 @@
   },
   {
    "period": "2026-12",
+   "value": 14,
+   "status": "final",
+   "published": "2025-03-24"
+  },
+  {
+   "period": "2027-01",
    "value": 14,
    "status": "final",
    "published": "2025-03-24"
